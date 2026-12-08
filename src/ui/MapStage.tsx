@@ -1,5 +1,6 @@
 import { type RefObject, useEffect, useMemo, useRef, useState } from 'react';
 import { activeFigureSlug, currentRoute, useAppStore, useRouteCards } from '../app/store';
+import { formatYear } from '../domain/calendar';
 import { FALLBACK_MAP_KIND, type MapKind } from '../app/urlState';
 import { createMapView } from '../map/createMapView';
 import { buildScene, framingPoints } from '../map/mapScene';
@@ -173,7 +174,7 @@ export function MapStage() {
       )}
       {spotlight && (
         <p className="chronicle parchment" data-testid="chronicle" aria-live="polite">
-          <span className="display chronicle__year">{spotlight.year}</span>
+          <span className="display chronicle__year">{formatYear(spotlight.year)}</span>
           <span className="chronicle__who">
             <strong>{spotlight.figureName}</strong> · {spotlight.placeName} ({spotlight.years})
           </span>

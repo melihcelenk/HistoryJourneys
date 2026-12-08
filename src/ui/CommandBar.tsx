@@ -1,5 +1,5 @@
 import { activeFigureSlug, useAppStore, useRouteFigureSlugs } from '../app/store';
-import { toHijriYear } from '../domain/calendar';
+import { formatYear, toHijriYear } from '../domain/calendar';
 import { type ChronicleEvent, neighbourEvent, type StepDirection } from '../domain/chronicle';
 import type { World } from '../domain/types';
 import { Icon } from './Icon';
@@ -84,7 +84,7 @@ function Timeline() {
         {speedLabel}
       </button>
       <output className="timeline__year" data-testid="year" aria-live="off">
-        {shown}
+        {formatYear(shown)}
         {hijri !== null && <span className="timeline__hijri"> · H. {hijri}</span>}
       </output>
       <div className="timeline__rail">
@@ -102,8 +102,8 @@ function Timeline() {
           }}
         />
         <div className="timeline__ends" aria-hidden="true">
-          <span>{min}</span>
-          <span>{max}</span>
+          <span>{formatYear(min)}</span>
+          <span>{formatYear(max)}</span>
         </div>
       </div>
     </div>

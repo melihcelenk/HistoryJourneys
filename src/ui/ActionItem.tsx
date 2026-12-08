@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { formatYear } from '../domain/calendar';
 import type { Action } from '../domain/types';
 import { Icon, type IconName } from './Icon';
 import { RichText } from './RichText';
@@ -40,7 +41,7 @@ export function ActionItem({ action }: ActionItemProps) {
   return (
     <li className="action" data-testid={`action-${action.id}`}>
       <div className="action__head">
-        <span className="action__year">{action.year}</span>
+        <span className="action__year">{formatYear(action.year)}</span>
         <p className="action__text">
           <RichText text={action.text} />
           <span className="action__buttons">

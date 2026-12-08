@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatYearRange, formatYearWithHijri, toHijriYear } from '../../src/domain/calendar';
+import { formatYear, formatYearRange, formatYearWithHijri, toHijriYear } from '../../src/domain/calendar';
 import { activeYear, stopAtYear, stopsUntilYear } from '../../src/domain/journey';
 import { extractLinks, parseMarkup, stripMarkup } from '../../src/domain/markup';
 import { buildCauseQuestions, buildOrderingRound, scoreOrdering, seededRng } from '../../src/domain/quiz';
@@ -52,6 +52,15 @@ describe('calendar', () => {
     expect(formatYearWithHijri(1453)).toBe('1453 · H. 857');
     expect(formatYearRange(1590, 1617)).toBe('1590–1617');
     expect(formatYearRange(1617, 1617)).toBe('1617');
+  });
+
+  it('writes years before Christ with MÖ, the way Turkish books do', () => {
+    expect(formatYear(-399)).toBe('MÖ 399');
+    expect(formatYear(65)).toBe('65');
+    expect(formatYearWithHijri(-470)).toBe('MÖ 470');
+    expect(formatYearRange(-470, -399)).toBe('MÖ 470–399');
+    expect(formatYearRange(-399, -399)).toBe('MÖ 399');
+    expect(formatYearRange(-4, 65)).toBe('MÖ 4–MS 65');
   });
 });
 
