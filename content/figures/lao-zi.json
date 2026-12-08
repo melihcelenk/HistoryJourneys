@@ -1,0 +1,158 @@
+{
+  "slug": "lao-zi",
+  "nameTr": "Lao Zi",
+  "nameEn": "Laozi",
+  "wikiTitleTr": "Laozi",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Taoculuğun kurucusu"
+  ],
+  "birth": {
+    "year": -571,
+    "place": "Luyi"
+  },
+  "death": {
+    "year": -471,
+    "place": "Bilinmiyor"
+  },
+  "summary": [
+    "Lao Zi, Lao Tzu ya da Lao Tse diye de yazılan, geleneğe göre MÖ 6. yüzyılda yaşamış Çinli bilgedir; adı \"yaşlı usta\" demektir.",
+    "Zhou hanedanının başkentinde arşiv görevlisiydi ve Taoculuğun temel kitabı sayılan, yalnız 5000 kadar işaretten oluşan \"Dao De Jing\"i yazdığı anlatılır.",
+    "Doğaya uymayı, zorlamadan ve gösterişsiz yaşamayı öğütleyen düşünceleri Konfüçyüs'ün öğretisiyle birlikte iki bin beş yüz yıldır Çin kültürünün iki ana damarından biri oldu."
+  ],
+  "actions": [
+    {
+      "id": "dao-de-jing",
+      "year": -500,
+      "text": "Batıya giderken \"Dao De Jing\"i yazıp geçit bekçisine bıraktı.",
+      "cause": "Lao Zi uzun yıllar Zhou kralının başkentinde, bugünkü Luoyang'da arşiv görevlisi olarak çalıştı. Zhou hanedanı güçten düşmüş, Çin birbiriyle savaşan beyliklere bölünmüştü. Sima Qian'ın anlattığına göre Lao Zi hanedanın çöküşünü görünce başkenti bırakıp batıya gitmeye karar verdi.",
+      "consequence": "Hangu Geçidi'ndeki bekçi Yin Xi, ondan gitmeden önce bilgeliğini yazmasını istedi. Lao Zi iki bölümlük kısa bir kitap yazdı ve gözden kayboldu: \"Dao De Jing\", yani \"Yol ve Erdem Kitabı\". Kitap evrenin akışını [[c:tao|Tao]] diye adlandırır ve en güçlü olanın, su gibi, en yumuşak olan olduğunu söyler.",
+      "depth": "Bu hikâye Lao Zi'nin ölümünden yaklaşık 400 yıl sonra Sima Qian'ın \"Tarih Kayıtları\"nda geçer ve Sima Qian bile onun kimliğinden emin olmadığını yazar. Bugün araştırmacıların çoğu \"Dao De Jing\"in tek bir kişinin değil, MÖ 4. yüzyıl dolaylarında birkaç kuşağın elinden çıkmış bir derleme olduğunu düşünür; Lao Zi'nin gerçekten yaşayıp yaşamadığı da tartışmalıdır.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "konfucyusle-gorusme",
+      "year": -518,
+      "text": "Geleneğe göre genç Konfüçyüs'ü kabul edip ona öğüt verdi.",
+      "cause": "Genç [[f:konfucyus|Konfüçyüs]] eski Zhou törenlerini ve geleneklerini öğrenmek istiyordu; bunların en iyi bilindiği yer başkentteki arşivdi. Sima Qian'a göre Konfüçyüs bu yüzden Lu'dan başkente gelip Lao Zi'ye sorular sordu.",
+      "consequence": "Lao Zi ona, sözünü ettiği eski bilgelerin kemiklerinin çoktan çürüdüğünü, kibrini ve hırsını bırakmasını söyledi. Anlatıya göre Konfüçyüs öğrencilerine Lao Zi'yi, nasıl uçtuğu bilinmeyen bir ejderhaya benzetti. Bu buluşma, törene ve düzene önem veren Konfüçyüsçülük ile doğallığı öven Taoculuğun karşılaşmasının simgesi oldu ve Çin resminde sık işlendi.",
+      "depth": "Buluşma yalnız sonraki kaynaklarda, özellikle Sima Qian'da ve Zhuangzi'nin kitabında geçer; tarihsel olup olmadığı bilinmez. Taocu yazarlar onu Lao Zi'nin üstünlüğünü göstermek için anlatmış olabilir.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "luyi",
+        "nameTr": "Luyi",
+        "historicName": "Chu devletinde Ku",
+        "lat": 33.864,
+        "lon": 115.485
+      },
+      "precision": "city",
+      "from": -571,
+      "to": -571,
+      "event": "Geleneğe göre Chu devletindeki Ku'da doğdu; adı Li Er'di."
+    },
+    {
+      "place": {
+        "slug": "luoyang",
+        "nameTr": "Luoyang",
+        "historicName": "Zhou başkenti Chengzhou",
+        "lat": 34.6197,
+        "lon": 112.454
+      },
+      "precision": "city",
+      "from": -540,
+      "to": -500,
+      "event": "Zhou kralının başkentinde arşiv görevlisi olarak çalıştı."
+    },
+    {
+      "place": {
+        "slug": "hangu",
+        "nameTr": "Hangu Geçidi",
+        "lat": 34.633,
+        "lon": 110.933
+      },
+      "precision": "region",
+      "from": -500,
+      "to": -500,
+      "event": "Batıya giderken geçit bekçisinin isteğiyle \"Dao De Jing\"i yazdı; sonra nereye gittiği bilinmez."
+    }
+  ],
+  "relations": [
+    {
+      "to": "konfucyus",
+      "type": "influenced",
+      "note": "Geleneğe göre genç Konfüçyüs Zhou başkentinde Lao Zi'yi ziyaret edip ondan törenler hakkında bilgi aldı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "tao",
+      "term": "Tao",
+      "meaning": "\"Yol\"; Taoculukta evrenin adlandırılamayan kaynağı ve her şeyin kendiliğinden akışı. Pinyin yazımıyla Dao.",
+      "root": {
+        "letters": "道 (dào)",
+        "language": "Çince",
+        "meaning": "yol"
+      },
+      "related": [
+        {
+          "term": "Taoculuk",
+          "meaning": "Lao Zi'ye dayanan öğreti"
+        },
+        {
+          "term": "Dao De Jing",
+          "meaning": "Yol ve Erdem Kitabı"
+        },
+        {
+          "term": "judo",
+          "meaning": "Japonca jū-dō: yumuşak yol; aynı işaret"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Laozi",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+      "id": "wiki",
+      "title": "Laozi",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Laozi",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Zhang Lu-Laozi Riding an Ox (cropped).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox_(cropped).jpg",
+    "title": "Zhang Lu'nun \"Öküze binmiş Lao Zi\" resminden (Ming dönemi)",
+    "author": "Zhang Lu",
+    "created": "16. yüzyıl başı (Ming dönemi)",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.52,
+      "y": 0.15,
+      "size": 0.36
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

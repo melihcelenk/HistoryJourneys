@@ -54,3 +54,35 @@ slug and fails when the same slug has different coordinates.
 | nis | Niş | Naissus | 43.3209 | 21.8958 |
 | trier | Trier | Augusta Treverorum | 49.7596 | 6.6442 |
 | york | York | Eboracum | 53.96 | -1.0873 |
+| milet | Milet | Miletos | 37.5303 | 27.2786 |
+| panionion | Panionion (Güzelçamlı) | Panionion | 37.6826 | 27.2312 |
+| sisam | Sisam | Samos | 37.6905 | 26.9418 |
+| kroton | Crotone | Kroton | 39.0808 | 17.127 |
+| metapontion | Metaponto | Metapontion | 40.3833 | 16.8167 |
+| elea | Velia | Elea | 40.1606 | 15.154 |
+| atina | Atina | Athenai | 37.9715 | 23.7257 |
+| potidaia | Potidea | Potidaia | 40.195 | 23.329 |
+| sirakuza | Siraküza | Syrakousai | 37.0755 | 15.2866 |
+| megara | Megara |  | 37.996 | 23.344 |
+| stagira | Stagira | Stageira | 40.5317 | 23.7525 |
+| assos | Behramkale | Assos | 39.4889 | 26.3373 |
+| midilli | Midilli | Mytilene | 39.108 | 26.555 |
+| mieza | Mieza (Naousa yakınları) | Mieza | 40.63 | 22.1 |
+| halkida | Halkida | Khalkis | 38.4636 | 23.6025 |
+| sinop | Sinop | Sinope | 42.0231 | 35.1531 |
+| korint | Korint | Korinthos | 37.906 | 22.879 |
+| elis | Elis |  | 37.8915 | 21.3725 |
+| taksila | Taksila | Taxila | 33.7458 | 72.8397 |
+| kolophon | Değirmendere | Kolophon | 38.1086 | 27.1414 |
+| lapseki | Lapseki | Lampsakos | 40.3439 | 26.6858 |
+| kition | Larnaka | Kition | 34.9167 | 33.6333 |
+| kurtuba | Kurtuba | Corduba | 37.8882 | -4.7794 |
+| iskenderiye | İskenderiye | Alexandreia | 31.2001 | 29.9187 |
+| korsika | Korsika | Corsica | 42.0396 | 9.0129 |
+| anzio | Anzio | Antium | 41.4475 | 12.6276 |
+| olympia | Olimpia | Olympia | 37.6386 | 21.63 |
+| qufu | Qufu | Lu devletinin başkenti | 35.597 | 116.991 |
+| luoyang | Luoyang | Zhou başkenti Chengzhou | 34.6197 | 112.454 |
+| luyi | Luyi | Chu devletinde Ku | 33.864 | 115.485 |
+| hangu | Hangu Geçidi |  | 34.633 | 110.933 |
+| chen | Huaiyang | Chen devleti | 33.732 | 114.886 |

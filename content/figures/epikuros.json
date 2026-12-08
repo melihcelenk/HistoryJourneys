@@ -1,0 +1,172 @@
+{
+  "slug": "epikuros",
+  "nameTr": "Epikuros",
+  "nameEn": "Epicurus",
+  "wikiTitleTr": "Epikür",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -341,
+    "place": "Sisam"
+  },
+  "death": {
+    "year": -270,
+    "place": "Atina"
+  },
+  "summary": [
+    "Epikuros, Epikür adıyla da bilinen, MÖ 341'de Sisam adasında Atinalı bir ailede doğan filozoftur.",
+    "Atina'da \"Bahçe\" denen okulunu kurdu ve kapısını kadınlara ve kölelere de açtı.",
+    "Mutluluğun acıdan ve korkudan kurtulmak olduğunu, ölümden korkmanın gereksiz olduğunu öğretti; bu düşünceler Roma'da Seneca'dan Lucretius'a kadar okundu."
+  ],
+  "actions": [
+    {
+      "id": "bahce",
+      "year": -306,
+      "text": "Atina'da \"Bahçe\" adlı okulunu kurdu.",
+      "cause": "Epikuros gençliğinde [[f:pyrrhon|Pyrrhon]]'un izleyicisi Nausiphanes'ten ders aldı, sonra Midilli ve Lapseki'de öğretmenlik yaptı. Lapseki'de etrafında bir dostlar topluluğu oluştu. İskender'in ölümünden sonra Yunan dünyası komutanlarının savaşlarıyla çalkalanıyordu.",
+      "consequence": "35 yaşında Atina'ya döndü ve şehrin surları dışında bir bahçe satın aldı; okul bu yüzden \"Bahçe\" diye anıldı. Burada öğrencileriyle birlikte sade bir hayat sürdü; Atina'daki öbür okulların aksine kadınlar ve köleler de topluluğa katıldı. Okul 500 yıldan uzun süre yaşadı ve kapısında \"Yabancı, burada iyi vakit geçireceksin; burada en yüce iyi hazdır\" yazdığı anlatılır.",
+      "depth": "Okulun kuruluş yılı 307 ya da 306 olarak verilir. Epikuros 300'den fazla kitap yazdı, ama yalnız üç mektubu ve bazı kısa sözleri tam olarak kaldı. Görüşlerinin en geniş anlatımı, iki yüzyıl sonra Romalı şair Lucretius'un \"Şeylerin Doğası Üzerine\" adlı uzun şiiridir.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "korkudan-kurtulmak",
+      "year": -300,
+      "text": "Mutluluğun acı ve korkudan kurtulmak olduğunu öğretti.",
+      "cause": "İnsanlar tanrıların öfkesinden ve ölümden sonra başlarına gelecek cezalardan korkuyordu. Epikuros her şeyin boşlukta hareket eden atomlardan oluştuğunu söyleyen Demokritos'un görüşünü benimsemişti.",
+      "consequence": "Ruh da atomlardan yapıldıysa ölümle dağılır: \"Ölüm bizim için hiçbir şeydir; biz varken ölüm yoktur, ölüm varken biz yokuz.\" Tanrılar varsa bile insanlarla ilgilenmezler. Mutluluk, yani haz, aşırı zevklerle değil, bedende acı ve ruhta kaygı olmamasıyla gelir; bunun için ekmek, su, dostluk ve düşünmek yeter. Romalı [[f:seneca|Seneca]] rakip okuldan olduğu hâlde mektuplarında onun sözlerini sık sık aktardı.",
+      "depth": "\"Epikürcü\" kelimesi bugün yeme içme zevkine düşkün kişi anlamında kullanılır; bu, Epikuros'un öğretisinin tam tersidir ve rakiplerinin onu zevk düşkünü göstermek için yaydığı iftiralardan kalmadır. Epikuros kendisi az yer, çoğu zaman yalnız ekmek ve su ile yetinirdi.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "sisam",
+        "nameTr": "Sisam",
+        "historicName": "Samos",
+        "lat": 37.6905,
+        "lon": 26.9418
+      },
+      "precision": "city",
+      "from": -341,
+      "to": -324,
+      "event": "Atinalı göçmen bir öğretmenin oğlu olarak Sisam'da doğdu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -323,
+      "to": -322,
+      "event": "18 yaşında askerlik hizmeti için Atina'ya geldi."
+    },
+    {
+      "place": {
+        "slug": "kolophon",
+        "nameTr": "Değirmendere",
+        "historicName": "Kolophon",
+        "lat": 38.1086,
+        "lon": 27.1414
+      },
+      "precision": "region",
+      "from": -321,
+      "to": -311,
+      "event": "Ailesi Sisam'dan çıkarılınca Kolophon'a yerleşti; Teos'ta Nausiphanes'ten ders aldı."
+    },
+    {
+      "place": {
+        "slug": "midilli",
+        "nameTr": "Midilli",
+        "historicName": "Mytilene",
+        "lat": 39.108,
+        "lon": 26.555
+      },
+      "precision": "city",
+      "from": -311,
+      "to": -310,
+      "event": "Midilli'de ilk okulunu açtı, ama kısa süre sonra ayrılmak zorunda kaldı."
+    },
+    {
+      "place": {
+        "slug": "lapseki",
+        "nameTr": "Lapseki",
+        "historicName": "Lampsakos",
+        "lat": 40.3439,
+        "lon": 26.6858
+      },
+      "precision": "city",
+      "from": -310,
+      "to": -307,
+      "event": "Lapseki'de öğretti; okulunun sonraki önderleri burada çevresine katıldı."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -306,
+      "to": -270,
+      "event": "Atina'da Bahçe'yi kurdu ve ölene kadar orada yaşadı."
+    }
+  ],
+  "relations": [
+    {
+      "to": "seneca",
+      "type": "influenced",
+      "note": "Seneca, Stoacı olduğu hâlde Lucilius'a mektuplarında Epikuros'un sözlerini defalarca aktardı ve övdü."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Epicurus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    {
+      "id": "wiki",
+      "title": "Epikür",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Epik%C3%BCr",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Epicurus Nuremberg Chronicle.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epicurus_Nuremberg_Chronicle.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: Epikuros",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.42,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

@@ -11,6 +11,10 @@ Which pictures of the figures are used, which are not, and why. The rule is in
 - **Result:** 42 of 51 figures have a portrait; the other 9 are shown with the emblem of their kind.
 - **Added 2026-11-25:** Constantine I. Of the four pictures Wikidata names, three are photographs of statues and
   are not used; the fourth, a detail of a mosaic of about 1000 in Hagia Sophia, was accepted. The picture was looked at.
+- **Added 2026-12-09:** 13 philosophers of antiquity and Nero, then Lao Zi and Confucius. Wikidata names photographs of busts and statues for
+  nearly all of them, which are not used. Instead: woodcuts of the Nuremberg Chronicle (1493), two details of
+  Raphael's School of Athens, Gérôme's Diogenes, a Roman mosaic of Anaximander, a 1655 engraving of Pyrrho and a
+  1699 mezzotint of Zeno of Elea. All are later likenesses and marked representative. Every picture was looked at.
 - **Second look:** The first review asked that the date or the author of every work be documented on its file page,
   and accepted 28. That left out Atatürk and nine sultans whose pictures are plainly old works. The rule was widened
   (R21) and 13 more pictures were accepted; for Mehmed II the picture was replaced by the one the owner pointed at.
@@ -78,6 +82,21 @@ None of these names both a date and an author on its file page; each was looked 
 | alemdar-mustafa-pasa | Engraving | Engraving of an earlier age; figure died in 1808 | Public domain | yes |
 | koprulu-mehmed-pasa | Engraving with a caption in Italian | Engraving of an earlier age; figure died in 1661 | Public domain | yes |
 | konstantin-i | Detail of a mosaic in Hagia Sophia, about 1000 (Yorck Project reproduction) | Mosaic of an earlier age, a flat work and not a statue; figure died in 337 | Public domain | yes |
+| thales | Woodcut of the Nuremberg Chronicle by Michael Wolgemut and Wilhelm Pleydenwurff, 1493 | Dated 1493 | Public domain | yes |
+| anaksimandros | Detail of a Roman floor mosaic found in Trier, early 3rd century: Anaximander with a sundial | Mosaic of an earlier age, a flat work and not a statue | Public domain | yes |
+| pisagor | Woodcut of the Nuremberg Chronicle, 1493 | Dated 1493 | Public domain | yes |
+| zenon-elea | Mezzotint "Zenon Philosophe" by Bernard Picart, 1699 (Rijksmuseum, which identifies the sitter as Zeno of Elea) | Dated 1699 | CC0 | yes |
+| sokrates | Woodcut of the Nuremberg Chronicle, 1493 (the file page names neither date nor author; the woodcut is the chronicle's) | Woodcut of an earlier age; figure died in 399 BC | Public domain | yes |
+| platon | Detail of Raphael's fresco The School of Athens, 1509–1511 (Vatican) | Dated; author died in 1520 | Public domain | yes |
+| diyojen | Oil painting "Diogenes" by Jean-Léon Gérôme, 1860 (Walters Art Museum); dogs beside him, no other person | Dated 1860 | Public domain | yes |
+| aristoteles | Detail of Raphael's fresco The School of Athens, 1509–1511 (Vatican) | Author died in 1520 | Public domain | yes |
+| pyrrhon | Engraving in Thomas Stanley's History of Philosophy, about 1655, engraver unknown | Dated about 1655 | Public domain | yes |
+| epikuros | Woodcut of the Nuremberg Chronicle, 1493 | Woodcut of an earlier age; figure died in 270 BC | Public domain | yes |
+| zenon-kition | Woodcut of the Nuremberg Chronicle, 1493, captioned "Zeno philosophus" (Commons identifies him as Zeno of Citium) | Woodcut of an earlier age; figure died in 262 BC | Public domain | yes |
+| seneca | Woodcut of the Nuremberg Chronicle, 1493: Seneca dying in his bath | Dated 1493 | Public domain | yes |
+| neron | Woodcut of the Nuremberg Chronicle, 1493 (Rijksmuseum print) | Dated 1493 | CC0 | yes |
+| lao-zi | Detail of "Laozi Riding an Ox" by Zhang Lu, Ming dynasty (early 16th century) | Painting of an earlier age; author died in the 16th century | Public domain | yes |
+| konfucyus | Rubbing of "Confucius Teaching", a picture attributed to Wu Daozi (8th century) | Flat print of an engraved picture of an earlier age, not a statue | Public domain | yes |
 
 ## Not accepted
 
@@ -102,4 +121,7 @@ None of these names both a date and an author on its file page; each was looked 
   protected at home in 1996 may have had their protection restored there. Commons hosts them as public domain.
 - The undated portraits of sultans are taken to be old from what they look like. Their dates and makers were not
   traced.
+- The Nuremberg Chronicle captions its woodcut only "Zeno philosophus"; that it means Zeno of Citium rather than
+  Zeno of Elea is the reading of Commons. Picart's "Zenon Philosophe" is identified as Zeno of Elea by the Rijksmuseum.
+  The woodcuts of 1493 are imagined faces, like every picture of these figures.
 - Whether each picture really shows the person it is said to show was not checked against other sources.

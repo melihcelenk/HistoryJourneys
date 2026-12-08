@@ -23,5 +23,17 @@
     "nameTr": "Hanedanın diğer yüzleri",
     "description": "Tahtın çevresindeki şehzadeler ve sultanlar.",
     "members": ["cem-sultan", "hurrem-sultan", "kosem-sultan"]
+  },
+  {
+    "slug": "antik-felsefe",
+    "nameTr": "Antik felsefe",
+    "description": "Milet'teki ilk filozoflardan Roma'daki Stoacılara: hocalar, öğrenciler ve okullar.",
+    "members": ["thales", "anaksimandros", "pisagor", "zenon-elea", "sokrates", "platon", "diyojen", "aristoteles", "pyrrhon", "epikuros", "zenon-kition", "seneca", "neron"]
+  },
+  {
+    "slug": "cin-felsefesi",
+    "nameTr": "Çin felsefesi",
+    "description": "Taoculuğun ve Konfüçyüsçülüğün kurucuları.",
+    "members": ["lao-zi", "konfucyus"]
   }
 ]

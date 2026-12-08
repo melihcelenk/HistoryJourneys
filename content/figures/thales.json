@@ -1,0 +1,177 @@
+{
+  "slug": "thales",
+  "nameTr": "Thales",
+  "nameEn": "Thales of Miletus",
+  "wikiTitleTr": "Thales",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Matematikçi"
+  ],
+  "birth": {
+    "year": -624,
+    "place": "Milet"
+  },
+  "death": {
+    "year": -546,
+    "place": "Milet"
+  },
+  "summary": [
+    "Thales, MÖ 6. yüzyılda bugün Aydın sınırları içinde kalan Milet'te yaşamış ve geleneğin ilk filozof saydığı düşünürdür.",
+    "Her şeyin sudan meydana geldiğini söyledi; dünyayı tanrıların öfkesiyle değil, tek bir maddeyle açıklamaya çalışan ilk kişi oldu.",
+    "Milet'te yetişen öğrencisi Anaksimandros ile başlayan bu soru, \"evren neyden yapılmıştır\", sonraki bütün Yunan felsefesinin çıkış noktası oldu."
+  ],
+  "actions": [
+    {
+      "id": "her-sey-sudan",
+      "year": -585,
+      "text": "Her şeyin ilk maddesinin su olduğunu söyledi.",
+      "cause": "Thales'in yaşadığı dönemde Yunanlar depremleri, yağmuru ve hastalıkları tanrıların işleri olarak anlatıyordu; Homeros ve Hesiodos'un destanları bu açıklamaların kaynağıydı. Milet ise Mısır'dan Karadeniz'e uzanan ticaretin merkezinde, farklı halkların bilgilerinin buluştuğu zengin bir liman şehriydi.",
+      "consequence": "Thales tohumların nemli olduğunu, canlıların suyla beslendiğini, toprağın suyun üstünde yüzdüğünü düşünerek her şeyin sudan çıktığı sonucuna vardı. Cevabı yanlıştı ama sorusu yeniydi: değişen dünyanın altında değişmeyen tek bir ilk madde, Yunanca [[c:arkhe|arkhe]], var mıydı? Öğrencisi [[f:anaksimandros|Anaksimandros]] aynı soruya başka bir cevap vererek tartışmayı başlattı.",
+      "depth": "Thales hiçbir şey yazmadı ya da yazdıklarından hiçbiri kalmadı; görüşlerini yaklaşık 250 yıl sonra yazan Aristoteles'ten öğreniyoruz. Aristoteles de \"anlatıldığına göre\" diye aktarır. Thales'i \"ilk filozof\" yapan da büyük ölçüde Aristoteles'in kendi felsefe tarihini onunla başlatmasıdır.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    },
+    {
+      "id": "gunes-tutulmasi",
+      "year": -585,
+      "text": "Bir güneş tutulmasını önceden bildirdi.",
+      "cause": "Lidyalılar ile Medler, Kızılırmak (Halys) boylarında beş yıldır savaşıyordu. Babil'de yüzyıllardır tutulan gök kayıtları, tutulmaların belli aralıklarla tekrarladığını gösteriyordu; Milet bu bilgilerin ulaşabildiği bir şehirdi.",
+      "consequence": "Herodotos'a göre Thales tutulmanın olacağı yılı İyonyalılara önceden söyledi. Bugünkü hesaplara göre bu tutulma 28 Mayıs 585'te oldu; savaşın ortasında gün kararınca iki ordu savaşı bıraktı ve barış yaptı. Bu olay Thales'in hayatında kesin tarihi bilinen tek olaydır ve hayatı bu yıla göre tarihlenir.",
+      "depth": "Thales'in tutulmayı nasıl bildirdiği bilinmez; o dönemde tutulmanın Güneş'in önüne Ay'ın girmesiyle olduğu biliniyor muydu, tartışmalıdır. Bazı tarihçilere göre ancak yılı tahmin edebilirdi, günü değil; bazıları ise hikâyenin sonradan büyütüldüğünü düşünür.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -624,
+      "to": -624,
+      "event": "Milet'te doğdu; ailesinin Fenike kökenli olduğu anlatılır."
+    },
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -585,
+      "to": -585,
+      "event": "Herodotos'a göre önceden bildirdiği güneş tutulması 28 Mayıs'ta oldu."
+    },
+    {
+      "place": {
+        "slug": "panionion",
+        "nameTr": "Panionion (Güzelçamlı)",
+        "historicName": "Panionion",
+        "lat": 37.6826,
+        "lon": 27.2312
+      },
+      "precision": "region",
+      "from": -547,
+      "to": -546,
+      "event": "Persler İyonya'ya yaklaşınca İyon şehirlerinin ortak meclisinde tek bir merkezden yönetilen bir birlik kurmalarını önerdi."
+    },
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -546,
+      "to": -546,
+      "event": "Milet'te öldü; ölüm yılı kesin değildir."
+    }
+  ],
+  "relations": [
+    {
+      "to": "anaksimandros",
+      "type": "taught",
+      "note": "Anaksimandros, geleneğe göre Thales'in öğrencisi ve Milet'te onun izleyicisiydi."
+    },
+    {
+      "to": "pisagor",
+      "type": "influenced",
+      "note": "Geç dönem biyografilere göre genç Pisagor Milet'te Thales'i dinledi; Thales ona Mısır'a gitmesini öğütledi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "arkhe",
+      "term": "arkhe",
+      "meaning": "İlk felsefecilerin aradığı, her şeyin kendisinden çıktığı ilk madde ya da ilk ilke.",
+      "root": {
+        "letters": "arkhe",
+        "language": "Yunanca",
+        "meaning": "başlangıç; yönetim"
+      },
+      "related": [
+        {
+          "term": "arkeoloji",
+          "meaning": "eskinin, başlangıcın bilimi"
+        },
+        {
+          "term": "arşiv",
+          "meaning": "yönetimin, makamın belgeleri"
+        },
+        {
+          "term": "monarşi",
+          "meaning": "tek kişinin yönetimi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Thales of Miletus",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Thales-of-Miletus"
+    },
+    {
+      "id": "wiki",
+      "title": "Thales",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Thales",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Thales in Nuremberg Chronicle LIXr.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thales_in_Nuremberg_Chronicle_LIXr.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: Thales",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.56,
+      "y": 0.33,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

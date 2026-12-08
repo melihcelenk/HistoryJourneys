@@ -23,7 +23,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = ROOT / "public" / "geo" / "relief.jpg"
 MAP_REGION_PATH = ROOT / "src" / "map" / "mapRegion.ts"
-OUTPUT_WIDTH = 2048
+OUTPUT_WIDTH = 3072
 JPEG_QUALITY = 72
 NEUTRAL_GREY = 128
 

@@ -1,0 +1,176 @@
+{
+  "slug": "seneca",
+  "nameTr": "Seneca",
+  "nameEn": "Seneca the Younger",
+  "wikiTitleTr": "Lucius Annaeus Seneca",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Devlet adamı",
+    "Yazar"
+  ],
+  "birth": {
+    "year": -4,
+    "place": "Kurtuba"
+  },
+  "death": {
+    "year": 65,
+    "place": "Roma"
+  },
+  "summary": [
+    "Seneca, MÖ 4 dolaylarında İspanya'daki Córdoba'da, Romalı Kurtuba'da doğan Stoacı filozof, yazar ve devlet adamıdır.",
+    "Genç Neron'un hocası oldu ve Neron imparator olduktan sonra sekiz yıl boyunca imparatorluğu fiilen onunla birlikte yönetti.",
+    "65'te Neron'un emriyle kendini öldürdü; arkadaşı Lucilius'a yazdığı ahlak mektupları, Stoacılığın bugüne en çok okunan metinleri oldu."
+  ],
+  "actions": [
+    {
+      "id": "neronun-hocasi",
+      "year": 49,
+      "text": "Sürgünden çağrılıp genç Neron'un hocası oldu.",
+      "cause": "Seneca 41'de imparator Claudius döneminde, Claudius'un yeğeni Julia Livilla ile yasak ilişki kurmakla suçlanıp Korsika'ya sürülmüştü. Sekiz yıl sonra Claudius'un yeni karısı Agrippina, oğlu [[f:neron|Neron]]'u tahta hazırlamak istiyordu ve Roma'nın en ünlü yazarına ihtiyacı vardı.",
+      "consequence": "Agrippina Seneca'yı sürgünden çağırdı ve 12 yaşındaki Neron'un hocası yaptı. 54'te Claudius ölüp Neron 16 yaşında imparator olunca Seneca, muhafız komutanı Burrus ile birlikte onun en yakın danışmanı oldu. Antik yazarlar Neron'un ilk beş yılını, büyük ölçüde onların sayesinde, iyi bir yönetim dönemi olarak anlattı.",
+      "depth": "Seneca Stoacı bir sade yaşamı övdüğü hâlde, Neron'un yanında Roma'nın en zengin adamlarından biri oldu. Agrippina'nın 59'da Neron'un emriyle öldürülmesinden sonra senatoya okunan, olayı haklı gösteren mektubu da Seneca'nın yazdığı düşünülür. Bu çelişki antik çağdan beri tartışılır.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "lucilius-mektuplari",
+      "year": 63,
+      "text": "Neron'un yanından çekilip ahlak mektuplarını yazdı.",
+      "cause": "62'de Burrus ölünce Neron'un üzerindeki etkisi azaldı ve imparatorun çevresini daha sert danışmanlar sardı. Seneca servetinin büyük bölümünü Neron'a geri vermeyi önerdi ve saraydan çekildi.",
+      "consequence": "Son üç yılında arkadaşı Lucilius'a 124 mektup yazdı; her birinde zaman, ölüm, dostluk ya da öfke gibi bir konuyu günlük bir olaydan yola çıkarak işledi. [[f:zenon-kition|Kıbrıslı Zenon]]'un Stoacılığını sade ve kişisel bir dille anlatırken rakip okulun kurucusu [[f:epikuros|Epikuros]]'tan da sık sık alıntı yaptı. 65'te Piso'nun Neron'a karşı kurduğu komploya karıştığı iddiasıyla kendini öldürmesi emredildi; damarlarını açtı ve Tacitus'a göre son anına kadar dostlarıyla felsefe konuştu.",
+      "depth": "Seneca'nın Piso komplosunda gerçekten yer alıp almadığı bilinmez; Tacitus bile bunu kesin söylemez. Bazı tarihçilere göre Neron yalnız fırsatı kullanarak eski hocasından kurtuldu.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "kurtuba",
+        "nameTr": "Kurtuba",
+        "historicName": "Corduba",
+        "lat": 37.8882,
+        "lon": -4.7794
+      },
+      "precision": "city",
+      "from": -4,
+      "to": -4,
+      "event": "Romalı bir hatip olan babası Yaşlı Seneca'nın oğlu olarak Corduba'da doğdu."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 5,
+      "to": 19,
+      "event": "Çocukken Roma'ya getirildi; burada retorik ve felsefe öğrendi."
+    },
+    {
+      "place": {
+        "slug": "iskenderiye",
+        "nameTr": "İskenderiye",
+        "historicName": "Alexandreia",
+        "lat": 31.2001,
+        "lon": 29.9187
+      },
+      "precision": "city",
+      "from": 20,
+      "to": 31,
+      "event": "Sağlığı bozulunca Mısır valisi olan teyzesinin kocasının yanında İskenderiye'de yaşadı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 31,
+      "to": 41,
+      "event": "Roma'ya döndü; senatör ve tanınmış bir hatip oldu."
+    },
+    {
+      "place": {
+        "slug": "korsika",
+        "nameTr": "Korsika",
+        "historicName": "Corsica",
+        "lat": 42.0396,
+        "lon": 9.0129
+      },
+      "precision": "region",
+      "from": 41,
+      "to": 49,
+      "event": "İmparator Claudius tarafından Korsika'ya sürüldü."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 49,
+      "to": 65,
+      "event": "Neron'un hocası, sonra danışmanı oldu; 65'te Neron'un emriyle Roma yakınlarındaki evinde öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "neron",
+      "type": "taught",
+      "note": "Seneca 49'dan itibaren 12 yaşındaki Neron'un hocası oldu."
+    },
+    {
+      "to": "neron",
+      "type": "served_under",
+      "note": "Neron 54'te imparator olunca Seneca sekiz yıl onun en yakın danışmanı oldu; 65'te onun emriyle öldü."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Seneca",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/seneca/"
+    },
+    {
+      "id": "wiki",
+      "title": "Lucius Annaeus Seneca",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Lucius_Annaeus_Seneca",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Seneca Liber chronicarum.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seneca_Liber_chronicarum.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: küvette ölen Seneca",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.28,
+      "y": 0.28,
+      "size": 0.45
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

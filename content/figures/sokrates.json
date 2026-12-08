@@ -1,0 +1,163 @@
+{
+  "slug": "sokrates",
+  "nameTr": "Sokrates",
+  "nameEn": "Socrates",
+  "wikiTitleTr": "Sokrates",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -470,
+    "place": "Atina"
+  },
+  "death": {
+    "year": -399,
+    "place": "Atina"
+  },
+  "summary": [
+    "Sokrates, MÖ 470'te Atina'da doğan ve hayatının neredeyse tamamını bu şehirde geçiren filozoftur.",
+    "Hiçbir şey yazmadı; sokakta ve pazar yerinde insanlara sorular sorarak bildiklerini sandıkları şeyleri sınadı.",
+    "MÖ 399'da Atina mahkemesince ölüme mahkûm edilip baldıran zehri içti; öğrencisi Platon onu yazdığı diyalogların başkahramanı yaparak felsefenin simgesine dönüştürdü."
+  ],
+  "actions": [
+    {
+      "id": "soru-sorma-yontemi",
+      "year": -430,
+      "text": "Atina sokaklarında sorular sorarak insanların bilgisini sınadı.",
+      "cause": "Atina'da [[c:sofist|sofist]] denen öğretmenler, para karşılığında gençlere her davayı kazandıracak konuşma sanatını öğretiyordu. Anlatıya göre Delfi'deki kâhin, Sokrates'ten daha bilge kimse olmadığını söyledi; Sokrates bunu anlamak için bilge sayılan insanları sınamaya başladı.",
+      "consequence": "\"Cesaret nedir?\", \"adalet nedir?\" gibi sorularla karşısındakinin tanımlarındaki çelişkiyi gösterdi; sonunda kendisinin tek üstünlüğünün bilmediğini bilmek olduğunu söyledi. Bu yöntemi gençler arasında hayranlık, yönetenler arasında öfke uyandırdı. Öğrencisi [[f:platon|Platon]] bu konuşmaları diyaloglar hâlinde yazdı ve \"Sokratik diyalog\" bir edebî tür oldu.",
+      "depth": "Sokrates hakkında bildiklerimiz üç farklı kaynaktan gelir: Platon'un diyalogları, Ksenofon'un anıları ve Aristofanes'in onunla alay eden \"Bulutlar\" komedisi. Üçü birbirinden farklı bir Sokrates çizer; Platon'un diyaloglarındaki görüşlerin ne kadarının Sokrates'e, ne kadarının Platon'a ait olduğu felsefe tarihinin eski bir sorusudur.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "baldiran",
+      "year": -399,
+      "text": "Ölüme mahkûm edildi ve kaçmak yerine baldıran zehrini içti.",
+      "cause": "Atina 404'te Sparta'ya karşı savaşı kaybetmiş, ardından \"Otuz Tiran\" denen bir yönetimin şiddetini yaşamıştı. Sokrates'in yakınlarından bazıları bu yönetimde yer almıştı. 399'da üç Atinalı onu şehrin tanrılarına inanmamak ve gençleri yoldan çıkarmakla suçladı.",
+      "consequence": "501 kişilik halk mahkemesinde kendini savundu ama küçük bir farkla suçlu bulundu ve ölüme mahkûm edildi. Arkadaşları onu hapisten kaçırmayı önerdi; o, şehrin yasalarına ömrü boyunca uyduğunu söyleyerek reddetti ve baldıran zehrini içti. Platon bu son günleri \"Savunma\", \"Kriton\" ve \"Phaidon\" diyaloglarında anlattı; Sokrates düşüncesi uğruna ölen filozofun örneği oldu.",
+      "depth": "Davanın gerçek nedeni tartışmalıdır. Bazı tarihçilere göre suçlamalar dinî görünse de asıl sebep siyasidir: Sokrates demokrasiyi eleştirmişti ve Otuz Tiran'ın önderi Kritias onun çevresindendi. 403'te çıkarılan af yasası eski siyasi suçların yargılanmasını yasakladığı için dava dinî suçlamalarla açılmış olabilir.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -470,
+      "to": -433,
+      "event": "Atina'da bir taş ustasının ve bir ebenin oğlu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "potidaia",
+        "nameTr": "Potidea",
+        "historicName": "Potidaia",
+        "lat": 40.195,
+        "lon": 23.329
+      },
+      "precision": "region",
+      "from": -432,
+      "to": -430,
+      "event": "Potidaia kuşatmasında ağır piyade olarak savaştı ve yaralı Alkibiades'in hayatını kurtardı."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -429,
+      "to": -399,
+      "event": "Atina'ya döndü; pazar yerinde ve spor alanlarında gençlerle tartışarak yaşadı. 399'da yargılandı ve öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "platon",
+      "type": "taught",
+      "note": "Platon yirmi yaşlarında Sokrates'in çevresine katıldı ve ölümüne kadar yanında kaldı."
+    },
+    {
+      "to": "diyojen",
+      "type": "influenced",
+      "note": "Diyojen, Sokrates'in öğrencisi Antisthenes'ten etkilendi; anlatıya göre Platon onu \"çıldırmış bir Sokrates\" diye anardı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "sofist",
+      "term": "sofist",
+      "meaning": "Antik Yunan'da para karşılığında konuşma ve tartışma sanatı öğreten öğretmen. Sonradan \"bilgiçlik taslayan, laf cambazı\" anlamını da kazandı.",
+      "root": {
+        "letters": "sophos",
+        "language": "Yunanca",
+        "meaning": "bilge, usta"
+      },
+      "related": [
+        {
+          "term": "felsefe",
+          "meaning": "philo-sophia: bilgelik sevgisi"
+        },
+        {
+          "term": "Sofya",
+          "meaning": "Ayasofya'daki gibi: bilgelik"
+        },
+        {
+          "term": "safsata",
+          "meaning": "Arapça üzerinden sofisma: aldatıcı akıl yürütme"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Socrates",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    {
+      "id": "wiki",
+      "title": "Sokrates",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Sokrates",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Socrates in Nuremberg Chronicle LXXIIv.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socrates_in_Nuremberg_Chronicle_LXXIIv.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: Sokrates",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.47,
+      "y": 0.34,
+      "size": 0.52
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

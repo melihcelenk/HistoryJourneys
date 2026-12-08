@@ -1,0 +1,159 @@
+{
+  "slug": "anaksimandros",
+  "nameTr": "Anaksimandros",
+  "nameEn": "Anaximander",
+  "wikiTitleTr": "Anaksimandros",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Coğrafyacı"
+  ],
+  "birth": {
+    "year": -610,
+    "place": "Milet"
+  },
+  "death": {
+    "year": -546,
+    "place": "Milet"
+  },
+  "summary": [
+    "Anaksimandros, MÖ 6. yüzyılda Milet'te yaşamış, Thales'in öğrencisi olan filozoftur.",
+    "Düşüncelerini yazıya geçiren ilk Yunan filozofu sayılır ve bilinen dünyanın ilk haritasını çizdiği anlatılır.",
+    "Her şeyin sınırsız ve belirsiz bir kaynaktan, apeiron'dan doğduğunu söyleyerek hocasının cevabını ilk kez eleştiren kişi oldu; felsefede tartışma onunla başladı."
+  ],
+  "actions": [
+    {
+      "id": "apeiron",
+      "year": -547,
+      "text": "Her şeyin kaynağının sınırsız bir şey olduğunu yazdı.",
+      "cause": "Hocası [[f:thales|Thales]] her şeyin sudan çıktığını söylemişti. Ama su ıslaktır, ateş ise kurudur; Anaksimandros birbirine karşıt şeylerin, karşıtlardan biri olan sudan nasıl çıkabileceğini sordu.",
+      "consequence": "Bunun yerine her şeyin kaynağını hiçbir belirli maddeye benzemeyen, sonsuz ve sınırsız bir şey olarak düşündü: [[c:apeiron|apeiron]]. Sıcak ile soğuk, ıslak ile kuru bu kaynaktan ayrılır ve aralarındaki dengeyi gözeterek yine ona döner. Görüşlerini düzyazıyla yazdı; bu eserden günümüze yalnız bir cümle ulaştı.",
+      "depth": "Anaksimandros'un kitabı kaybolmuştur; tek cümlesini ve görüşlerini yaklaşık bin yıl sonra yaşamış Simplikios, o da Aristoteles'in öğrencisi Theophrastos'tan aktarır. \"Doğa Üzerine\" adı da sonradan verilmiş olabilir. Bu yüzden apeiron'un tam olarak ne anlama geldiği bugün de tartışılır.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    },
+    {
+      "id": "dunya-haritasi",
+      "year": -547,
+      "text": "Bilinen dünyanın ilk haritasını çizdi.",
+      "cause": "Milet, Karadeniz'den İtalya'ya kadar onlarca koloni kurmuş bir denizci şehriydi. Gemiciler ve tüccarlar uzak kıyılar hakkında bilgi getiriyordu, ama bunlar hiç bir arada gösterilmemişti.",
+      "consequence": "Antik yazarlara göre Anaksimandros, Akdeniz'in çevresindeki kıyıları ve halkları gösteren ilk dünya haritasını çizdi. Dünyayı boşlukta hiçbir şeye dayanmadan duran, davul biçiminde bir silindir olarak düşündü. Milet'te ondan sonra gelen Hekataios haritayı geliştirdi ve coğrafya bir bilgi dalı olmaya başladı.",
+      "depth": "Harita günümüze ulaşmadı; onu gören kimse ayrıntısını anlatmamıştır. Babil'den daha eski bir dünya haritası (Babil Dünya Haritası) bilinmektedir; Anaksimandros'unki \"Yunanların ilk haritası\" diye anlaşılmalıdır.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -610,
+      "to": -610,
+      "event": "Milet'te doğdu."
+    },
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -547,
+      "to": -547,
+      "event": "Antik bir kronolojiye göre bu yıl 64 yaşındaydı ve görüşlerini yazıya geçirmişti."
+    },
+    {
+      "place": {
+        "slug": "milet",
+        "nameTr": "Milet",
+        "historicName": "Miletos",
+        "lat": 37.5303,
+        "lon": 27.2786
+      },
+      "precision": "city",
+      "from": -546,
+      "to": -546,
+      "event": "Bu yıldan kısa süre sonra öldüğü düşünülür; ölüm yılı kesin değildir."
+    }
+  ],
+  "relations": [
+    {
+      "to": "pisagor",
+      "type": "influenced",
+      "note": "Geç dönem biyografilere göre Pisagor gençliğinde Anaksimandros'u da dinledi; sayıyla ve düzenle kurulan evren fikri Milet'te başlayan soruların devamıdır."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "apeiron",
+      "term": "apeiron",
+      "meaning": "Anaksimandros'a göre her şeyin kendisinden doğduğu ve yine ona döndüğü sınırsız, belirsiz kaynak.",
+      "root": {
+        "letters": "a- + peras",
+        "language": "Yunanca",
+        "meaning": "sınırı olmayan"
+      },
+      "related": [
+        {
+          "term": "ateist",
+          "meaning": "a- olumsuzluk ekiyle: tanrısız"
+        },
+        {
+          "term": "anonim",
+          "meaning": "a- ile: adı olmayan"
+        },
+        {
+          "term": "perimetre",
+          "meaning": "çevre, sınır ölçüsü"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Anaximander",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Anaximander"
+    },
+    {
+      "id": "wiki",
+      "title": "Anaksimandros",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Anaksimandros",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Anaximander Mosaic (cropped, with sundial).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anaximander_Mosaic_(cropped,_with_sundial).jpg",
+    "title": "Trier'de bulunan Roma mozaiğinden ayrıntı: güneş saatiyle Anaksimandros",
+    "author": "Bilinmeyen Romalı mozaik ustası",
+    "created": "3. yüzyıl başı",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.42,
+      "y": 0.22,
+      "size": 0.42
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

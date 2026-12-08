@@ -24,8 +24,8 @@ import { Camera, easeOutCubic } from './pixi/Camera';
 import { RegionProjection, type WorldPoint } from './pixi/projection';
 import { createCloudShadowTexture, loadTerrainData, paintTerrain, type TerrainData } from './pixi/terrainPainter';
 
-/** Width of the painted map in pixels: detailed enough for dense phone screens, about 30 MB as a texture. */
-const WORLD_WIDTH = 3072;
+/** Width of the painted map in pixels: the largest texture most phones accept (4096), about 40 MB. */
+const WORLD_WIDTH = 4096;
 const HOME_SCALE = 1.1;
 const WHEEL_ZOOM_STEP = 1.0015;
 /** Cloud shadows drift this many pixels per second. */

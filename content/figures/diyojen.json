@@ -1,0 +1,154 @@
+{
+  "slug": "diyojen",
+  "nameTr": "Diyojen",
+  "nameEn": "Diogenes of Sinope",
+  "wikiTitleTr": "Diyojen",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -412,
+    "place": "Sinop"
+  },
+  "death": {
+    "year": -323,
+    "place": "Korint"
+  },
+  "summary": [
+    "Sinoplu Diyojen, MÖ 412 dolaylarında Karadeniz kıyısındaki Sinop'ta doğan ve Kinik okulunun en ünlü temsilcisi olan filozoftur.",
+    "Atina'da bir küpün içinde yaşadı, bütün malını bir pelerin ve bir değnekle sınırladı ve gün ortasında elinde fenerle \"insan arıyorum\" dediği anlatılır.",
+    "Toplumun alışkanlıklarını hiçe sayıp doğaya uygun, sade bir hayatın mutluluğa yettiğini savundu; bu fikir Kıbrıslı Zenon'un kurduğu Stoacılığa geçti."
+  ],
+  "actions": [
+    {
+      "id": "sinoptan-surgun",
+      "year": -362,
+      "text": "Sinop'tan sürüldü ve Atina'ya yerleşti.",
+      "cause": "Babası Hikesias, Sinop'ta para basımından sorumlu bir bankerdi. Şehrin paralarında sahtecilik yapıldığı ortaya çıktı; antik anlatılara göre babası, bir anlatıya göre de Diyojen'in kendisi paranın değerini bozmuştu.",
+      "consequence": "Diyojen sürgüne gönderildi ve Atina'ya geldi. Burada [[f:sokrates|Sokrates]]'in öğrencisi Antisthenes'in sade hayat öğretisine katıldı. \"Paranın değerini bozmak\" sonradan onun felsefesinin simgesi oldu: Diyojen toplumun kurallarının, ünün ve zenginliğin sahte değerini bozmayı kendine iş edindi.",
+      "depth": "Sinop'ta bulunan, üzerinde kesik izleri olan 4. yüzyıl sikkeleri sahtecilik hikâyesinin gerçek bir olaya dayanabileceğini gösterir. Diyojen'in Antisthenes'in öğrencisi olduğu ise tartışmalıdır: Antisthenes Diyojen Atina'ya geldiğinde ölmüş olabilir.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    },
+    {
+      "id": "kupte-yasam",
+      "year": -340,
+      "text": "Küpte yaşayarak sade hayatın yeterli olduğunu gösterdi.",
+      "cause": "Atina zengin bir şehirdi; insanlar ün, mal ve makam peşindeydi. Diyojen mutluluğun bunlarla değil, insanın ihtiyaçlarını en aza indirmesiyle geldiğine inanıyordu.",
+      "consequence": "Bir tapınağın yanında yatırılmış büyük bir toprak küpün içinde uyudu, yemeğini sokakta yedi. Bir çocuğun suyu avucuyla içtiğini görünce tek kabını da attığı anlatılır. Köpek gibi utanmadan yaşadığı için ona \"köpek\" dendi ve izleyicileri [[c:kinik|Kinik]] diye anıldı; öğrencisi Krates bu yaşamı [[f:zenon-kition|Kıbrıslı Zenon]]'a öğretti.",
+      "depth": "Diyojen hakkındaki hikâyelerin çoğu ölümünden yüzyıllar sonra Diogenes Laertios'un derlediği anekdotlardır ve birçoğunun uydurma olduğu düşünülür. İskender'in onu Korint'te ziyaret edip bir dileği olup olmadığını sorduğu ve Diyojen'in \"gölge etme, başka ihsan istemem\" dediği ünlü hikâye de bunlardandır.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "sinop",
+        "nameTr": "Sinop",
+        "historicName": "Sinope",
+        "lat": 42.0231,
+        "lon": 35.1531
+      },
+      "precision": "city",
+      "from": -412,
+      "to": -363,
+      "event": "Sinop'ta bir bankerin oğlu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -362,
+      "to": -337,
+      "event": "Sahtecilik olayından sonra sürgün olarak Atina'ya geldi; sokakta, bir küpün içinde yaşadı."
+    },
+    {
+      "place": {
+        "slug": "korint",
+        "nameTr": "Korint",
+        "historicName": "Korinthos",
+        "lat": 37.906,
+        "lon": 22.879
+      },
+      "precision": "city",
+      "from": -336,
+      "to": -323,
+      "event": "Hayatının son yıllarını Korint'te geçirdi; anlatıya göre köle olarak satılmış ve Xeniades'in çocuklarına öğretmenlik yapmıştı. Orada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "zenon-kition",
+      "type": "influenced",
+      "note": "Kıbrıslı Zenon, Diyojen'in öğrencisi Krates'ten ders aldı; Stoacıların doğaya uygun yaşam fikri Kinik yaşamdan gelir."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "kinik",
+      "term": "kinik",
+      "meaning": "Diyojen'in temsil ettiği, toplumun kurallarını hiçe sayarak doğaya uygun yaşamayı öğütleyen akım. Bugün \"her şeye kuşkuyla ve alayla bakan\" anlamında da kullanılır.",
+      "root": {
+        "letters": "kyon / kynikos",
+        "language": "Yunanca",
+        "meaning": "köpek / köpek gibi"
+      },
+      "related": [
+        {
+          "term": "sinizm",
+          "meaning": "aynı kökten: insanlara güvenmeyen alaycılık"
+        },
+        {
+          "term": "kinizm",
+          "meaning": "Kinik felsefe"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Diogenes",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Diogenes-Greek-philosopher"
+    },
+    {
+      "id": "wiki",
+      "title": "Diyojen",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Diyojen",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Jean-Léon Gérôme - Diogenes - Walters 37131.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean-Léon_Gérôme_-_Diogenes_-_Walters_37131.jpg",
+    "title": "\"Diyojen\" adlı yağlıboya tablo (Walters Sanat Müzesi)",
+    "author": "Jean-Léon Gérôme",
+    "created": "1860",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.41,
+      "y": 0.42,
+      "size": 0.3
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

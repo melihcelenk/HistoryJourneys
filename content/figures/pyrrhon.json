@@ -1,0 +1,152 @@
+{
+  "slug": "pyrrhon",
+  "nameTr": "Pyrrhon",
+  "nameEn": "Pyrrho of Elis",
+  "wikiTitleTr": "Firon",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -360,
+    "place": "Elis"
+  },
+  "death": {
+    "year": -270,
+    "place": "Elis"
+  },
+  "summary": [
+    "Elisli Pyrrhon, Firon adıyla da bilinen, MÖ 360 dolaylarında Mora yarımadasındaki Elis'te doğan filozoftur.",
+    "Büyük İskender'in ordusuyla Hindistan'a kadar gitti ve orada çıplak bilgelerle karşılaştı.",
+    "Hiçbir şey hakkında kesin yargıda bulunmamanın insanı huzura kavuşturduğunu öğretti; adı kuşkuculuğun, Septisizmin ilk biçimine verildi."
+  ],
+  "actions": [
+    {
+      "id": "hindistan-seferi",
+      "year": -327,
+      "text": "İskender'in ordusuyla Hindistan'a gitti.",
+      "cause": "Pyrrhon gençliğinde ressamdı, sonra Abderalı Anaksarkhos'un öğrencisi oldu. Anaksarkhos, 334'te Asya'ya geçen Büyük İskender'in yanındaki bilginlerdendi ve Pyrrhon da hocasıyla birlikte sefere katıldı.",
+      "consequence": "Ordu İran'ı aşıp 327'de Hindistan'a, bugünkü Pakistan'daki Taksila çevresine ulaştı. Pyrrhon burada Yunanların \"çıplak bilgeler\" dediği, her şeye karşı kayıtsız yaşayan Hint çilecileriyle tanıştı. Yunanistan'a döndüğünde dünyadan el etek çekmiş, sakin bir hayat sürdü.",
+      "depth": "Hint bilgelerinin Pyrrhon'un düşüncesini ne kadar etkilediği tartışmalıdır. Bazı araştırmacılar onun üç temel görüşünün Budizm'in \"üç işaret\" öğretisine çok benzediğini öne sürer; bazıları ise kuşkuculuğun kökünü Yunan düşüncesinin içinde, Demokritos'ta arar.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "yargiyi-askiya-almak",
+      "year": -320,
+      "text": "Kesin yargıdan kaçınmanın huzur getirdiğini öğretti.",
+      "cause": "[[f:platon|Platon]] ve [[f:aristoteles|Aristoteles]] gerçeğin bilinebileceğini savunan büyük sistemler kurmuştu, ama filozoflar en temel sorularda bile birbirine karşı çıkıyordu. Pyrrhon, her görüşün karşısına eşit güçte bir karşı görüş konabildiğini gördü.",
+      "consequence": "Şeylerin gerçekte nasıl olduğunu bilemeyeceğimizi, bu yüzden hiçbir şey hakkında \"budur\" diye kesin konuşmamamız gerektiğini söyledi. Yargıyı askıya almanın (epokhe) kişiyi kaygıdan kurtardığını ve sarsılmaz bir dinginlik verdiğini öğretti. Elis halkı ona o kadar saygı duydu ki onu başrahip yaptı ve filozoflara vergi muafiyeti tanıdı; bu kuşkucu tavır [[c:septik|septisizm]] olarak bugüne kadar geldi.",
+      "depth": "Pyrrhon hiçbir şey yazmadı; görüşlerini öğrencisi Timon'un şiirlerinden ve beş yüzyıl sonra kuşkuculuğu sistemli hâle getiren Sextus Empiricus'tan öğreniyoruz. Önüne çıkan arabadan ya da uçurumdan bile kaçınmadığı, dostlarının onu koruduğu hikâyeleri ise onu gülünç göstermek için uydurulmuş olabilir.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "elis",
+        "nameTr": "Elis",
+        "lat": 37.8915,
+        "lon": 21.3725
+      },
+      "precision": "city",
+      "from": -360,
+      "to": -335,
+      "event": "Elis'te doğdu; önce ressamlık yaptı, sonra Anaksarkhos'un öğrencisi oldu."
+    },
+    {
+      "place": {
+        "slug": "taksila",
+        "nameTr": "Taksila",
+        "historicName": "Taxila",
+        "lat": 33.7458,
+        "lon": 72.8397
+      },
+      "precision": "region",
+      "from": -327,
+      "to": -325,
+      "event": "İskender'in ordusuyla Hindistan'a ulaştı ve Hint çilecileriyle tanıştı."
+    },
+    {
+      "place": {
+        "slug": "elis",
+        "nameTr": "Elis",
+        "lat": 37.8915,
+        "lon": 21.3725
+      },
+      "precision": "city",
+      "from": -322,
+      "to": -270,
+      "event": "Elis'e döndü; kız kardeşiyle sade bir hayat sürdü, başrahip yapıldı ve 90 yaşlarında öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "epikuros",
+      "type": "influenced",
+      "note": "Epikuros'un hocası Nausiphanes Pyrrhon'un izleyicisiydi; Epikuros Pyrrhon'un yaşayışına hayrandı ve sık sık onu sorardı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "septik",
+      "term": "septik",
+      "meaning": "Kuşkucu; kesin bilgiye ulaşılabileceğinden şüphe eden. Pyrrhon'un izleyicilerine bu ad verildi.",
+      "root": {
+        "letters": "skeptikos",
+        "language": "Yunanca",
+        "meaning": "araştıran, inceleyen"
+      },
+      "related": [
+        {
+          "term": "septisizm",
+          "meaning": "kuşkuculuk"
+        },
+        {
+          "term": "skop",
+          "meaning": "teleskop, mikroskop: bakmak, incelemek"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Pyrrho",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/pyrrho/"
+    },
+    {
+      "id": "wiki",
+      "title": "Firon",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Firon",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Pyrrho in Thomas Stanley History of Philosophy.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrrho_in_Thomas_Stanley_History_of_Philosophy.jpg",
+    "title": "Thomas Stanley'nin \"Felsefe Tarihi\" kitabından gravür: Pyrrhon",
+    "author": "Bilinmiyor",
+    "created": "1655 dolayları",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.2,
+      "size": 0.4
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

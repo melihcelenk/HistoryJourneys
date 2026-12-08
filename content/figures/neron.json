@@ -1,0 +1,155 @@
+{
+  "slug": "neron",
+  "nameTr": "Neron",
+  "nameEn": "Nero",
+  "wikiTitleTr": "Neron",
+  "kind": "leader",
+  "roles": [
+    "Roma imparatoru"
+  ],
+  "birth": {
+    "year": 37,
+    "place": "Antium"
+  },
+  "death": {
+    "year": 68,
+    "place": "Roma"
+  },
+  "reign": {
+    "from": 54,
+    "to": 68
+  },
+  "summary": [
+    "Neron, 54'te 16 yaşında tahta çıkan ve 68'e kadar hüküm süren, Augustus'un kurduğu hanedanın son Roma imparatorudur.",
+    "Hocası Seneca'nın danışmanlığında başlayan saltanatı, annesini öldürtmesi ve 64'teki büyük Roma yangını ile karanlık bir ün kazandı.",
+    "Ayaklanan ordular karşısında 68'de kendini öldürdü; ardından Roma bir yıl içinde dört imparator gördü ve Neron'un adı zalim hükümdarın simgesi oldu."
+  ],
+  "actions": [
+    {
+      "id": "roma-yangini",
+      "year": 64,
+      "text": "Büyük Roma yangınından sonra şehri yeniden kurdurdu.",
+      "cause": "Temmuz 64'te Roma'nın Circus Maximus çevresindeki dükkânlarda başlayan yangın altı gün sürdü; şehrin 14 bölgesinden üçü tamamen, yedisi kısmen yandı. Yangın başladığında Neron Roma'da değil, doğduğu şehir Antium'daydı.",
+      "consequence": "Neron Roma'ya dönüp evsizler için sarayının bahçelerini açtı ve tahıl fiyatını düşürdü. Şehri geniş caddeler ve taş binalarla yeniden kurdurdu, ama yanan alanın büyük bir kısmına \"Altın Ev\" adlı dev bir saray yaptırdı. Halk arasında yangını sarayına yer açmak için Neron'un çıkarttığı söylentisi yayılınca suçu Roma'daki Hristiyanlara yükledi ve birçoğunu ağır işkencelerle öldürttü.",
+      "depth": "Neron'un yangını çıkardığı ya da şehir yanarken lir çalıp şarkı söylediği anlatıları, onun ölümünden onlarca yıl sonra yazan Suetonius ve Cassius Dio'da geçer; Tacitus bunu yalnız bir söylenti olarak verir. Tarihçilerin çoğu bugün yangının kaza olduğunu düşünür. Hristiyanlara yönelik bu kovuşturma, Roma kaynaklarında Hristiyanlardan söz eden ilk kayıtlardandır.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    },
+    {
+      "id": "yunanistan-gezisi",
+      "year": 67,
+      "text": "Yunanistan'da yarışmalara katıldı ve Korint Kanalı'nı açtırmaya başladı.",
+      "cause": "Neron kendini her şeyden önce bir sanatçı, şarkıcı ve araba yarışçısı olarak görüyordu ve Yunan kültürüne hayrandı. Romalı soylular ise bir imparatorun sahneye çıkmasını utanç verici buluyordu.",
+      "consequence": "66'da Yunanistan'a gitti; Olympia'daki oyunlar dahil büyük yarışmaların hepsine katıldı, düştüğü araba yarışında bile birinci ilan edildi. Korint'te Yunanlara vergi muafiyeti ilan etti ve kendi eliyle altın bir kürekle Korint Kanalı'nın ilk toprağını kazdı. Bu sırada Roma'daki muhalefet büyüdü; döndükten birkaç ay sonra Galya ve İspanya'daki valiler ayaklandı ve senato onu \"halk düşmanı\" ilan etti.",
+      "depth": "Korint Kanalı Neron'un ölümüyle yarım kaldı; ancak 1893'te açılabildi. Neron'u anlatan antik yazarların hepsi onu deviren soylu sınıfın bakış açısını taşır; bazı tarihçilere göre halk arasında sevilen bir imparatordu ve ölümünden sonra onun geri döneceğine inanan \"sahte Neron\"lar çıktı.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "anzio",
+        "nameTr": "Anzio",
+        "historicName": "Antium",
+        "lat": 41.4475,
+        "lon": 12.6276
+      },
+      "precision": "city",
+      "from": 37,
+      "to": 37,
+      "event": "15 Aralık'ta Antium'da Lucius Domitius Ahenobarbus adıyla doğdu."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 49,
+      "to": 66,
+      "event": "Annesi Agrippina'nın imparator Claudius ile evlenmesiyle sarayda büyüdü; 54'te imparator oldu."
+    },
+    {
+      "place": {
+        "slug": "olympia",
+        "nameTr": "Olimpia",
+        "historicName": "Olympia",
+        "lat": 37.6386,
+        "lon": 21.63
+      },
+      "precision": "region",
+      "from": 67,
+      "to": 67,
+      "event": "Olympia oyunlarına katıldı ve araba yarışında düştüğü hâlde birinci ilan edildi."
+    },
+    {
+      "place": {
+        "slug": "korint",
+        "nameTr": "Korint",
+        "historicName": "Korinthos",
+        "lat": 37.906,
+        "lon": 22.879
+      },
+      "precision": "city",
+      "from": 67,
+      "to": 67,
+      "event": "Yunanlara özgürlük ilan etti ve Korint Kanalı'nın kazısını başlattı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 68,
+      "to": 68,
+      "event": "Ayaklanma büyüyünce Roma dışındaki bir köşkte 9 Haziran'da kendini öldürdü."
+    }
+  ],
+  "relations": [],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Nero",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Nero-Roman-emperor"
+    },
+    {
+      "id": "wiki",
+      "title": "Neron",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Neron",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Keizer Nero Nero (titel op object) Liber Chronicarum (serietitel), RP-P-2016-49-44-3.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keizer_Nero_Nero_(titel_op_object)_Liber_Chronicarum_(serietitel),_RP-P-2016-49-44-3.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: Neron (Rijksmuseum)",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "CC0",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.31,
+      "size": 0.45
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

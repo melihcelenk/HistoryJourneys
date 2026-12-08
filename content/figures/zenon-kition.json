@@ -1,0 +1,155 @@
+{
+  "slug": "zenon-kition",
+  "nameTr": "Kıbrıslı Zenon",
+  "nameEn": "Zeno of Citium",
+  "wikiTitleTr": "Kıbrıslı Zenon",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Stoacılığın kurucusu"
+  ],
+  "birth": {
+    "year": -334,
+    "place": "Kition"
+  },
+  "death": {
+    "year": -262,
+    "place": "Atina"
+  },
+  "summary": [
+    "Kıbrıslı Zenon, MÖ 334'te Kıbrıs'taki Kition'da, bugünkü Larnaka'da doğan ve Stoacılığı kuran filozoftur.",
+    "Bir gemi kazasıyla Atina'ya düştü ve derslerini pazar yerindeki renkli sütunlu bir galeride, Stoa'da verdi.",
+    "Erdemin tek iyi olduğunu ve elde olmayan şeyler karşısında sarsılmamayı öğretti; Stoacılık Roma'da Seneca'dan imparator Marcus Aurelius'a kadar yönetenlerin felsefesi oldu."
+  ],
+  "actions": [
+    {
+      "id": "gemi-kazasi",
+      "year": -312,
+      "text": "Bir gemi kazasından sonra Atina'da felsefeye yöneldi.",
+      "cause": "Zenon, Fenike kökenli bir tüccar ailesinin oğluydu ve babasının ticaretini sürdürüyordu. Anlatıya göre Fenike'den Pire'ye mor boya taşıyan gemisi batınca 22 yaşında yükünü kaybederek Atina'da kaldı.",
+      "consequence": "Bir kitapçıda Ksenofon'un [[f:sokrates|Sokrates]]'i anlattığı kitabı okudu ve \"Böyle adamlar nerede bulunur?\" diye sordu. Kitapçı tam o sırada geçmekte olan Kinik Krates'i gösterdi; Zenon onun öğrencisi oldu. Sonradan \"Gemi kazası yaşadığımda iyi bir yolculuk yapmışım\" dediği anlatılır.",
+      "depth": "Gemi kazası ve kitapçı hikâyesi Diogenes Laertios'ta geçer ve ayrıntıları süslenmiş olabilir. Zenon Krates'ten başka Megaralı Stilpon'dan ve Platon'un Akademi'sinden de ders aldı; Stoacılık bu farklı okulların birleşimidir.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    },
+    {
+      "id": "stoa",
+      "year": -300,
+      "text": "Atina'daki Boyalı Stoa'da kendi okulunu kurdu.",
+      "cause": "Atina'da [[f:epikuros|Epikuros]]'un Bahçesi gibi okullar mutluluğun yolunu öğretiyordu. Zenon ise [[f:diyojen|Diyojen]]'in izleyicilerinden öğrendiği doğaya uygun yaşama fikrini, evrenin akılla yönetildiği düşüncesiyle birleştirdi.",
+      "consequence": "Derslerini pazar yerindeki, duvarları savaş resimleriyle süslü galeride, Stoa Poikile'de verdi; izleyicilerine bu yüzden [[c:stoaci|Stoacı]] dendi. Erdemin tek gerçek iyi olduğunu, zenginlik, sağlık ve ün gibi şeylerin ise elimizde olmadığını, bunlara karşı sakin kalmak gerektiğini öğretti. Atinalılar ona şehrin anahtarlarını teslim etti ve ölünce altın bir taç ve kamu masrafıyla bir mezar kararlaştırdı.",
+      "depth": "Zenon'un yazdığı \"Devlet\" adlı kitap kaybolmuştur; görüşlerini sonraki Stoacılardan öğreniyoruz. Bugün \"stoacı\" kelimesi acıya sızlanmadan katlanan kişi için kullanılır; bu, öğretinin yalnız bir yüzüdür.",
+      "sources": [
+        "britannica",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "kition",
+        "nameTr": "Larnaka",
+        "historicName": "Kition",
+        "lat": 34.9167,
+        "lon": 33.6333
+      },
+      "precision": "city",
+      "from": -334,
+      "to": -313,
+      "event": "Kıbrıs'taki Kition'da Fenike kökenli bir tüccarın oğlu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -312,
+      "to": -301,
+      "event": "Gemisi batınca Atina'da kaldı; Kinik Krates'in, sonra başka hocaların öğrencisi oldu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "district",
+      "from": -300,
+      "to": -262,
+      "event": "Pazar yerindeki Boyalı Stoa'da ders verdi; Atina'da öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "seneca",
+      "type": "influenced",
+      "note": "Seneca, Zenon'un kurduğu Stoa okulunun Roma'daki en tanınmış yazarı oldu."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "stoaci",
+      "term": "Stoacı",
+      "meaning": "Zenon'un okulunun izleyicisi. Bugün acıya ve sıkıntıya sızlanmadan katlanan kişi için de kullanılır.",
+      "root": {
+        "letters": "stoa",
+        "language": "Yunanca",
+        "meaning": "sütunlu, üstü örtülü galeri"
+      },
+      "related": [
+        {
+          "term": "Stoacılık",
+          "meaning": "Zenon'un kurduğu felsefe okulu"
+        },
+        {
+          "term": "stoik",
+          "meaning": "Batı dillerinde: sabırlı, soğukkanlı"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "britannica",
+      "title": "Zeno of Citium",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/biography/Zeno-of-Citium"
+    },
+    {
+      "id": "wiki",
+      "title": "Kıbrıslı Zenon",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/K%C4%B1br%C4%B1sl%C4%B1_Zenon",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Zeno of Citium Nuremberg Chronicle.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeno_of_Citium_Nuremberg_Chronicle.jpg",
+    "title": "Nürnberg Kroniği'nden tahta baskı: Zenon",
+    "author": "Michael Wolgemut ve Wilhelm Pleydenwurff",
+    "created": "1493",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.45,
+      "y": 0.38,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

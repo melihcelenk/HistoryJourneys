@@ -2,7 +2,7 @@
 export const MAP_REGION = {
   west: -14,
   south: 8,
-  east: 74,
+  east: 125,
   north: 62,
 } as const;
 

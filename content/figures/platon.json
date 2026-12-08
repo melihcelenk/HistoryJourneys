@@ -1,0 +1,197 @@
+{
+  "slug": "platon",
+  "nameTr": "Platon",
+  "nameEn": "Plato",
+  "wikiTitleTr": "Platon",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -427,
+    "place": "Atina"
+  },
+  "death": {
+    "year": -347,
+    "place": "Atina"
+  },
+  "summary": [
+    "Platon, Eflatun adıyla da bilinen, MÖ 427'de Atina'da soylu bir ailede doğan filozoftur.",
+    "Hocası Sokrates'in ölümünden sonra onu konuşturan diyaloglar yazdı ve Atina'da Akademi adlı okulu kurdu.",
+    "Gördüğümüz dünyanın, değişmeyen idelerin gölgesi olduğunu öğretti; öğrencisi Aristoteles ile birlikte Batı'nın ve İslam dünyasının felsefesini iki bin yıl biçimlendirdi."
+  ],
+  "actions": [
+    {
+      "id": "akademi",
+      "year": -387,
+      "text": "Atina'da Akademi adlı okulu kurdu.",
+      "cause": "Hocası [[f:sokrates|Sokrates]] 399'da idam edilince Platon Atina'dan ayrıldı ve yıllarca yolculuk etti. Sicilya'daki Siraküza'da tiran I. Dionysios'u adil bir yönetici yapmaya çalıştı, ama başaramadı; bir anlatıya göre köle olarak satıldı ve bir dostu tarafından kurtarıldı.",
+      "consequence": "Atina'ya dönünce şehrin dışında, kahraman Akademos'a adanmış zeytinlikte bir okul kurdu: [[c:akademi|Akademi]]. Burada matematik, gökbilim ve felsefe birlikte çalışıldı; öğrenciler arasında [[f:aristoteles|Aristoteles]] yirmi yıl kaldı. Okul farklı biçimlerde yaklaşık 900 yıl yaşadı.",
+      "depth": "Akademi'nin kuruluş tarihi kesin değildir; 387 en çok kabul gören yıldır. Akademi'nin bugünkü anlamda bir üniversite olmadığı, belirli bir programı ya da diploması bulunmadığı unutulmamalıdır. 529'da imparator I. Justinianus'un okulu kapattığı sık söylenir; bazı tarihçilere göre okul o tarihte zaten çok zayıflamıştı.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "devlet-ve-ideler",
+      "year": -375,
+      "text": "\"Devlet\" adlı eserinde idealar kuramını ve filozofların yönettiği bir şehri anlattı.",
+      "cause": "Platon gençliğinde Atina demokrasisinin savaş kaybettiğini, Otuz Tiran'ın zulmünü ve en sonunda hocasının idam edilişini görmüştü. Ayrıca [[f:pisagor|Pisagor]]cuların sayı ve düzen üzerine düşüncelerini tanımıştı.",
+      "consequence": "\"Devlet\"te insanların bir mağarada zincirli oturup duvardaki gölgeleri gerçek sandıkları bir benzetme yaptı: duyularımızla gördüğümüz dünya, değişmeyen \"idelerin\" gölgesidir. Adil bir şehri ancak bu gerçeği görmüş filozofların yönetebileceğini yazdı. Mağara benzetmesi ve ideal devlet tartışması bugün de felsefe derslerinin ilk konularındandır.",
+      "depth": "Platon'un eserlerinin yazılış sırası ve tarihleri tahminidir; \"Devlet\" genellikle 375 dolaylarına konur. Diyaloglarda konuşan hep Sokrates olduğu için hangi görüşün Platon'un kendisine ait olduğu tartışılır. Ünlü sözü \"Geometri bilmeyen giremez\" yazısının Akademi'nin kapısında bulunduğu da ancak çok sonraki yazarlarda geçer.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -427,
+      "to": -400,
+      "event": "Atina'da soylu bir ailede doğdu; yirmi yaşlarında Sokrates'in çevresine katıldı."
+    },
+    {
+      "place": {
+        "slug": "megara",
+        "nameTr": "Megara",
+        "lat": 37.996,
+        "lon": 23.344
+      },
+      "precision": "city",
+      "from": -399,
+      "to": -399,
+      "event": "Sokrates'in idamından sonra öbür öğrencilerle birlikte Megara'ya gitti."
+    },
+    {
+      "place": {
+        "slug": "sirakuza",
+        "nameTr": "Siraküza",
+        "historicName": "Syrakousai",
+        "lat": 37.0755,
+        "lon": 15.2866
+      },
+      "precision": "city",
+      "from": -388,
+      "to": -387,
+      "event": "Sicilya'ya gitti; Siraküza tiranı I. Dionysios ile anlaşamadı."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -387,
+      "to": -368,
+      "event": "Atina'ya döndü ve Akademi'yi kurdu."
+    },
+    {
+      "place": {
+        "slug": "sirakuza",
+        "nameTr": "Siraküza",
+        "historicName": "Syrakousai",
+        "lat": 37.0755,
+        "lon": 15.2866
+      },
+      "precision": "city",
+      "from": -367,
+      "to": -361,
+      "event": "Genç tiran II. Dionysios'u eğitmek için iki kez Siraküza'ya gitti; ikisi de hayal kırıklığıyla bitti."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -360,
+      "to": -347,
+      "event": "Atina'da Akademi'de öğretmeyi ve yazmayı sürdürdü; 80 yaşlarında öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "aristoteles",
+      "type": "taught",
+      "note": "Aristoteles 17 yaşında Akademi'ye girdi ve Platon ölene kadar yirmi yıl orada kaldı."
+    },
+    {
+      "to": "zenon-kition",
+      "type": "influenced",
+      "note": "Kıbrıslı Zenon Platon'un Akademi'sinde onun ardılı Polemon'dan da ders aldı; Stoacıların evren anlatısı Platon'un \"Timaios\"una çok şey borçludur."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "akademi",
+      "term": "akademi",
+      "meaning": "Platon'un okulunun adı; bugün bilim kurumu, yüksekokul ya da bilim insanları topluluğu.",
+      "root": {
+        "letters": "Akademos",
+        "language": "Yunanca",
+        "meaning": "okulun kurulduğu zeytinliğin adandığı kahraman"
+      },
+      "related": [
+        {
+          "term": "akademisyen",
+          "meaning": "üniversitede öğreten ve araştıran kişi"
+        },
+        {
+          "term": "akademik",
+          "meaning": "bilimsel, öğretimle ilgili"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Plato",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/plato/"
+    },
+    {
+      "id": "wiki",
+      "title": "Platon",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Platon",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Plato by Raphael.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plato_by_Raphael.png",
+    "title": "Raffaello'nun \"Atina Okulu\" freskinden ayrıntı: Platon",
+    "author": "Raffaello Sanzio",
+    "created": "1509-1511",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.55,
+      "y": 0.3,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

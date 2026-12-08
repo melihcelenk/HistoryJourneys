@@ -1,0 +1,201 @@
+{
+  "slug": "aristoteles",
+  "nameTr": "Aristoteles",
+  "nameEn": "Aristotle",
+  "wikiTitleTr": "Aristoteles",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Bilim insanı"
+  ],
+  "birth": {
+    "year": -384,
+    "place": "Stagira"
+  },
+  "death": {
+    "year": -322,
+    "place": "Halkida"
+  },
+  "summary": [
+    "Aristoteles, Aristo adıyla da bilinen, MÖ 384'te Makedonya'daki Stagira'da doğan filozof ve bilim insanıdır.",
+    "Platon'un Akademi'sinde yirmi yıl okudu, genç İskender'e hocalık yaptı ve Atina'da Lykeion adlı kendi okulunu kurdu.",
+    "Mantıktan biyolojiye, fizikten siyasete yazdığı eserler İslam dünyasında \"Muallim-i Evvel\", yani ilk öğretmen diye anılmasını sağladı ve 17. yüzyıla kadar bilimin temeli kaldı."
+  ],
+  "actions": [
+    {
+      "id": "lykeion",
+      "year": -335,
+      "text": "Atina'da Lykeion adlı okulunu kurdu.",
+      "cause": "Hocası [[f:platon|Platon]] 347'de ölünce Akademi'nin başına Aristoteles değil, Platon'un yeğeni geçti. Aristoteles Atina'dan ayrılıp Assos'a ve Midilli'ye gitti, sonra Makedonya kralı II. Filip'in çağrısıyla oğlu İskender'e hocalık yaptı. İskender 336'da kral olunca Aristoteles Atina'ya döndü.",
+      "consequence": "Şehrin dışında, Apollon Lykeios'a adanmış bir spor alanında kendi okulunu açtı: [[c:lise|Lykeion]]. Derslerini yürüyerek verdiği anlatıldığı için öğrencilerine \"gezinenler\" anlamında Peripatetikler denildi. Okulda yüzlerce hayvan incelendi, 158 şehrin anayasası toplandı ve bilgi dallarına göre ayrılmış ilk büyük kütüphanelerden biri kuruldu.",
+      "depth": "Aristoteles'ten kalan eserlerin çoğu yayımlanmak için yazılmış kitaplar değil, ders notlarıdır; yayımladığı diyaloglar kaybolmuştur. Notlar MÖ 1. yüzyılda Rodoslu Andronikos tarafından düzenlenip bugünkü kitap adlarını aldı.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "mantik",
+      "year": -330,
+      "text": "Doğru akıl yürütmenin kurallarını yazarak mantığı bir bilim yaptı.",
+      "cause": "Atina'da mahkemede ve mecliste ikna sanatı çok değerliydi; sofistler her görüşü savunmayı öğretiyordu. [[f:zenon-elea|Elealı Zenon]] gibi düşünürler de doğru görünen adımlarla akla aykırı sonuçlara varılabileceğini göstermişti. Doğru bir akıl yürütmeyi yanlışından ayıracak kurallar yoktu.",
+      "consequence": "Aristoteles \"Bütün insanlar ölümlüdür; Sokrates insandır; öyleyse Sokrates ölümlüdür\" biçimindeki çıkarımları, yani kıyası inceledi ve hangi biçimlerin her zaman doğru sonuç verdiğini gösterdi. Bu çalışmalar sonradan \"Organon\", yani \"alet\" adıyla toplandı. İslam dünyasında Farabi ve İbn Sina bu mantığı medrese eğitiminin temeli yaptı.",
+      "depth": "Aristoteles'in mantığı 19. yüzyıla kadar neredeyse hiç değişmeden okutuldu; Kant bile mantığın Aristoteles'ten beri bir adım ilerlemediğini yazmıştı. Matematiksel mantık 19. yüzyılın sonunda Frege ile başlayınca Aristoteles'in kıyas mantığı daha geniş bir sistemin küçük bir parçası olarak görülmeye başlandı.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "stagira",
+        "nameTr": "Stagira",
+        "historicName": "Stageira",
+        "lat": 40.5317,
+        "lon": 23.7525
+      },
+      "precision": "city",
+      "from": -384,
+      "to": -368,
+      "event": "Makedonya kralının hekimi Nikomakhos'un oğlu olarak Stagira'da doğdu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -367,
+      "to": -347,
+      "event": "17 yaşında Atina'ya gelip Platon'un Akademi'sine girdi ve yirmi yıl orada kaldı."
+    },
+    {
+      "place": {
+        "slug": "assos",
+        "nameTr": "Behramkale",
+        "historicName": "Assos",
+        "lat": 39.4889,
+        "lon": 26.3373
+      },
+      "precision": "city",
+      "from": -347,
+      "to": -345,
+      "event": "Platon ölünce Atina'dan ayrıldı; Assos'ta hükümdar Hermeias'ın yanında yaşadı ve onun yeğeniyle evlendi."
+    },
+    {
+      "place": {
+        "slug": "midilli",
+        "nameTr": "Midilli",
+        "historicName": "Mytilene",
+        "lat": 39.108,
+        "lon": 26.555
+      },
+      "precision": "city",
+      "from": -345,
+      "to": -343,
+      "event": "Midilli adasında öğrencisi Theophrastos ile birlikte deniz canlılarını inceledi."
+    },
+    {
+      "place": {
+        "slug": "mieza",
+        "nameTr": "Mieza (Naousa yakınları)",
+        "historicName": "Mieza",
+        "lat": 40.63,
+        "lon": 22.1
+      },
+      "precision": "region",
+      "from": -343,
+      "to": -340,
+      "event": "II. Filip'in çağrısıyla Mieza'da genç İskender'e hocalık yaptı."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -335,
+      "to": -323,
+      "event": "Atina'ya döndü ve Lykeion'u kurdu."
+    },
+    {
+      "place": {
+        "slug": "halkida",
+        "nameTr": "Halkida",
+        "historicName": "Khalkis",
+        "lat": 38.4636,
+        "lon": 23.6025
+      },
+      "precision": "city",
+      "from": -322,
+      "to": -322,
+      "event": "İskender ölünce Atina'da Makedon karşıtlığı yükseldi; \"Atinalıların felsefeye ikinci kez suç işlemesine izin vermeyeceğini\" söyleyerek Halkida'ya çekildi ve orada öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "lise",
+      "term": "lise",
+      "meaning": "Bugün ortaöğretim okulu. Adı, Aristoteles'in Atina'daki okulu Lykeion'dan Fransızca lycée yoluyla gelir.",
+      "root": {
+        "letters": "Lykeion",
+        "language": "Yunanca",
+        "meaning": "Apollon Lykeios'a adanmış yer"
+      },
+      "related": [
+        {
+          "term": "lycée",
+          "meaning": "Fransızca: lise"
+        },
+        {
+          "term": "Galatasaray Lisesi",
+          "meaning": "1868'de Fransız lycée örneğinde açılan Mekteb-i Sultani"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Aristotle",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+      "id": "wiki",
+      "title": "Aristoteles",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Aristoteles",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Aristotle-Raphael.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle-Raphael.JPG",
+    "title": "Raffaello'nun \"Atina Okulu\" freskinden ayrıntı: Aristoteles",
+    "author": "Raffaello Sanzio",
+    "created": "1509-1511",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.38,
+      "y": 0.22,
+      "size": 0.55
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "konfucyus",
+  "nameTr": "Konfüçyüs",
+  "nameEn": "Confucius",
+  "wikiTitleTr": "Konfüçyüs",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Öğretmen"
+  ],
+  "birth": {
+    "year": -551,
+    "place": "Qufu"
+  },
+  "death": {
+    "year": -479,
+    "place": "Qufu"
+  },
+  "summary": [
+    "Konfüçyüs, Çince adıyla Kong Zi, MÖ 551'de bugünkü Şandong'daki Lu devletinde doğan Çinli filozof ve öğretmendir.",
+    "Ailede saygıyı, törenlere uymayı ve yöneticinin erdemle örnek olmasını öğretti; yüzlerce öğrencisi sözlerini \"Konuşmalar\" adlı kitapta topladı.",
+    "Öğretisi MÖ 2. yüzyılda Han imparatorluğunun resmî öğretisi oldu ve devlet memurlarını seçen sınavlarla 1905'e kadar Çin'i, Kore'yi ve Japonya'yı biçimlendirdi."
+  ],
+  "actions": [
+    {
+      "id": "ogretmenlik",
+      "year": -520,
+      "text": "Soyuna bakmadan herkese ders veren ilk özel öğretmen oldu.",
+      "cause": "Konfüçyüs'ün çocukluğu yoksulluk içinde geçti; babası o üç yaşındayken öldü. Gençliğinde depo ve hayvan sürüsü bekçiliği gibi küçük işlerde çalıştı. O dönemde eğitim yalnız soylu ailelerin çocuklarına verilirdi.",
+      "consequence": "Konfüçyüs, kurutulmuş et gibi küçük bir hediye getiren herkesi, soylu olsun olmasın, öğrenci olarak kabul etti. Öğrencilerine eski şiirleri, törenleri, müziği ve tarihi öğretti; gelenek onlara üç bin öğrenci ve yetmiş iki usta öğrenci yakıştırır. Öğrencilerinin onun sözlerini topladığı \"Konuşmalar\" (Lunyu), Çin'de iki bin yıl boyunca her okuryazarın ezberlediği kitap oldu.",
+      "depth": "\"İlk özel öğretmen\" nitelemesi geleneğe aittir; ondan önce de özel ders verenler olmuş olabilir. \"Konuşmalar\" Konfüçyüs'ün ölümünden sonra, birkaç kuşak içinde derlendi; içindeki sözlerin hepsinin ona ait olup olmadığı tartışılır.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "beylikleri-dolasmak",
+      "year": -497,
+      "text": "Lu'daki görevini bırakıp on dört yıl beylikleri dolaştı.",
+      "cause": "Konfüçyüs 50 yaşlarında Lu devletinde yüksek bir göreve, ceza işlerinin başına getirildi. Ama gerçek güç üç soylu ailenin elindeydi ve hükümdar devlet işlerinden çok eğlenceyle ilgileniyordu. Konfüçyüs, öğütlerinin dinlenmediğini görünce görevini bıraktı.",
+      "consequence": "Öğrencileriyle birlikte Wei, Song, Chen ve Cai gibi beyliklere gitti ve erdemle yöneten bir hükümdara danışman olmak istedi. Yolda birkaç kez saldırıya uğradı, bir kez Chen ile Cai arasında günlerce aç kaldı. 484'te Lu'ya döndü, ölene kadar öğretti ve eski metinleri düzenledi; [[c:konfucyusculuk|Konfüçyüsçülük]] onun ölümünden sonra öğrencileri eliyle bir okul oldu.",
+      "depth": "Konfüçyüs'ün hayatının ayrıntılı anlatısı da Sima Qian'dan, ölümünden yaklaşık 400 yıl sonrasından gelir; görevinin ne kadar yüksek olduğu tartışmalıdır. Bazı tarihçilere göre ceza işlerinin başı olduğu bilgisi sonradan büyütülmüştür.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "qufu",
+        "nameTr": "Qufu",
+        "historicName": "Lu devletinin başkenti",
+        "lat": 35.597,
+        "lon": 116.991
+      },
+      "precision": "city",
+      "from": -551,
+      "to": -519,
+      "event": "Lu devletinde Zou köyünde doğdu ve Lu'nun başkenti Qufu'da yetişti."
+    },
+    {
+      "place": {
+        "slug": "luoyang",
+        "nameTr": "Luoyang",
+        "historicName": "Zhou başkenti Chengzhou",
+        "lat": 34.6197,
+        "lon": 112.454
+      },
+      "precision": "city",
+      "from": -518,
+      "to": -518,
+      "event": "Geleneğe göre Zhou başkentine gidip Lao Zi'den törenler hakkında bilgi aldı."
+    },
+    {
+      "place": {
+        "slug": "qufu",
+        "nameTr": "Qufu",
+        "historicName": "Lu devletinin başkenti",
+        "lat": 35.597,
+        "lon": 116.991
+      },
+      "precision": "city",
+      "from": -517,
+      "to": -497,
+      "event": "Lu'da öğretti; 50 yaşlarında devlet görevine getirildi."
+    },
+    {
+      "place": {
+        "slug": "chen",
+        "nameTr": "Huaiyang",
+        "historicName": "Chen devleti",
+        "lat": 33.732,
+        "lon": 114.886
+      },
+      "precision": "region",
+      "from": -492,
+      "to": -489,
+      "event": "Beylikleri dolaştığı yıllarda Chen'de kaldı; Chen ile Cai arasında yolda aç kaldı."
+    },
+    {
+      "place": {
+        "slug": "qufu",
+        "nameTr": "Qufu",
+        "historicName": "Lu devletinin başkenti",
+        "lat": 35.597,
+        "lon": 116.991
+      },
+      "precision": "city",
+      "from": -484,
+      "to": -479,
+      "event": "Lu'ya döndü; ölene kadar öğretti ve eski metinleri düzenledi."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "konfucyusculuk",
+      "term": "Konfüçyüsçülük",
+      "meaning": "Konfüçyüs'ün öğretisine dayanan, aileye saygıyı, töreni ve erdemli yönetimi öne çıkaran düşünce. Batı'daki adı Cizvitlerin Latince \"Confucius\" yazımından gelir.",
+      "root": {
+        "letters": "Kong Fuzi",
+        "language": "Çince",
+        "meaning": "Usta Kong"
+      },
+      "related": [
+        {
+          "term": "Kong Zi",
+          "meaning": "Usta Kong; bugünkü Çincede kullanılan ad"
+        },
+        {
+          "term": "Lunyu",
+          "meaning": "Konuşmalar; öğrencilerin derlediği sözler"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Confucius",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    {
+      "id": "wiki",
+      "title": "Konfüçyüs",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Konf%C3%BC%C3%A7y%C3%BCs",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Confucius Tang Dynasty (cropped).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty_(cropped).jpg",
+    "title": "Wu Daozi'ye atfedilen \"Ders veren Konfüçyüs\" resminin taş baskısı",
+    "author": "Wu Daozi'ye atfedilir",
+    "created": "8. yüzyıl (resim)",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.3,
+      "size": 0.7
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}

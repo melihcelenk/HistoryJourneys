@@ -42,6 +42,7 @@
 | 14 | Figür portreleri | 🟢 Tamamlandı | 100% | `PHASE14.md` |
 | 15 | Altıncı geri bildirim: harita seçimi, portre kırpmaları ve haritada portreler | 🟢 Tamamlandı | 100% | `PHASE15.md` |
 | 16 | Yeni figür: I. Konstantin | 🟡 Kısmi | 90% | `PHASE16.md` |
+| 17 | Antik filozoflar ve milattan önceki yıllar | 🟢 Tamamlandı | 100% | `PHASE17.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 

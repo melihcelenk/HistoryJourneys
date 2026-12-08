@@ -1,0 +1,168 @@
+{
+  "slug": "zenon-elea",
+  "nameTr": "Elealı Zenon",
+  "nameEn": "Zeno of Elea",
+  "wikiTitleTr": "Elealı Zenon",
+  "kind": "scholar",
+  "roles": [
+    "Filozof"
+  ],
+  "birth": {
+    "year": -490,
+    "place": "Elea"
+  },
+  "death": {
+    "year": -430,
+    "place": "Elea"
+  },
+  "summary": [
+    "Elealı Zenon, MÖ 5. yüzyılda güney İtalya'daki Elea'da yaşamış, Parmenides'in öğrencisi olan filozoftur.",
+    "En hızlı koşucu Akhilleus'un önünden yola çıkan bir kaplumbağaya asla yetişemeyeceğini \"ispatlayan\" paradokslarıyla tanınır.",
+    "Aristoteles onu diyalektiğin, yani karşı görüşü kendi sonuçlarıyla çürütme sanatının mucidi saydı; sonsuzluk üzerine sorduğu sorular matematikte iki bin yıl yaşadı."
+  ],
+  "actions": [
+    {
+      "id": "paradokslar",
+      "year": -460,
+      "text": "Hareketin imkânsız olduğunu gösteren paradokslar ortaya attı.",
+      "cause": "Hocası Parmenides, gerçekten var olanın tek, bölünmez ve değişmez olduğunu, çokluk ve hareketin duyuların bir yanılgısı olduğunu söylüyordu. Bu görüş, gözüyle hareketi gören herkese saçma geliyordu ve alay ediliyordu.",
+      "consequence": "Zenon karşı tarafı kendi varsayımıyla sıkıştırdı: yol sonsuz parçaya bölünebiliyorsa, koşucu önce yarısını, sonra kalanın yarısını geçmeli ve hiç bitmeyen adımları sayamaz. Akhilleus da kaplumbağanın bulunduğu yere vardığında kaplumbağa biraz daha ilerlemiş olur. Bu düşünme biçimi [[c:paradoks|paradoks]] adını alan bir türün en ünlü örnekleri oldu; [[f:aristoteles|Aristoteles]] \"Fizik\" kitabında bunları çözmeye uğraştı.",
+      "depth": "Zenon'un kitabı kaybolmuştur; paradokslarını çoğunlukla onları çürütmeye çalışan Aristoteles'ten öğreniyoruz. Sonsuz sayıda parçanın toplamının sonlu olabileceği, matematikte ancak 17.-19. yüzyıllarda limit kavramıyla kesin biçimde gösterildi; bazı felsefeciler sorunun bununla tam çözülmediğini düşünür.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "atina-ziyareti",
+      "year": -450,
+      "text": "Parmenides ile Atina'ya giderek görüşlerini okudu.",
+      "cause": "Atina, Perslere karşı kazanılan zaferlerden sonra Yunan dünyasının en zengin ve en canlı düşünce merkezi olmuştu. Elea'daki okulun görüşleri burada da tartışılıyordu.",
+      "consequence": "[[f:platon|Platon]]'un \"Parmenides\" adlı diyaloğuna göre Zenon kırk yaşlarındayken hocasıyla birlikte Panathenaia şenliği için Atina'ya geldi ve kitabını okudu. Dinleyenler arasında çok genç bir [[f:sokrates|Sokrates]] de vardı ve Zenon ile tartıştı. Platon bu diyalogda Elealıların sorgulama yöntemini kendi düşüncesini sınamak için kullandı.",
+      "depth": "Bu buluşma yalnız Platon'un diyaloğunda anlatılır; tarihçiler gerçekten olup olmadığını tartışır. Platon'un verdiği yaşlar doğruysa buluşma MÖ 450 dolaylarındadır; Zenon'un doğum yılı da bu anlatıdan hesaplanır.",
+      "sources": [
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "elea",
+        "nameTr": "Velia",
+        "historicName": "Elea",
+        "lat": 40.1606,
+        "lon": 15.154
+      },
+      "precision": "city",
+      "from": -490,
+      "to": -450,
+      "event": "Elea'da doğdu; Parmenides'in öğrencisi ve dostu oldu."
+    },
+    {
+      "place": {
+        "slug": "atina",
+        "nameTr": "Atina",
+        "historicName": "Athenai",
+        "lat": 37.9715,
+        "lon": 23.7257
+      },
+      "precision": "city",
+      "from": -450,
+      "to": -450,
+      "event": "Platon'a göre Parmenides ile birlikte Atina'ya geldi ve genç Sokrates'le tartıştı."
+    },
+    {
+      "place": {
+        "slug": "elea",
+        "nameTr": "Velia",
+        "historicName": "Elea",
+        "lat": 40.1606,
+        "lon": 15.154
+      },
+      "precision": "city",
+      "from": -449,
+      "to": -430,
+      "event": "Elea'ya döndü; anlatıya göre şehri bir tirandan kurtarmaya çalışırken yakalanıp öldürüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "platon",
+      "type": "influenced",
+      "note": "Platon, \"Parmenides\" diyaloğunda Zenon'u konuşturdu ve Elealıların yöntemini kendi düşüncesini sınamakta kullandı."
+    },
+    {
+      "to": "aristoteles",
+      "type": "influenced",
+      "note": "Aristoteles Zenon'u diyalektiğin mucidi saydı ve \"Fizik\" kitabında paradokslarını çözmeye çalıştı."
+    },
+    {
+      "to": "sokrates",
+      "type": "influenced",
+      "note": "Platon'a göre Zenon Atina'da genç Sokrates ile tartıştı; soru ile karşı görüşü çürütme yöntemi Sokrates'te sürdü."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "paradoks",
+      "term": "paradoks",
+      "meaning": "Doğru görünen adımlarla varılan ama kabul edilmesi güç, akla aykırı sonuç.",
+      "root": {
+        "letters": "para + doxa",
+        "language": "Yunanca",
+        "meaning": "kanının, beklenenin ötesinde"
+      },
+      "related": [
+        {
+          "term": "ortodoks",
+          "meaning": "doğru kanıda olan"
+        },
+        {
+          "term": "dogma",
+          "meaning": "kabul edilmiş kanı"
+        },
+        {
+          "term": "paralel",
+          "meaning": "yan yana giden"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Zeno of Elea",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/zeno-elea/"
+    },
+    {
+      "id": "wiki",
+      "title": "Elealı Zenon",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Eleal%C4%B1_Zenon",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Portret van Zeno van Elea Zenon Philosophe. (titel op object), RP-P-1908-401.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portret_van_Zeno_van_Elea_Zenon_Philosophe._(titel_op_object),_RP-P-1908-401.jpg",
+    "title": "\"Filozof Zenon\" adlı gravür (Rijksmuseum)",
+    "author": "Bernard Picart",
+    "created": "1699",
+    "license": "CC0",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.4,
+      "size": 0.75
+    }
+  },
+  "generation": {
+    "model": "claude-opus-5-5",
+    "ruleset": "0.3.0",
+    "date": "2026-12-09",
+    "status": "generated"
+  }
+}
