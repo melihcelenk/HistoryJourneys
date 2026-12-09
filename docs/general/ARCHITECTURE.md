@@ -96,6 +96,14 @@ the URL hash (`src/app/urlState.ts`), so every route, card, detour and year has
 a stable link, and the same build works from any static host or from inside a
 store package.
 
+### New versions and offline use
+
+The service worker precaches the whole application, so it opens offline from the cached copy. A deployed version is
+installed in the background and takes over at once (`skipWaiting`, `clientsClaim`); `src/app/serviceWorker.ts`
+reloads the page when it does, so a visitor sees the new version a few seconds after opening the application rather
+than on the next visit. An installed application brought back from the background also checks for a new version, and
+every 30 minutes while open. Offline, these checks fail quietly and the cached version keeps running.
+
 ### Visual assets
 
 The look (parchment, stone, brass, wax) is built from CSS and inline SVG; map

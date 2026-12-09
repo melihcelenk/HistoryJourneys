@@ -21,12 +21,17 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
+      // Registered by the application itself (src/app/serviceWorker.ts), which reloads into a new version.
+      injectRegister: false,
       workbox: {
         // Everything the application needs offline, including the map data and the content database.
         globPatterns: ['**/*.{js,css,html,woff2,wasm,json,sqlite,png,svg,webp,glb,jpg}'],
         // The 3D scene is a page of its own; without this the service worker answers it with the game's page.
         navigateFallbackDenylist: [SCENE_PAGE],
         maximumFileSizeToCacheInBytes: PRECACHE_MAX_FILE_BYTES,
+        // A new version takes over the open pages at once; src/app/serviceWorker.ts then reloads them into it.
+        skipWaiting: true,
+        clientsClaim: true,
       },
       manifest: {
         name: APP_NAME,

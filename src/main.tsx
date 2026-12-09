@@ -14,9 +14,12 @@ import './ui/theme/dialogs.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
+import { keepApplicationUpToDate } from './app/serviceWorker';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('Root element is missing');
+
+keepApplicationUpToDate();
 
 createRoot(root).render(
   <StrictMode>
