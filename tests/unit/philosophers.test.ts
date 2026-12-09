@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { buildDatabase } from '../../src/data/buildDatabase';
 import { validateContent } from '../../src/data/contentValidation';
 import { SqliteContentRepository } from '../../src/data/SqliteContentRepository';
+import { SUGGESTED_JOURNEYS } from '../../src/app/suggestions';
 import { formatYearRange } from '../../src/domain/calendar';
 import { findRoutes } from '../../src/domain/routeEngine';
 import type { World } from '../../src/domain/types';
@@ -112,6 +113,12 @@ describe('the ancient philosophers in the real content', () => {
       expect(findRoutes(world, from, to).length, `${from} -> ${to}`).toBeGreaterThan(0);
       expect(findRoutes(world, to, from).length, `${to} -> ${from}`).toBeGreaterThan(0);
     }
+  });
+
+  it('have a suggested journey of their own, second on the start screen', () => {
+    const journey = SUGGESTED_JOURNEYS[1]!;
+    expect([journey.from, journey.to]).toEqual(['thales', 'neron']);
+    expect(findRoutes(world, journey.from, journey.to).length).toBeGreaterThan(0);
   });
 
   it('links only figures and concepts that exist', () => {

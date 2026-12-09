@@ -38,6 +38,7 @@ için uygulama bu yılları "MÖ 399" biçiminde gösterir. Harita Çin'e kadar 
 | 17.3 | Aralarındaki bağlar ve "Antik felsefe" hattı; rotalar bulunur. | 🟢 Tamamlandı |
 | 17.4 | Portreler incelenir; sonucu kayda geçer. | 🟢 Tamamlandı |
 | 17.5 | Harita Çin'e kadar genişletilir; Konfüçyüs ve Lao Zi eklenir. | 🟢 Tamamlandı |
+| 17.6 | Hazır yolculuklarda ikinci sırada "Thales → Neron" (istek 2026-12-09: "felsefede de hazır yolculuklardan bir tane olsun. 2. sıraya koy"). | 🟢 Tamamlandı |
 
 ## Test senaryoları
 
