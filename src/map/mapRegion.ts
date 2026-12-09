@@ -1,9 +1,9 @@
 /** The part of the world the game map covers, in degrees. */
 export const MAP_REGION = {
-  west: -14,
-  south: 8,
+  west: -26,
+  south: 3,
   east: 125,
-  north: 62,
+  north: 67,
 } as const;
 
 /** Where the map opens: the Ottoman heartland around the Sea of Marmara. */

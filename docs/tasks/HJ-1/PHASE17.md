@@ -38,6 +38,7 @@ için uygulama bu yılları "MÖ 399" biçiminde gösterir. Harita Çin'e kadar 
 | 17.3 | Aralarındaki bağlar ve "Antik felsefe" hattı; rotalar bulunur. | 🟢 Tamamlandı |
 | 17.4 | Portreler incelenir; sonucu kayda geçer. | 🟢 Tamamlandı |
 | 17.5 | Harita Çin'e kadar genişletilir; Konfüçyüs ve Lao Zi eklenir. | 🟢 Tamamlandı |
+| 17.7 | Harita batıda Afrika'nın batısına ve İzlanda'ya kadar; batı kenarındaki duraklar kartın altında kalmaz (iki harita türünde de). | 🟢 Tamamlandı |
 | 17.6 | Hazır yolculuklarda ikinci sırada "Thales → Neron" (istek 2026-12-09: "felsefede de hazır yolculuklardan bir tane olsun. 2. sıraya koy"). | 🟢 Tamamlandı |
 
 ## Test senaryoları
@@ -54,7 +55,9 @@ için uygulama bu yılları "MÖ 399" biçiminde gösterir. Harita Çin'e kadar 
 
 ### 17.5 — Harita Çin'e kadar
 
-- Harita bölgesi (`src/map/mapRegion.ts`) doğuda 74°'den 125°'ye genişledi; kıyı, göl, nehir verisi
+- Harita bölgesi (`src/map/mapRegion.ts`) doğuda 74°'den 125°'ye genişledi; 2026-12-09'da batıda −14°'den −26°'ya
+  (Afrika'nın batı çıkıntısı, Yeşil Burun), kuzeyde 62°'den 67°'ye (İzlanda), güneyde 8°'den 3°'ye (Gine kıyısı) de
+  genişledi (istek: "afrikanın solu kesilmiş … izlanda vsye kadar gitseydi harita"); kıyı, göl, nehir verisi
   (`npm run geo:build`) ve kabartma (`scripts/build-relief.py`, 3072 piksel) aynı Natural Earth kaynaklarından
   yeniden üretildi. Eski bölgeyle yeniden üretim, depodaki dosyaların aynısını verdi.
 - Boyalı haritanın dokusu 3072'den 4096 piksele çıktı: birçok telefonun kabul ettiği en büyük doku. Bölge 1,6 kat
