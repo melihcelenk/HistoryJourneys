@@ -10,6 +10,8 @@ import {
 } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import { alwaysCovered, boundsBeyondPanels } from './boundsBeyondPanels';
+import { applySpacing, spacedCities } from './cityLabels';
 import { MAP_HOME, MAP_REGION } from './mapRegion';
 import { CAMERA_DURATION_MS, FIGURE_MOVE_DURATION_MS } from './mapTimings';
 import {
@@ -108,6 +110,11 @@ class MarkerSet<T> {
       moveDurationMs?: number;
     },
   ) {}
+
+  /** Each marker's key and its anchor element, as placed on the map. */
+  *anchors(): Generator<[string, HTMLElement]> {
+    for (const [key, marker] of this.markers) yield [key, marker.getElement()];
+  }
 
   sync(items: T[]): void {
     const seen = new Set<string>();
@@ -234,6 +241,9 @@ export class MapLibreMapView implements MapView {
       });
     };
     this.map.on('move', reportViewport);
+    this.map.on('move', () => this.spaceCityLabels());
+    // How far past the region the map may go depends on the zoom; it is set again once a zoom settles.
+    this.map.on('zoomend', () => this.allowBeyondPanels(this.map.getZoom()));
 
     this.ready = new Promise((resolve, reject) => {
       this.map.once('load', () => {
@@ -266,6 +276,15 @@ export class MapLibreMapView implements MapView {
 
   setInsets(insets: Insets): void {
     this.insets = insets;
+    this.allowBeyondPanels(this.map.getZoom());
+  }
+
+  /**
+   * Lets the edge of the region slide under the card (by the card's width at this zoom), so a place near the western
+   * edge can still be framed beside it. A flight sets it for the lower of its two zooms, where the reach is widest.
+   */
+  private allowBeyondPanels(zoom: number): void {
+    this.map.setMaxBounds(boundsBeyondPanels(MAP_REGION, alwaysCovered(this.insets), zoom));
   }
 
   frame(points: LonLat[]): void {
@@ -275,7 +294,7 @@ export class MapLibreMapView implements MapView {
       (box, point) => box.extend(point as LngLatLike),
       new LngLatBounds(first as LngLatLike, first as LngLatLike),
     );
-    this.map.fitBounds(bounds, {
+    const options = {
       padding: {
         top: this.insets.top + FRAME_MARGIN_PX,
         right: this.insets.right + FRAME_MARGIN_PX,
@@ -283,12 +302,16 @@ export class MapLibreMapView implements MapView {
         left: this.insets.left + FRAME_MARGIN_PX,
       },
       maxZoom: MAX_FRAME_ZOOM,
-      duration: CAMERA_DURATION_MS,
-    });
+    };
+    const target = this.map.cameraForBounds(bounds, options);
+    this.allowBeyondPanels(Math.min(this.map.getZoom(), target?.zoom ?? this.map.getZoom()));
+    this.map.fitBounds(bounds, { ...options, duration: CAMERA_DURATION_MS });
   }
 
   panTo(point: LonLat): void {
-    this.map.easeTo({ center: point, duration: CAMERA_DURATION_MS / 2 });
+    // Centred in the part of the map no panel covers, as the painted map does.
+    const { top, right, bottom, left } = this.insets;
+    this.map.easeTo({ center: point, offset: [(left - right) / 2, (top - bottom) / 2], duration: CAMERA_DURATION_MS / 2 });
   }
 
   destroy(): void {
@@ -300,11 +323,18 @@ export class MapLibreMapView implements MapView {
     this.map.remove();
   }
 
+  /** Leaves out the city labels that would crowd a more important one at this zoom (shared rule, cityLabels.ts). */
+  private spaceCityLabels(): void {
+    const placed = this.scene.cities.map((city) => ({ id: city.id, rank: city.rank, screen: this.map.project(city.position as LngLatLike) }));
+    applySpacing(this.cities.anchors(), spacedCities(placed, alwaysCovered(this.insets).left));
+  }
+
   private render(): void {
     this.map.getSource<GeoJSONSource>('trails')?.setData(linesFeature(this.scene.trails));
     this.setPath('journey-ahead', this.scene.journeyAhead);
     this.setPath('journey-reached', this.scene.journeyReached);
     this.cities.sync(this.scene.cities);
+    this.spaceCityLabels();
     this.stops.sync(this.scene.stops);
     this.figures.sync(this.scene.figures);
   }

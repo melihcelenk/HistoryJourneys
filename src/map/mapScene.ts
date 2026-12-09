@@ -1,4 +1,5 @@
 import { formatYearRange } from '../domain/calendar';
+import { LANDMARK_CITIES } from './landmarks';
 import { lifespan, rolesLine } from '../ui/figureLabels';
 import { scenePageOf } from '../ui/scenes';
 import { currentStopIndex, groupIndexOf, type JourneyGroup, journeyGroups, shownGroup, spotName } from '../domain/journey';
@@ -38,16 +39,23 @@ function cityName(place: VisitedPlace): string {
   return place.nameTr.split(',').at(-1)?.trim() ?? place.nameTr;
 }
 
+/**
+ * The city labels: the most visited places first, then the landmark centres of the regions no figure has visited.
+ * Rank follows that order; the renderers leave out a label that would crowd a better-ranked one at the current zoom.
+ */
 function buildCities(places: VisitedPlace[], taken: LonLat[]): CityMarker[] {
   const cities: CityMarker[] = [];
   const occupied = [...taken];
+  const add = (id: string, position: LonLat, name: string): void => {
+    if (occupied.some((other) => isNear(other, position))) return;
+    cities.push({ id, position, name, rank: cities.length + 1 });
+    occupied.push(position);
+  };
   for (const place of places) {
     if (cities.length >= MAX_CITY_LABELS) break;
-    const position = positionOf(place);
-    if (occupied.some((other) => isNear(other, position))) continue;
-    cities.push({ id: place.slug, position, name: cityName(place), rank: cities.length + 1 });
-    occupied.push(position);
+    add(place.slug, positionOf(place), cityName(place));
   }
+  for (const landmark of LANDMARK_CITIES) add(landmark.id, positionOf(landmark), landmark.name);
   return cities;
 }
 

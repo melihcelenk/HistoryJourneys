@@ -1,4 +1,6 @@
 import { Application, Graphics, Sprite, Texture, TilingSprite } from 'pixi.js';
+import { alwaysCovered } from './boundsBeyondPanels';
+import { applySpacing, spacedCities } from './cityLabels';
 import { MAP_HOME } from './mapRegion';
 import { CAMERA_DURATION_MS, FIGURE_MOVE_DURATION_MS } from './mapTimings';
 import {
@@ -86,6 +88,9 @@ function drawPath(graphics: Graphics, points: WorldPoint[], style: PathStyle): v
  * with real relief and drawn by PixiJS as one texture, cloud shadows drift over
  * it, and markers are DOM elements so that their text stays sharp.
  */
+/** Pins of city labels are kept under this prefix and the city's id. */
+const CITY_KEY_PREFIX = 'city:';
+
 export class PixiMapView implements MapView {
   readonly ready: Promise<void>;
   private readonly app = new Application();
@@ -163,6 +168,7 @@ export class PixiMapView implements MapView {
 
   setInsets(insets: Insets): void {
     this.insets = insets;
+    this.camera.setInsets(insets);
   }
 
   frame(points: LonLat[]): void {
@@ -174,8 +180,7 @@ export class PixiMapView implements MapView {
   }
 
   panTo(point: LonLat): void {
-    const target = this.projection.project(point);
-    this.camera.flyTo({ ...target, scale: this.camera.current.scale }, CAMERA_DURATION_MS / 2, performance.now());
+    this.camera.flyTo(this.camera.centering(this.projection.project(point)), CAMERA_DURATION_MS / 2, performance.now());
   }
 
   destroy(): void {
@@ -269,7 +274,7 @@ export class PixiMapView implements MapView {
       }
     };
     for (const city of this.scene.cities) sync(
-        `city:${city.id}`,
+        `${CITY_KEY_PREFIX}${city.id}`,
         city.position,
         MARKER_LAYERS.city,
         () => createCityElement(city),
@@ -321,6 +326,19 @@ export class PixiMapView implements MapView {
       const { x, y } = this.camera.toScreen(pin.position);
       pin.anchor.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
     }
+    this.spaceCityLabels();
+  }
+
+  /** Leaves out the city labels that would crowd a more important one at this zoom (shared rule, cityLabels.ts). */
+  private spaceCityLabels(): void {
+    const placed = this.scene.cities.flatMap((city) => {
+      const pin = this.pins.get(`${CITY_KEY_PREFIX}${city.id}`);
+      return pin ? [{ id: city.id, rank: city.rank, screen: this.camera.toScreen(pin.position), anchor: pin.anchor }] : [];
+    });
+    applySpacing(
+      placed.map((city) => [city.id, city.anchor] as [string, HTMLElement]),
+      spacedCities(placed, alwaysCovered(this.insets).left),
+    );
   }
 
   /** Drag to pan, wheel or pinch to zoom. */

@@ -1,3 +1,4 @@
+import { alwaysCovered } from '../boundsBeyondPanels';
 import type { Insets } from '../MapView';
 import type { WorldPoint } from './projection';
 
@@ -27,14 +28,15 @@ interface Tween {
 }
 
 /**
- * Pan and zoom over the painted map. The camera keeps the view inside the
- * world, so the player never sees past the edge of the map.
+ * Pan and zoom over the painted map. The camera keeps the view inside the world, except under the card: there the
+ * map's edge may slide, so a place at the western edge can still be brought out beside the card.
  */
 export class Camera {
   private state: CameraState = { x: 0, y: 0, scale: 1 };
   private tween: Tween | null = null;
   private viewWidth = 1;
   private viewHeight = 1;
+  private insets: Insets = { top: 0, right: 0, bottom: 0, left: 0 };
 
   constructor(
     private readonly worldWidth: number,
@@ -54,11 +56,25 @@ export class Camera {
     const scale = Math.min(Math.max(state.scale, this.minScale), MAX_SCALE);
     const halfWidth = this.viewWidth / 2 / scale;
     const halfHeight = this.viewHeight / 2 / scale;
+    // The map's edge may slide under the card, never under the rest of the view.
+    const { top, right, bottom, left } = alwaysCovered(this.insets);
     return {
       scale,
-      x: Math.min(Math.max(state.x, halfWidth), this.worldWidth - halfWidth),
-      y: Math.min(Math.max(state.y, halfHeight), this.worldHeight - halfHeight),
+      x: Math.min(Math.max(state.x, halfWidth - left / scale), this.worldWidth - halfWidth + right / scale),
+      y: Math.min(Math.max(state.y, halfHeight - top / scale), this.worldHeight - halfHeight + bottom / scale),
     };
+  }
+
+  /** The parts of the view covered by panels; the camera centres and frames in the rest. */
+  setInsets(insets: Insets): void {
+    this.insets = insets;
+  }
+
+  /** The camera state that shows a world point at the centre of the free area, at the current scale. */
+  centering(point: WorldPoint): CameraState {
+    const { scale } = this.state;
+    const { top, right, bottom, left } = this.insets;
+    return { scale, x: point.x - (left - right) / 2 / scale, y: point.y - (top - bottom) / 2 / scale };
   }
 
   /** Tells the camera the size of the view; returns whether the size changed. */

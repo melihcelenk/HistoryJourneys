@@ -110,8 +110,11 @@ describe('buildScene', () => {
 
   it('adds ambient cities away from the labelled places, one label per city', () => {
     const empty = buildScene({ places, routeCards: [], activeCard: null, year: 1609, showJourney: false });
-    expect(empty.cities.map((city) => city.name)).toEqual(['İstanbul', 'Bursa']);
-    expect(open(1609).cities.map((city) => city.name)).toEqual(['Bursa']);
+    // The visited places come first; landmark centres of the other regions follow them.
+    const visited = (scene: typeof empty) => scene.cities.filter((city) => !city.id.startsWith('landmark-')).map((city) => city.name);
+    expect(visited(empty)).toEqual(['İstanbul', 'Bursa']);
+    expect(visited(open(1609))).toEqual(['Bursa']);
+    expect(empty.cities.slice(0, 2).map((city) => city.name)).toEqual(['İstanbul', 'Bursa']);
   });
 
   it('includes a detour figure that is not on the route', () => {
