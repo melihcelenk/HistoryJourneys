@@ -507,6 +507,36 @@
   }
 }
 
+/* ---------- Card or map switch (phones only) ---------- */
+
+.phone-switch {
+  z-index: 3;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--parchment);
+  background: linear-gradient(180deg, var(--stone-700), var(--stone-950));
+  border: 1px solid var(--brass);
+  border-radius: 22px;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.phone-switch svg {
+  width: 18px;
+  height: 18px;
+}
+
 /* ---------- Phone ---------- */
 
 @media (max-width: 899px) {
@@ -514,21 +544,42 @@
     font-size: 17px;
   }
 
+  /* A phone shows the card or the map, each on the whole screen, and switches between them with one tap. The map
+     keeps its size under the card, so that switching never makes it redraw at another size. */
   .game {
-    --stage-height: 34dvh;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto var(--stage-height) minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr) auto;
     grid-template-areas:
       'top'
-      'stage'
-      'panel'
+      'main'
       'bar';
   }
 
   .stage {
     position: relative;
     inset: auto;
-    grid-area: stage;
+    grid-area: main;
+  }
+
+  .game .panel {
+    grid-area: main;
+  }
+
+  .game[data-phone-view='map'] .panel {
+    display: none;
+  }
+
+  .phone-switch {
+    display: inline-flex;
+    grid-area: main;
+    align-self: end;
+    justify-self: center;
+    margin-bottom: 14px;
+  }
+
+  /* The note about an event sits above the switch. */
+  .chronicle {
+    bottom: 68px;
   }
 
   .topbar {
@@ -569,8 +620,9 @@
     box-shadow: inset 0 6px 10px -6px #000;
   }
 
+  /* Room at the bottom so that the last lines of a card can be scrolled above the switch to the map. */
   .panel__scroll {
-    padding: 10px 10px 24px;
+    padding: 10px 10px 84px;
   }
 
   .route-header {
@@ -608,7 +660,6 @@
   }
 
   .chronicle {
-    bottom: 6px;
     left: 50%;
     width: calc(100% - 16px);
     padding: 8px 14px 9px;

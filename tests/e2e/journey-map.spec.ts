@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { JOURNEY_GROUP_SIZE as GROUP_SIZE } from '../../src/domain/journey';
-import { figureContent, isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, snap, startMainJourney, waitUntilStill } from './helpers';
+import { figureContent, isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, snap, startMainJourney, waitUntilStill } from './helpers';
 
 const ATATURK = figureContent('ataturk');
 const FATIH = figureContent('mehmed-ii');
@@ -15,6 +15,7 @@ test.describe('the journey of the open card', () => {
     await openApp(page, MAIN_JOURNEY_HASH);
     await expect(page.getByTestId('card-ataturk')).toBeVisible();
     await page.getByTestId('year-slider').fill(String(ATATURK.birth.year));
+    await showMap(page);
 
     const pins = page.locator(`${JOURNEY_STOP} .map-stop__pin`);
     await expect(pins).toHaveCount(Math.min(GROUP_SIZE, ATATURK.journey.length));
@@ -32,6 +33,7 @@ test.describe('the journey of the open card', () => {
     await openApp(page, MAIN_JOURNEY_HASH);
     await page.getByTestId('year-slider').fill(String(ATATURK.birth.year));
     const fourth = ATATURK.journey[3]!;
+    await showMap(page);
 
     await page.locator(`${JOURNEY_STOP} .map-stop__pin`, { hasText: /^4$/ }).click();
     await expect(page.getByTestId('year')).toContainText(String(fourth.from));

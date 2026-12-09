@@ -70,3 +70,11 @@ export async function startMainJourney(page: Page): Promise<void> {
 }
 
 export const MAIN_JOURNEY_HASH = '#/yol/ataturk/mehmed-ii';
+
+/** On a phone the card and the map take turns on the screen: brings the map up when the card is in front. */
+export async function showMap(page: Page): Promise<void> {
+  const toggle = page.getByTestId('phone-switch');
+  if (!(await toggle.isVisible())) return;
+  if ((await page.locator('.game').getAttribute('data-phone-view')) === 'card') await toggle.click();
+  await expect(page.locator('.game')).toHaveAttribute('data-phone-view', 'map');
+}

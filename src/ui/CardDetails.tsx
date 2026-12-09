@@ -176,9 +176,18 @@ export function CardTabs({ card, overview }: { card: FigureCard; overview: React
     <div className="card-tabs">
       <div className="card-tabs__bar" role="tablist" aria-label={`${card.nameTr}: kartın bölümleri`}>
         {CARD_TABS.map((tab) => (
-          <button key={tab} type="button" role="tab" className="card-tab" data-testid={`tab-${tab}`} aria-selected={open === tab} onClick={() => setCardTab(tab)}>
+          <button
+            key={tab}
+            type="button"
+            role="tab"
+            className="card-tab"
+            data-testid={`tab-${tab}`}
+            aria-selected={open === tab}
+            aria-label={TAB_LABELS[tab].label}
+            onClick={() => setCardTab(tab)}
+          >
             <Icon name={TAB_LABELS[tab].icon} />
-            {TAB_LABELS[tab].label}
+            <span className="card-tab__label">{TAB_LABELS[tab].label}</span>
           </button>
         ))}
       </div>

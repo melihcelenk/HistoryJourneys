@@ -248,3 +248,48 @@ describe('leaving a detour', () => {
     expect(useAppStore.getState().spotlight).toBeNull();
   });
 });
+
+describe('the view a phone shows: the card or the map', () => {
+  it('starts with the card', () => {
+    expect(useAppStore.getState().phoneView).toBe('card');
+  });
+
+  it('switches by hand both ways', () => {
+    useAppStore.getState().setPhoneView('map');
+    expect(useAppStore.getState().phoneView).toBe('map');
+    useAppStore.getState().setPhoneView('card');
+    expect(useAppStore.getState().phoneView).toBe('card');
+  });
+
+  it('shows the map when time plays, and the card again when a figure is opened', async () => {
+    await useAppStore.getState().init(repository(), EMPTY_URL_STATE);
+    useAppStore.getState().startJourney('a', 'd');
+    await settle();
+    useAppStore.getState().setPlaying(true);
+    expect(useAppStore.getState().phoneView).toBe('map');
+    useAppStore.getState().setPlaying(false);
+    expect(useAppStore.getState().phoneView).toBe('map');
+    useAppStore.getState().openFigure('c');
+    expect(useAppStore.getState().phoneView).toBe('card');
+  });
+
+  it('shows the map when a stop of a journey is chosen', async () => {
+    const withJourney = repository({
+      getFigureCard: async (slug) => ({
+        ...cardOf(slug),
+        journey: [{ place: { slug: 'yer', nameTr: 'Yer', lat: 41, lon: 29 }, precision: 'city', from: 1430, to: 1431, event: 'olay' }],
+      }),
+    });
+    await useAppStore.getState().init(withJourney, EMPTY_URL_STATE);
+    useAppStore.getState().startJourney('a', 'd');
+    await settle();
+    useAppStore.getState().goToStop('a', 0);
+    expect(useAppStore.getState().phoneView).toBe('map');
+  });
+
+  it('shows the map when an event is told', async () => {
+    await useAppStore.getState().init(repository(), EMPTY_URL_STATE);
+    useAppStore.getState().tell({ figure: 'a', stopIndex: 0, year: 1430, text: 'olay', placeName: 'Yer', figureName: 'A', years: '1430' } as never);
+    expect(useAppStore.getState().phoneView).toBe('map');
+  });
+});

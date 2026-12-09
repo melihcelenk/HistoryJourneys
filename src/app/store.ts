@@ -25,6 +25,9 @@ export type CardTab = (typeof CARD_TABS)[number];
 export const PLAYBACK_SPEEDS = [1, 2, 0.5] as const;
 export type PlaybackSpeed = (typeof PLAYBACK_SPEEDS)[number];
 
+/** What a phone shows below the top bar: the card or the map, never both squeezed together. */
+export type PhoneView = 'card' | 'map';
+
 export interface AppState {
   status: 'loading' | 'ready' | 'error';
   world: World | null;
@@ -62,6 +65,8 @@ export interface AppState {
   mapKind: MapKind;
   /** The map the reader chose but that could not start on this device, and why; the plain map is shown in its place. */
   mapFailure: { kind: MapKind; reason: string } | null;
+  /** On a phone, whether the card or the map fills the screen; wide screens show both and ignore it. */
+  phoneView: PhoneView;
 
   init: (repository: ContentRepository, initial: UrlState) => Promise<void>;
   /** Marks the application as unable to start. */
@@ -88,6 +93,7 @@ export interface AppState {
   toggleJourney: () => void;
   toggleLines: () => void;
   setCardTab: (tab: CardTab) => void;
+  setPhoneView: (view: PhoneView) => void;
   setMapKind: (kind: MapKind) => void;
   /** Records that a map could not start and shows the plain map instead. */
   reportMapFailure: (kind: MapKind, reason: string) => void;
@@ -258,6 +264,7 @@ export const useAppStore = create<AppState>((set, get) => {
     dialog: null,
     mapKind: DEFAULT_MAP_KIND,
     mapFailure: null,
+    phoneView: 'card',
 
     init: async (contentRepository, initial) => {
       try {
@@ -323,6 +330,8 @@ export const useAppStore = create<AppState>((set, get) => {
       const state = get();
       const figure = figureOf(state.world, slug);
       if (!figure) return;
+      // Opening a figure means reading its card, on a phone too.
+      set({ phoneView: 'card' });
       if (activeFigureSlug(state) === slug) {
         // The figure is already in front of the reader (its banner on the map, a retry of its card): time stays where it is.
         set({ dialog: null });
@@ -382,18 +391,21 @@ export const useAppStore = create<AppState>((set, get) => {
 
     // Choosing a year by hand ends the telling of an event, and the wait for the first stop of a card on its way.
     setYear: (year) => set({ year, spotlight: null, awaitingStart: null }),
-    setPlaying: (playing) => set({ playing }),
-    tell: (event) => set({ year: event.year, spotlight: event, awaitingStart: null }),
+    // Time that plays is watched on the map; stopping leaves the reader where they are.
+    setPlaying: (playing) => set(playing ? { playing, phoneView: 'map' } : { playing }),
+    // An event is told on the map, on a phone too.
+    tell: (event) => set({ year: event.year, spotlight: event, awaitingStart: null, phoneView: 'map' }),
     goToStop: (figure, stopIndex) => {
       const card = get().cards[figure];
       const event = card ? eventOfStop(card, stopIndex) : null;
-      if (event) set({ year: event.year, spotlight: event, playing: false, awaitingStart: null });
+      if (event) set({ year: event.year, spotlight: event, playing: false, awaitingStart: null, phoneView: 'map' });
     },
     cycleSpeed: () =>
       set((state) => ({ speed: PLAYBACK_SPEEDS[(PLAYBACK_SPEEDS.indexOf(state.speed) + 1) % PLAYBACK_SPEEDS.length] ?? 1 })),
     toggleJourney: () => set((state) => ({ showJourney: !state.showJourney })),
     toggleLines: () => set((state) => ({ showLines: !state.showLines })),
     setCardTab: (cardTab) => set({ cardTab }),
+    setPhoneView: (phoneView) => set({ phoneView }),
     // Choosing a map is a fresh start: what failed before is forgotten.
     setMapKind: (mapKind) => set({ mapKind, mapFailure: null }),
     reportMapFailure: (kind, reason) => set({ mapKind: FALLBACK_MAP_KIND, mapFailure: { kind, reason } }),

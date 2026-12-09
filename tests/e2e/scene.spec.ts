@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { openApp } from './helpers';
+import { openApp, showMap } from './helpers';
 
 /**
  * The 3D scene: Mehmed II in a room of his palace. The tests follow what game developers check automatically:
@@ -327,6 +327,7 @@ test.describe('3D scene', () => {
     await expect(details.nth(0)).toHaveText((await page.locator('.card__roles').first().textContent()) ?? '');
     await expect(details.nth(1)).toHaveText((await page.locator('.card__years').first().textContent()) ?? '');
 
+    await showMap(page);
     const visit = marker.getByTestId('visit-scene');
     await expect(visit).toBeVisible();
     await expect(visit).toHaveText(/ziyaret et/i);

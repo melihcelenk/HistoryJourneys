@@ -1,5 +1,6 @@
 import { type Dialog, useAppStore } from '../app/store';
 import { CommandBar } from './CommandBar';
+import { Icon } from './Icon';
 import { ConceptDialog } from './dialogs/ConceptDialog';
 import { FigurePickerDialog } from './dialogs/FigurePickerDialog';
 import { AboutDialog, SettingsDialog } from './dialogs/InfoDialogs';
@@ -33,12 +34,26 @@ function ActiveDialog({ dialog }: { dialog: Dialog }) {
   }
 }
 
+/** On a phone: one tap between the card and the map, which each fill the screen. Wide screens show both and hide it. */
+function PhoneViewSwitch() {
+  const phoneView = useAppStore((state) => state.phoneView);
+  const setPhoneView = useAppStore((state) => state.setPhoneView);
+  const toMap = phoneView === 'card';
+  return (
+    <button type="button" className="phone-switch" data-testid="phone-switch" onClick={() => setPhoneView(toMap ? 'map' : 'card')}>
+      <Icon name={toMap ? 'map' : 'details'} />
+      {toMap ? 'Harita' : 'Kart'}
+    </button>
+  );
+}
+
 /** The single screen of the game: the map as the stage, with panels over it (FR-29). */
 export function GameScreen() {
   useUiSounds();
   const dialog = useAppStore((state) => state.dialog);
+  const phoneView = useAppStore((state) => state.phoneView);
   return (
-    <div className="game">
+    <div className="game" data-phone-view={phoneView}>
       <MapStage />
       <TopBar />
       <main className="panel">
@@ -47,6 +62,7 @@ export function GameScreen() {
           <RoutePanel />
         </div>
       </main>
+      <PhoneViewSwitch />
       <CommandBar />
       {dialog && <ActiveDialog dialog={dialog} />}
     </div>

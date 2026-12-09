@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, shownStopCount, snap, startMainJourney, waitUntilStill } from './helpers';
+import { isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, shownStopCount, snap, startMainJourney, waitUntilStill } from './helpers';
 
 /** Longer than one rest of playback at normal speed: if time were still playing, the caption would have changed. */
 const LONGER_THAN_ONE_REST_MS = 3200;
@@ -72,6 +72,7 @@ test.describe('map and timeline', () => {
   test('opens a card from its banner on the map', async ({ page }) => {
     await openApp(page, `${MAIN_JOURNEY_HASH}?k=ahmed-i`);
     await page.getByTestId('year-slider').fill('1600');
+    await showMap(page);
     const other = page.locator('.map-figure[data-focused="false"]').first();
     const slug = await other.getAttribute('data-slug');
     expect(slug).not.toBeNull();

@@ -4,6 +4,8 @@
 
 .chain {
   display: grid;
+  /* Cards never grow wider than the panel, however long a word in them is. */
+  grid-template-columns: minmax(0, 1fr);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -518,6 +520,12 @@ button.card__title:hover {
   -webkit-tap-highlight-color: transparent;
 }
 
+.card-tab__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .card-tab svg {
   flex: none;
   width: 14px;
@@ -861,6 +869,20 @@ button.card__title:hover {
 @media (max-width: 899px) {
   .card {
     padding: 18px 18px 16px;
+  }
+
+  /* On a narrow screen the closed tabs show their icon only; the open one is named. */
+  .card-tab {
+    flex: 0 0 auto;
+    min-width: 44px;
+  }
+
+  .card-tab[aria-selected='true'] {
+    flex: 1 1 auto;
+  }
+
+  .card-tab:not([aria-selected='true']) .card-tab__label {
+    display: none;
   }
 
   .card__name {
