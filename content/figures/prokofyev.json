@@ -88,6 +88,31 @@
     },
     {
       "place": {
+        "slug": "new-york",
+        "nameTr": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "precision": "city",
+      "from": 1918,
+      "to": 1920,
+      "event": "Ağustos 1918'de San Francisco'dan Amerika'ya girdi; New York'taki ilk resitali yeni konserler getirdi, Nisan 1920'de Paris'e gitti."
+    },
+    {
+      "place": {
+        "slug": "sikago",
+        "nameTr": "Şikago",
+        "historicName": "Chicago",
+        "lat": 41.8781,
+        "lon": -87.6298
+      },
+      "precision": "city",
+      "from": 1921,
+      "to": 1921,
+      "event": "Üç Portakal Aşkı operası 30 Aralık 1921'de onun yönetiminde burada ilk kez sahnelendi."
+    },
+    {
+      "place": {
         "slug": "ettal",
         "nameTr": "Ettal",
         "lat": 47.5694,
@@ -125,31 +150,6 @@
     },
     {
       "place": {
-        "slug": "tiflis",
-        "nameTr": "Tiflis",
-        "lat": 41.7151,
-        "lon": 44.8271
-      },
-      "precision": "city",
-      "from": 1941,
-      "to": 1942,
-      "event": "Alman saldırısından sonra Kasım 1941'den Haziran 1942'ye kadar Tiflis'e gönderildi."
-    },
-    {
-      "place": {
-        "slug": "almati",
-        "nameTr": "Almatı",
-        "historicName": "Alma-Ata",
-        "lat": 43.2389,
-        "lon": 76.8897
-      },
-      "precision": "city",
-      "from": 1943,
-      "to": 1943,
-      "event": "Eisenstein'ın yanında Korkunç İvan filminin ve Külkedisi balesinin müziği üzerinde çalıştı."
-    },
-    {
-      "place": {
         "slug": "moskova",
         "nameTr": "Moskova",
         "historicName": "Moskva",
@@ -159,7 +159,7 @@
       "precision": "city",
       "from": 1944,
       "to": 1953,
-      "event": "1948'de biçimcilikle suçlandı; 5 Mart 1953'te Stalin'le aynı gün öldü ve Novodeviçi Mezarlığı'na gömüldü."
+      "event": "Savaşta Tiflis'e ve Almatı'ya gönderildikten sonra döndüğü Moskova'da 1948'de biçimcilikle suçlandı; 5 Mart 1953'te Stalin'le aynı gün öldü ve Novodeviçi Mezarlığı'na gömüldü."
     }
   ],
   "relations": [],

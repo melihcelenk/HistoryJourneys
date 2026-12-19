@@ -138,11 +138,8 @@ slug and fails when the same slug has different coordinates.
 | paris-chatelet | Théâtre du Châtelet, Paris |  | 48.8578 | 2.3466 |
 | lomonosov | Lomonosov | Oranienbaum | 59.9066 | 29.7713 |
 | morges | Morges |  | 46.5113 | 6.4985 |
-| nice | Nice |  | 43.7102 | 7.262 |
 | sontsivka | Sontsivka | Sontsovka | 48.0489 | 37.1906 |
 | ettal | Ettal |  | 47.5694 | 11.0953 |
-| tiflis | Tiflis |  | 41.7151 | 44.8271 |
-| almati | Almatı | Alma-Ata | 43.2389 | 76.8897 |
 | istanbul-mevlanakapi | Mevlanakapı, İstanbul |  | 41.0068 | 28.9247 |
 | istanbul-sehzadebasi | Şehzadebaşı, İstanbul |  | 41.0147 | 28.958 |
 | istanbul-yenikapi-mevlevihanesi | Yenikapı Mevlevihanesi, İstanbul |  | 41.0072 | 28.9222 |
@@ -153,3 +150,6 @@ slug and fails when the same slug has different coordinates.
 | kudus | Kudüs | Kudüs-i Şerif | 31.7683 | 35.2137 |
 | cenevre | Cenevre | Genève | 46.2044 | 6.1432 |
 | osmaniye | Osmaniye |  | 37.0746 | 36.2464 |
+| new-york | New York |  | 40.7128 | -74.006 |
+| los-angeles | Los Angeles |  | 34.0522 | -118.2437 |
+| sikago | Şikago | Chicago | 41.8781 | -87.6298 |

@@ -68,6 +68,14 @@ describe('the composers in the real content', () => {
     }
   });
 
+  it('follows Stravinsky, Prokofiev and Tchaikovsky to America, which the map now reaches', () => {
+    const americanStops = (slug: string) => figureOf(slug).journey.filter((stop) => stop.place.lon < -60).map((stop) => stop.place.slug);
+    expect(americanStops('stravinski')).toEqual(['los-angeles', 'new-york']);
+    expect(americanStops('prokofyev')).toEqual(['new-york', 'sikago']);
+    expect(americanStops('caykovski')).toEqual(['new-york']);
+    expect(MAP_REGION.west).toBeLessThan(-118.25);
+  });
+
   it('lists every place they bring in the registry of shared places', () => {
     const registry = readFileSync(join(process.cwd(), 'content', 'places-registry.md'), 'utf8');
     for (const slug of COMPOSERS) {

@@ -123,7 +123,7 @@
       "precision": "region",
       "from": 1885,
       "to": 1893,
-      "event": "Klin çevresindeki köylerde, 1892'den sonra Klin'deki evinde yaşadı; bu yıllarda 1891'de Amerika'ya gidip New York'ta Carnegie Hall'un açılış konserinde orkestra yönetti."
+      "event": "Klin çevresindeki köylerde, 1892'den sonra Klin'deki evinde yaşadı."
     },
     {
       "place": {
@@ -137,6 +137,18 @@
       "from": 1890,
       "to": 1890,
       "event": "Ocak-Nisan 1890'da kaldığı Floransa'da Maça Kızı operasının taslağını yaklaşık altı haftada bitirdi."
+    },
+    {
+      "place": {
+        "slug": "new-york",
+        "nameTr": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "precision": "city",
+      "from": 1891,
+      "to": 1891,
+      "event": "Nisan-Mayıs 1891'de Amerika'ya gitti ve Carnegie Hall'un açılış konserlerinde kendi eserlerini yönetti."
     },
     {
       "place": {

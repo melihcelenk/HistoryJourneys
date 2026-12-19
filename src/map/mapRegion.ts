@@ -1,6 +1,6 @@
 /** The part of the world the game map covers, in degrees. */
 export const MAP_REGION = {
-  west: -26,
+  west: -125,
   south: 3,
   east: 125,
   north: 67,

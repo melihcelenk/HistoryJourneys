@@ -36,4 +36,9 @@ export const LANDMARK_CITIES: readonly { id: string; name: string; lon: number; 
   { id: 'landmark-tunus', name: 'Tunus', lon: 10.18, lat: 36.81 },
   { id: 'landmark-timbuktu', name: 'Timbuktu', lon: -3.0, lat: 16.77 },
   { id: 'landmark-sian', name: 'Şian', lon: 108.94, lat: 34.34 },
+  { id: 'landmark-washington', name: 'Washington', lon: -77.04, lat: 38.91 },
+  { id: 'landmark-sikago', name: 'Şikago', lon: -87.63, lat: 41.88 },
+  { id: 'landmark-meksiko', name: 'Meksiko', lon: -99.13, lat: 19.43 },
+  { id: 'landmark-havana', name: 'Havana', lon: -82.37, lat: 23.11 },
+  { id: 'landmark-san-francisco', name: 'San Francisco', lon: -122.42, lat: 37.77 },
 ];
