@@ -1,0 +1,235 @@
+{
+  "slug": "stravinski",
+  "nameTr": "İgor Stravinski",
+  "nameEn": "Igor Stravinsky",
+  "wikiTitleTr": "Igor Stravinsky",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1882,
+    "place": "Oranienbaum (bugünkü Lomonosov)"
+  },
+  "death": {
+    "year": 1971,
+    "place": "New York"
+  },
+  "summary": [
+    "İgor Stravinski, 1882'de Sankt Petersburg yakınındaki Oranienbaum'da doğan ve 20. yüzyılın en etkili bestecilerinden sayılan Rus asıllı bestecidir.",
+    "29 Mayıs 1913'te Paris'te sahnelenen Bahar Ayini balesi, sert ritimleri ve dansları yüzünden salonda büyük bir gürültüye yol açtı.",
+    "Rus halk müziğinden yeni klasisizme kadar üslubunu defalarca değiştirdi ve 20. yüzyıl bestecilerinin çoğu için bir ölçü oldu."
+  ],
+  "actions": [
+    {
+      "id": "bahar-ayini",
+      "year": 1913,
+      "text": "Bahar Ayini balesini sahneye taşıdı.",
+      "cause": "Stravinski 1902'den 1908'deki ölümüne kadar Rus besteci Nikolay Rimski-Korsakov'dan ders almıştı. Sergey Diaghilev'in Rus Baleleri için yazdığı Ateş Kuşu (1910) ve Petruşka (1911) onu Paris'te üne kavuşturdu; ardından eski Rusya'da baharı karşılamak için bir genç kızın kurban edildiği bir ayini anlatan yeni bir bale üzerinde çalıştı.",
+      "consequence": "Bale 29 Mayıs 1913'te Paris'teki Théâtre des Champs-Élysées'de, Vaslav Nijinski'nin koreografisi ve Pierre Monteux'nün yönetimiyle sahnelendi; seyirci arasında kavga çıktı ve 40 kadar kişi salondan çıkarıldı. Skandala rağmen eser 20. yüzyılın en etkili müzik eserlerinden biri oldu. Diaghilev bir yıl sonra genç [[f:prokofyev|Prokofyev]]'den de Bahar Ayini havasında bir bale istedi.",
+      "depth": "Gösterimle ilgili anlatıların bir kısmı efsanedir: \"isyan\" sözcüğü ilk gece için ancak 1924'teki gösterimlerin eleştirilerinde kullanılmaya başlandı. Müzikolog Richard Taruskin gibi bazı tarihçilere göre seyirciyi asıl kızdıran müzik değil, Nijinski'nin yere vuran, sarsak dans hareketleriydi.",
+      "sources": [
+        "enwiki-bahar",
+        "enwiki",
+        "boosey"
+      ]
+    },
+    {
+      "id": "nefesliler-senfonisi",
+      "year": 1920,
+      "text": "Debussy'nin anısına Nefesli Çalgılar İçin Senfoniler'i yazdı.",
+      "cause": "Stravinski 1910'da Ateş Kuşu'nun prömiyerinden sonra [[f:debussy|Claude Debussy]] ile tanışmış, ikisi dost olmuştu. Birinci Dünya Savaşı yıllarını (1914-1920) ailesiyle İsviçre'de, önce Clarens'ta sonra Morges'da geçirdi; Debussy 25 Mart 1918'de Paris'te öldü.",
+      "consequence": "Stravinski 1920'de Debussy'nin anısına yalnızca nefesli çalgılar için ağır ve sade bir eser yazdı. Bu eser, onun Rus halk müziğine dayanan döneminden yeni klasisizme geçişinin ilk örneklerinden sayılır. Aynı yıl ailesiyle Fransa'ya taşındı ve 1934'te Fransız vatandaşı oldu.",
+      "depth": "Yeni klasisizm, 18. yüzyıl müziğinin düzenli biçimlerini 20. yüzyılın armonileriyle yeniden kullanmaktır. Bu yolu deneyen yalnızca Stravinski değildi: [[f:prokofyev|Prokofyev]] Klasik Senfoni'yi 1917'de yazmıştı; [[f:satie|Satie]]'nin Sonatine bureaucratique adlı piyano parçası da bu akımın habercisi sayılır.",
+      "sources": [
+        "enwiki",
+        "fis",
+        "enwiki-debussy"
+      ]
+    },
+    {
+      "id": "perinin-opucugu",
+      "year": 1928,
+      "text": "Çaykovski'ye saygı için Peri'nin Öpücüğü balesini yazdı.",
+      "cause": "Stravinski çocukken bir opera gösteriminde [[f:caykovski|Çaykovski]]'yi bir an görmüştü ve onun müziğine hayrandı; 1922'deki Mavra operasında da onu ve eski Rus opera bestecilerini örnek aldı. 1928'de dansçı Ida Rubinstein ondan yeni bir bale ısmarladı.",
+      "consequence": "Stravinski bu baleyi Çaykovski'nin ölümünün 35. yılına adadı. Hans Christian Andersen'in Buz Kızı masalına dayanan Peri'nin Öpücüğü, Çaykovski'nin pek çok ezgisini Stravinski'nin kendi diliyle yeniden işledi. Kasım 1928'deki ilk gösterim pek beğenilmedi.",
+      "sources": [
+        "enwiki",
+        "fis"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "lomonosov",
+        "nameTr": "Lomonosov",
+        "historicName": "Oranienbaum",
+        "lat": 59.9066,
+        "lon": 29.7713
+      },
+      "precision": "city",
+      "from": 1882,
+      "to": 1882,
+      "event": "Sankt Petersburg'un batısındaki Oranienbaum'da doğdu."
+    },
+    {
+      "place": {
+        "slug": "sankt-petersburg",
+        "nameTr": "Sankt Petersburg",
+        "lat": 59.9311,
+        "lon": 30.3609
+      },
+      "precision": "city",
+      "from": 1882,
+      "to": 1910,
+      "event": "Burada büyüdü; 1902-1908'de Rimski-Korsakov'dan ders aldı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1913,
+      "to": 1913,
+      "event": "Bahar Ayini 29 Mayıs'ta Théâtre des Champs-Élysées'de sahnelendi; Ateş Kuşu (1910) ve Petruşka (1911) da Paris'te sahnelenmişti."
+    },
+    {
+      "place": {
+        "slug": "morges",
+        "nameTr": "Morges",
+        "lat": 46.5113,
+        "lon": 6.4985
+      },
+      "precision": "city",
+      "from": 1915,
+      "to": 1920,
+      "event": "Savaş yıllarını ailesiyle İsviçre'de, Cenevre Gölü kıyısındaki Morges'da geçirdi; Pulcinella'yı burada yazdı."
+    },
+    {
+      "place": {
+        "slug": "nice",
+        "nameTr": "Nice",
+        "lat": 43.7102,
+        "lon": 7.262
+      },
+      "precision": "city",
+      "from": 1924,
+      "to": 1931,
+      "event": "Ailesiyle Fransa'nın güneyinde, Nice'te yaşadı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1934,
+      "to": 1939,
+      "event": "Fransız vatandaşı olarak Paris'te yaşadı; 1938-1939'da kızını, eşini ve annesini kaybetti, Eylül 1939'da ABD'ye gitti."
+    },
+    {
+      "place": {
+        "slug": "moskova",
+        "nameTr": "Moskova",
+        "historicName": "Moskva",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "precision": "city",
+      "from": 1962,
+      "to": 1962,
+      "event": "Hollywood'da ve New York'ta geçen Amerika yıllarından (1945'te ABD vatandaşı oldu) sonra Eylül 1962'de Moskova ve Leningrad'da konser yönetti, Nikita Kruşçev'le görüştü."
+    },
+    {
+      "place": {
+        "slug": "venedik",
+        "nameTr": "Venedik",
+        "historicName": "Venezia",
+        "lat": 45.4408,
+        "lon": 12.3155
+      },
+      "precision": "city",
+      "from": 1971,
+      "to": 1971,
+      "event": "6 Nisan 1971'de New York'ta öldü; Venedik'teki San Michele mezarlık adasına, Diaghilev'in mezarının birkaç metre ötesine gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "prokofyev",
+      "type": "influenced",
+      "note": "Diaghilev'in 1914-1915'te Prokofyev'e ısmarladığı ilk bale Ala ve Lolli, Bahar Ayini tarzında tasarlandı; reddedilen müziği Prokofyev İskit Süiti'ne dönüştürdü."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "İgor Stravinski",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Igor_Stravinsky",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki",
+      "title": "Igor Stravinsky",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "fis",
+      "title": "Biography",
+      "publisher": "Fondation Igor Stravinsky",
+      "url": "https://fondation-igor-stravinsky.org/en/composer/biography/"
+    },
+    {
+      "id": "enwiki-bahar",
+      "title": "The Rite of Spring",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki-debussy",
+      "title": "Claude Debussy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "boosey",
+      "title": "Prokofieff: Scythian Suite, Op. 20 (repertoire note by Gerard McBurney)",
+      "publisher": "Boosey & Hawkes",
+      "url": "https://boosey.com/shop/work-info/Prokofieff-Scythian-Suite-Op20/4107"
+    }
+  ],
+  "portrait": {
+    "file": "Igor Stravinsky LOC 32392u.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igor_Stravinsky_LOC_32392u.jpg",
+    "title": "Bain News Service'in portre fotoğrafı (Kongre Kütüphanesi)",
+    "author": "Bain News Service",
+    "created": "1920–1925 dolayı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.485,
+      "y": 0.27,
+      "size": 0.56
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

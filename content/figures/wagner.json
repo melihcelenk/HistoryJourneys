@@ -1,0 +1,255 @@
+{
+  "slug": "wagner",
+  "nameTr": "Richard Wagner",
+  "nameEn": "Richard Wagner",
+  "wikiTitleTr": "Richard Wagner",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Orkestra şefi",
+    "Yazar"
+  ],
+  "birth": {
+    "year": 1813,
+    "place": "Leipzig"
+  },
+  "death": {
+    "year": 1883,
+    "place": "Venedik"
+  },
+  "summary": [
+    "Richard Wagner, 1813'te Leipzig'de doğan ve operalarının hem müziğini hem sözlerini kendisi yazan Alman bestecidir.",
+    "Dört operadan oluşan Nibelung Yüzüğü'nü sahnelemek için Bayreuth'ta kendine ait bir tiyatro yaptırdı; oradaki festival 1876'dan beri sürüyor.",
+    "Armonileri ve müzikle sahneyi birleştiren anlayışı kendinden sonraki birçok besteciyi etkiledi; ama Yahudi düşmanı yazıları adını bugün de tartışmalı kılıyor."
+  ],
+  "actions": [
+    {
+      "id": "dresdende-dokuzuncu-senfoni",
+      "year": 1846,
+      "text": "Dresden'de Beethoven'ın 9. Senfonisi'ni yönetti.",
+      "cause": "Wagner 17 yaşından beri [[f:beethoven|Beethoven]]'ın 9. Senfonisi'ni inceliyor, eserin piyano düzenlemesini bile yapmıştı; 1839'da Paris'te dinlediği bir yorum onu derinden etkilemişti. 1842'de Rienzi operası Dresden'de sahnelenip başarı kazandı. Ertesi yıl Wagner, Saksonya kraliyet sarayının şefi oldu.",
+      "consequence": "1846'da 9. Senfoni'yi Dresden'de yönetti; dinleyiciler eseri anlasın diye önceden bir tanıtım yazısı yayımladı ve konser kalıcı bir başarı kazandı. Wagner bu senfoniyi \"geleceğin sanatının insanlık İncili\" diye anıyor, müzik, şiir ve tiyatroyu tek bir eserde birleştiren \"toplam sanat eseri\" (Gesamtkunstwerk) düşüncesini savunuyordu. 22 Mayıs 1872'de Bayreuth'taki tiyatrosunun temeli atıldığında da yine bu senfoniyi yönetti.",
+      "depth": "Dresden yılları sert bir biçimde bitti: Wagner 1849'daki Mayıs Ayaklanması'nı açıkça destekledi ve hakkında tutuklama kararı çıktı. Önce Paris'e, sonra Zürih'e kaçtı ve yaklaşık 12 yıl Almanya'ya giremedi.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "bayreuth"
+      ]
+    },
+    {
+      "id": "bayreuth-festivali",
+      "year": 1876,
+      "text": "Kendi operaları için Bayreuth'ta bir festival tiyatrosu yaptırdı.",
+      "cause": "Wagner'in dört operadan oluşan Nibelung Yüzüğü, sıradan opera binalarının kaldıramayacağı kadar büyük bir eserdi. 1864'te tahta çıkan Bavyera Kralı II. Ludwig onu Münih'e getirip borçlarını ödedi; Tristan ve İsolde 1865'te orada sahnelendi. Kralın Wagner için yaptığı harcamalara halkın tepkisi büyüyünce Münih'ten ayrılan Wagner, 1872'de küçük Bayreuth kentine yerleşti.",
+      "consequence": "Bayreuth Festival Tiyatrosu 13 Ağustos 1876'da Nibelung Yüzüğü'nün ilk eksiksiz sahnelenişiyle açıldı; 1882'de son operası Parsifal de orada ilk kez sahnelendi. Yüzük'te her kişiye, nesneye ve düşünceye bağlı kısa müzik cümleleri, yani [[c:leitmotiv|leitmotivler]], dört operayı birbirine bağlar. Genç [[f:debussy|Claude Debussy]] 1888 ve 1889'da Bayreuth'a gidip bu müziği yerinde dinledi.",
+      "depth": "\"Leitmotiv\" kelimesini Wagner bulmadı, hatta pek sevmezdi. Eleştirmen Friedrich Wilhelm Jähns kelimeyi 1871'de Weber'in eserleri için kullandı; Hans von Wolzogen 1876'da Yüzük için yazdığı rehberle yaygınlaştırdı. Wagner ise bu tekniğe \"ana motif\" (Hauptmotiv) ya da yalnızca \"motif\" derdi.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "wiki-leitmotiv",
+        "debussy-en"
+      ]
+    },
+    {
+      "id": "muzikte-yahudilik",
+      "year": 1850,
+      "text": "Yahudi bestecileri aşağılayan \"Müzikte Yahudilik\" yazısını yayımladı.",
+      "cause": "Wagner 1839-1842 arasında Paris'te yoksulluk içinde, borç yüzünden kısa bir süre hapse bile girerek yaşamıştı. O yıllarda Paris operasında en büyük başarıları Giacomo Meyerbeer gibi besteciler kazanıyordu. 1849'dan sonra Zürih'te sürgündeyken sanat üzerine uzun yazılar yazmaya başladı.",
+      "consequence": "1850'de takma adla yayımladığı \"Müzikte Yahudilik\" (Das Judenthum in der Musik) yazısında Meyerbeer gibi Yahudi bestecilere saldırdı; bu, Yahudi düşmanı görüşlerini açıkça yazdığı ilk metindi. 1869'da yazıyı kendi adıyla yeniden yayımladı. 20. yüzyılda Nazi Partisi onun müziğini sahiplendi; Hitler, Nasyonal Sosyalist Almanya'yı anlamak için Wagner'i bilmek gerektiğini söyledi.",
+      "depth": "Wagner Nazilerin iktidara gelişinden 50 yıl önce öldü; müziğinin Nazilerce kullanılması ölümünden sonraki bir olaydır. Yine de yazılarındaki Yahudi düşmanlığı onun kendi fikriydi: yazıyı bir kez yayımlamakla kalmadı, 19 yıl sonra kendi adıyla yeniden bastırdı.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "leipzig",
+        "nameTr": "Leipzig",
+        "lat": 51.3397,
+        "lon": 12.3731
+      },
+      "precision": "city",
+      "from": 1813,
+      "to": 1813,
+      "event": "22 Mayıs 1813'te Leipzig'de doğdu; çocukluğunun çoğunu Dresden'de geçirdi."
+    },
+    {
+      "place": {
+        "slug": "riga",
+        "nameTr": "Riga",
+        "lat": 56.9496,
+        "lon": 24.1052
+      },
+      "precision": "city",
+      "from": 1837,
+      "to": 1839,
+      "event": "Şehrin opera tiyatrosunda müzik yönetmeni oldu; 1839'da alacaklılarından kaçarak ayrıldı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1839,
+      "to": 1842,
+      "event": "Gazete yazıları ve düzenlemelerle zorlukla geçindi; Rienzi ile Uçan Hollandalı'yı burada bitirdi."
+    },
+    {
+      "place": {
+        "slug": "dresden",
+        "nameTr": "Dresden",
+        "lat": 51.0504,
+        "lon": 13.7373
+      },
+      "precision": "city",
+      "from": 1842,
+      "to": 1849,
+      "event": "Saray şefi oldu; Uçan Hollandalı'yı ve Tannhäuser'i sahneledi, 1846'da Beethoven'ın 9. Senfonisi'ni yönetti."
+    },
+    {
+      "place": {
+        "slug": "zurih",
+        "nameTr": "Zürih",
+        "historicName": "Zürich",
+        "lat": 47.3769,
+        "lon": 8.5417
+      },
+      "precision": "city",
+      "from": 1849,
+      "to": 1858,
+      "event": "Mayıs Ayaklanması'ndan sonra kaçtığı Zürih'te sürgün yıllarını geçirdi ve sanat üzerine yazılarını yazdı."
+    },
+    {
+      "place": {
+        "slug": "munih",
+        "nameTr": "Münih",
+        "historicName": "München",
+        "lat": 48.1351,
+        "lon": 11.582
+      },
+      "precision": "city",
+      "from": 1864,
+      "to": 1865,
+      "event": "Kral II. Ludwig'in davetiyle geldi; Tristan ve İsolde 1865'te burada ilk kez sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "bayreuth",
+        "nameTr": "Bayreuth",
+        "lat": 49.9456,
+        "lon": 11.5713
+      },
+      "precision": "city",
+      "from": 1872,
+      "to": 1882,
+      "event": "Festival tiyatrosunu yaptırdı; 1876'da Nibelung Yüzüğü'nü, 1882'de Parsifal'i sahneledi."
+    },
+    {
+      "place": {
+        "slug": "venedik",
+        "nameTr": "Venedik",
+        "historicName": "Venezia",
+        "lat": 45.4408,
+        "lon": 12.3155
+      },
+      "precision": "city",
+      "from": 1882,
+      "to": 1883,
+      "event": "Kışı geçirmek için geldiği Venedik'te, Büyük Kanal kıyısındaki Ca' Vendramin Calergi sarayında 13 Şubat 1883'te öldü; Bayreuth'taki evinin bahçesine gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "influenced",
+      "note": "Debussy 1888 ve 1889'da Bayreuth festivaline gitti ve Wagner'in armonilerinden bir süre etkilendi; sonra Wagner'i \"şafak sanılan güzel bir gün batımı\" diye anarak kendi yolunu aradı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "leitmotiv",
+      "term": "Leitmotiv",
+      "meaning": "Bir operada bir kişiye, nesneye ya da düşünceye bağlanan ve o her ortaya çıktığında yeniden duyulan kısa müzik cümlesi.",
+      "root": {
+        "letters": "leiten + Motiv",
+        "language": "Almanca",
+        "meaning": "yol göstermek + motif: \"yol gösteren motif\""
+      },
+      "related": [
+        {
+          "term": "motif",
+          "meaning": "bir eserde tekrarlanan küçük öğe; Latince movere (hareket ettirmek) kökünden"
+        },
+        {
+          "term": "lokomotif",
+          "meaning": "\"yerinden hareket ettiren\" makine; aynı Latince kökten"
+        },
+        {
+          "term": "motivasyon",
+          "meaning": "insanı harekete geçiren istek"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Richard Wagner",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_Wagner",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Richard Wagner",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Richard_Wagner/"
+    },
+    {
+      "id": "bayreuth",
+      "title": "Symphony No. 9",
+      "publisher": "Bayreuther Festspiele",
+      "url": "https://www.bayreuther-festspiele.de/en/?p=23451"
+    },
+    {
+      "id": "wiki-leitmotiv",
+      "title": "Leitmotif",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leitmotif",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "debussy-en",
+      "title": "Claude Debussy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "RichardWagner.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg",
+    "title": "Franz Hanfstaengl'in çektiği portre fotoğrafı",
+    "author": "Franz Hanfstaengl",
+    "created": "1871",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.36,
+      "size": 0.82
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

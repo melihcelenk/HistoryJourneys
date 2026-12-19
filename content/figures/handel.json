@@ -1,0 +1,214 @@
+{
+  "slug": "handel",
+  "nameTr": "Georg Friedrich Händel",
+  "nameEn": "George Frideric Handel",
+  "wikiTitleTr": "George Frideric Handel",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Klavsenci"
+  ],
+  "birth": {
+    "year": 1685,
+    "place": "Halle"
+  },
+  "death": {
+    "year": 1759,
+    "place": "Londra"
+  },
+  "summary": [
+    "Georg Friedrich Händel, Bach ile aynı yıl, 1685'te Almanya'nın Halle şehrinde doğan ve hayatının çoğunu Londra'da geçiren Barok bestecidir.",
+    "En ünlü eseri Mesih (Messiah) oratoryosunu 1741'de Londra'da birkaç haftada yazdı ve 1742'de Dublin'de ilk kez seslendirdi.",
+    "Londra'da onun oratoryolarını dinleyen Haydn ve onu \"yaşamış en büyük besteci\" sayan Beethoven aracılığıyla Klasik dönem bestecilerine örnek oldu."
+  ],
+  "actions": [
+    {
+      "id": "londraya-yerlesti",
+      "year": 1712,
+      "text": "Londra'ya yerleşti ve İtalyan operasını İngiltere'de sevdirdi.",
+      "cause": "Händel 1703'te Hamburg opera orkestrasında kemancı ve klavsenci olarak çalışmaya başladı, ilk operalarını 1705'te orada sahneledi. 1706'da operayı kaynağında öğrenmek için İtalya'ya gitti; Floransa, Roma ve Venedik'te eserleri çalındı. 1710'da Hannover prensi Georg'un saray müziği yöneticisi oldu ve izin alarak Londra'ya gitti.",
+      "consequence": "Şubat 1711'de Londra'da sahnelenen operası Rinaldo büyük başarı kazandı; Händel 1712'de kalıcı olarak İngiltere'ye yerleşti. Eski efendisi Hannover prensi 1714'te I. George adıyla İngiltere kralı olunca Händel yine saray çevresine yakın kaldı; Temmuz 1717'de kral ve misafirleri için Thames Nehri üzerinde Su Müziği çalındı. 1719'da kurulan Kraliyet Müzik Akademisi'nin operalarını yazdı ve 1727'de İngiliz vatandaşı oldu.",
+      "depth": "Händel'in doğum tarihi kaynaklarda 23 Şubat ya da 5 Mart 1685 olarak geçer: ilki o dönem Almanya'nın protestan bölgelerinde kullanılan eski (Jülyen) takvime, ikincisi bugünkü takvime göredir. Londra'ya taşınma tarihi de kaynaklarda farklıdır: biri 1711'de taşındığını yazar, öteki onun 1712'de kalıcı olarak yerleştiğini söyler.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "mesih",
+      "year": 1742,
+      "text": "İngilizce oratoryoya yöneldi ve Mesih'i Dublin'de ilk kez seslendirdi.",
+      "cause": "Londra'da İtalyanca operaya ilgi azalıyordu ve Händel'in opera şirketleri zarar ediyordu. 1737'de geçirdiği ağır bir hastalıktan sonra İngilizce sözlü koro eserlerine yöneldi; Alexander's Feast (1736), Saul ve İsrail Mısır'da (1739) bu dönüşün ilk örnekleriydi. 1741 yazında Devonshire dükü onu Dublin'e davet etti.",
+      "consequence": "Händel Mesih'i Ağustos-Eylül 1741'de Londra'da birkaç haftada yazdı; eser 13 Nisan 1742'de Dublin'deki Fishamble Street konser salonunda hastaneler ve mahkûmlar yararına ilk kez seslendirildi. Koroya ve orkestraya büyük yer veren İngilizce [[c:oratoryo|oratoryo]] onun elinde opera kadar sevilen bir tür oldu. Yarım yüzyıl sonra Londra'da bu oratoryoları dinleyen [[f:haydn|Haydn]] Yaratılış'ı yazdı; [[f:beethoven|Beethoven]] ise Händel'i \"yaşamış en büyük besteci\" saydı.",
+      "depth": "Oratoryo türünü Händel icat etmedi; tür 17. yüzyılda İtalya'da dinî sahnelerin sahne ve kostüm olmadan söylenmesiyle doğmuştu. Händel'in katkısı onu İngilizce sözlerle, koronun öne çıktığı bir konser türüne çevirmesiydi.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "halle",
+        "nameTr": "Halle",
+        "lat": 51.4828,
+        "lon": 11.9697
+      },
+      "precision": "city",
+      "from": 1685,
+      "to": 1702,
+      "event": "Halle'de doğdu ve müzik eğitimini burada aldı."
+    },
+    {
+      "place": {
+        "slug": "hamburg",
+        "nameTr": "Hamburg",
+        "lat": 53.5511,
+        "lon": 9.9937
+      },
+      "precision": "city",
+      "from": 1703,
+      "to": 1706,
+      "event": "Opera orkestrasında kemancı ve klavsenci oldu; ilk operaları Almira ve Nero 1705'te sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1707,
+      "to": 1707,
+      "event": "İtalya yolculuğu sırasında Roma'da Dixit Dominus'u yazdı."
+    },
+    {
+      "place": {
+        "slug": "venedik",
+        "nameTr": "Venedik",
+        "historicName": "Venezia",
+        "lat": 45.4408,
+        "lon": 12.3155
+      },
+      "precision": "city",
+      "from": 1709,
+      "to": 1709,
+      "event": "Operası Agrippina Venedik'te sahnelendi ve büyük ilgi gördü."
+    },
+    {
+      "place": {
+        "slug": "hannover",
+        "nameTr": "Hannover",
+        "lat": 52.3759,
+        "lon": 9.732
+      },
+      "precision": "city",
+      "from": 1710,
+      "to": 1710,
+      "event": "Hannover prensi Georg'un saray müziği yöneticisi oldu."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1712,
+      "to": 1741,
+      "event": "Londra'ya kalıcı olarak yerleşti; operalar ve sonra İngilizce oratoryolar yazdı."
+    },
+    {
+      "place": {
+        "slug": "dublin",
+        "nameTr": "Dublin",
+        "lat": 53.3498,
+        "lon": -6.2603
+      },
+      "precision": "city",
+      "from": 1741,
+      "to": 1742,
+      "event": "Davet edildiği Dublin'de Mesih'i 13 Nisan 1742'de ilk kez seslendirdi."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1742,
+      "to": 1759,
+      "event": "Londra'ya döndü; 1749'da Kraliyet Havai Fişek Müziği'ni yazdı, 1759'da öldü ve Westminster Manastırı'na gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "haydn",
+      "type": "influenced",
+      "note": "Haydn 1791-1795 arasındaki Londra yolculuklarında Händel'in oratoryolarını büyük kadrolarla dinledi ve dönüşte Yaratılış oratoryosunu yazdı."
+    },
+    {
+      "to": "beethoven",
+      "type": "influenced",
+      "note": "Beethoven son yıllarında Händel'in eserlerini inceledi ve onu yaşamış en büyük besteci saydı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "oratoryo",
+      "term": "Oratoryo",
+      "meaning": "Dinî ya da destansı bir konunun solistler, koro ve orkestra tarafından sahne, kostüm ve dekor olmadan anlatıldığı büyük vokal eser.",
+      "root": {
+        "letters": "oratorium",
+        "language": "Latince",
+        "meaning": "dua yeri, küçük kilise; orare \"dua etmek, konuşmak\" fiilinden"
+      },
+      "related": [
+        {
+          "term": "oratör",
+          "meaning": "hatip, iyi konuşan kişi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "whe",
+      "title": "George Frideric Handel",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/George_Frideric_Handel"
+    },
+    {
+      "id": "wiki-en",
+      "title": "George Frideric Handel",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/George_Frideric_Handel",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "George Frideric Handel by Balthasar Denner.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Balthasar_Denner.jpg",
+    "title": "Balthasar Denner'e atfedilen yağlı boya portre (National Portrait Gallery, Londra)",
+    "author": "Balthasar Denner (atfen)",
+    "created": "1726–1728 dolayı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.29,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

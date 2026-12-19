@@ -1,0 +1,50 @@
+{
+  "slug": "ulvi-cemal-erkin",
+  "nameTr": "Ulvi Cemal Erkin",
+  "nameEn": "Ulvi Cemal Erkin",
+  "wikiTitleTr": "Ulvi Cemal Erkin",
+  "kind": "artist",
+  "roles": ["Besteci", "Piyanist", "Müzik eğitimcisi"],
+  "birth": { "year": 1906, "place": "İstanbul" },
+  "death": { "year": 1972, "place": "Ankara" },
+  "summary": [
+    "Ulvi Cemal Erkin, 1906'da İstanbul'da doğan ve Türk Beşleri diye anılan Cumhuriyet'in ilk çok sesli müzik bestecilerinden biridir.",
+    "1925'te devlet bursuyla Paris'e gitti; döndükten sonra Ankara'da müzik öğretmenleri yetiştiren Musiki Muallim Mektebi'nde ders verdi.",
+    "Osmanlı dans ezgilerini orkestraya taşıyan Köçekçe'si, halk ve saray müziğini Batı'nın biçimleriyle birleştirme çabasının en bilinen örneklerinden oldu."
+  ],
+  "actions": [
+    {
+      "id": "paris-bursu",
+      "year": 1925,
+      "text": "Devlet bursuyla müzik öğrenmek için Paris'e gitti.",
+      "cause": "Yeni Cumhuriyet hayatın her alanında Batılılaşmayı hedefliyordu ve [[f:ataturk|Atatürk]] müzikte de köklü bir değişim istiyordu. Maarif Vekâleti 1924-25'te yetenekli gençleri Avrupa'ya göndermek için bir sınav açtı; jüride [[f:cemal-resit-rey|Cemal Reşit Rey]] de vardı. Galatasaray Lisesi'ni bitirmiş olan 19 yaşındaki Ulvi Cemal sınavı kazananlar arasındaydı.",
+      "consequence": "Paris Konservatuvarı'nda ve École Normale de Musique'te Isidor Philipp'ten piyano, Jean ve Noël Gallon ile Nadia Boulanger'den kompozisyon dersleri aldı. 1930'da döndü ve Ankara'daki Musiki Muallim Mektebi'nde öğretmenliğe başladı. 1932'de okuldaki meslektaşı piyanist Ferhunde Hanım'la evlendi; Ferhunde Erkin onun eserlerinin en önemli yorumcusu oldu.",
+      "depth": "Müzik yazarlarına göre Erkin, Paris yıllarında [[f:debussy|Debussy]] ve Ravel'in izlenimciliğinden etkilendi, zamanla kendine özgü bir üslup geliştirdi. 1931'de yazdığı Beş Damla adlı piyano parçalarını Moskova'da dinleyen Sovyet eleştirmen A. Veprik, bazı ölçülerinde izlenimci müziğin izlerini gördüğünü söylemiştir.",
+      "sources": ["wiki-en", "baker", "eker", "dogan-caferova"]
+    },
+    {
+      "id": "kocekce",
+      "year": 1943,
+      "text": "Orkestra için Köçekçe adlı dans rapsodisini besteledi.",
+      "cause": "Türk Beşleri diye anılan Avrupa'da okumuş beş besteci, hem evrensel hem yerli bir müzik dili arıyordu: Batı'nın senfoni, konçerto gibi biçimlerini Türk halk müziği ve Osmanlı saray müziğiyle birleştirmek istiyorlardı. Köçekçe, Osmanlı döneminde köçek denen dansçıların oyunlarına eşlik eden ezgi dizisinin adıydı.",
+      "consequence": "Köçekçe ve bir yıl önce bitirdiği Piyano Konçertosu 1943'te Ankara'da ilk kez çalındı; konçerto aynı yıl CHP'nin büyük sanat ödülünü paylaştı ve sonradan Berlin'de de seslendirildi. Bunları 1946'da Ankara'da ilk kez çalınan Birinci Senfoni ve İkinci Senfoni izledi. 1971'de Devlet Sanatçısı unvanını aldı ve ertesi yıl Ankara'da öldü.",
+      "depth": "İkinci Senfoni'nin bitiş yılı kaynaklarda 1951 ve 1958 olarak farklı verilir. Erkin'in orkestra eserlerini Türkiye'de ilk yönetenlerden biri, İstanbul'daki orkestralarda çalışan Cemal Reşit Rey'di. Erkin 15 Eylül 1972'de Ankara'da geçirdiği son bir felç sonucu öldü ve Karşıyaka Mezarlığı'na gömüldü.",
+      "sources": ["wiki-en", "baker", "eker"]
+    }
+  ],
+  "journey": [
+    { "place": { "slug": "istanbul", "nameTr": "İstanbul", "historicName": "Kostantiniyye", "lat": 41.0082, "lon": 28.9784 }, "precision": "city", "from": 1906, "to": 1925, "event": "İstanbul'da doğdu ve Galatasaray Lisesi'ni bitirdi." },
+    { "place": { "slug": "paris", "nameTr": "Paris", "lat": 48.8566, "lon": 2.3522 }, "precision": "city", "from": 1925, "to": 1930, "event": "Devlet bursuyla Paris Konservatuvarı'nda ve École Normale de Musique'te okudu." },
+    { "place": { "slug": "ankara", "nameTr": "Ankara", "historicName": "Angora", "lat": 39.9334, "lon": 32.8597 }, "precision": "city", "from": 1930, "to": 1972, "event": "Musiki Muallim Mektebi'nde ve konservatuvarda öğretmenlik yaptı, Köçekçe'yi ve senfonilerini besteledi; 1972'de Ankara'da öldü." }
+  ],
+  "relations": [],
+  "concepts": [],
+  "sources": [
+    { "id": "wiki-en", "title": "Ulvi Cemal Erkin", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulvi_Cemal_Erkin", "license": "CC BY-SA 4.0" },
+    { "id": "baker", "title": "Erkin, Ulvi Cemal", "publisher": "Baker's Biographical Dictionary of Musicians (Encyclopedia.com)", "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/erkin-ulvi-cemal" },
+    { "id": "eker", "title": "The Unique Trajectory of Cemal Reşit Rey within Musical Landscape of Early Republican Türkiye (B. Eker, Turkish Academic Research Review, 2026)", "publisher": "DergiPark", "url": "https://dergipark.org.tr/tr/download/article-file/5569972" },
+    { "id": "dogan-caferova", "title": "Necil Kazım Akses'in Minyatürler İsimli Solo Piyano Eserinde İzlenimcilik Etkisi (Ö. Doğan, A. Caferova, NWSA, 2015)", "publisher": "DergiPark", "url": "https://dergipark.org.tr/en/download/article-file/186636" },
+    { "id": "wiki-tr-besler", "title": "Türk Beşleri", "publisher": "Vikipedi", "url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Be%C5%9Fleri", "license": "CC BY-SA 4.0" }
+  ],
+  "generation": { "model": "claude", "ruleset": "0.3.0", "date": "2026-12-19", "status": "generated" }
+}

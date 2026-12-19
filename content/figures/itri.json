@@ -1,0 +1,63 @@
+{
+  "slug": "itri",
+  "nameTr": "Itrî",
+  "nameEn": "Buhurizade Mustafa Itri",
+  "wikiTitleTr": "Buhûrîzâde Mustafa Itrî",
+  "kind": "artist",
+  "roles": ["Bestekâr", "Hanende", "Şair"],
+  "birth": { "year": 1640, "place": "İstanbul" },
+  "death": { "year": 1712, "place": "İstanbul" },
+  "summary": [
+    "Itrî, asıl adı Mustafa olan, 17. yüzyılda İstanbul'da yaşamış ve klasik Türk musikisinin en büyük bestekârlarından sayılan şair ve musikişinastır.",
+    "IV. Mehmed'in sarayında hanendelik ve Enderun'da musiki hocalığı yaptı; binden fazla eser bestelediği söylenir ama bugüne yalnızca 40 kadarı ulaştı.",
+    "Bayramlarda camilerde okunan segâh tekbiri onundur ve ölümünün 300. yılında UNESCO 2012'yi \"Itrî Yılı\" olarak andı."
+  ],
+  "actions": [
+    {
+      "id": "saray-hanendeligi",
+      "year": 1670,
+      "text": "IV. Mehmed'in sarayında hanende ve Enderun'da musiki hocası oldu.",
+      "cause": "17. yüzyılda Osmanlı sarayı, şehrin en iyi okuyucularını ve sazendelerini bir araya getiren bir musiki merkeziydi. Genç Mustafa adını önce Kırım Hanı I. Selim Giray'ın Çatalca'daki çiftliğinde düzenlenen musiki toplantılarında duyurdu. Buradaki ünü onu sarayın kapısına kadar getirdi.",
+      "consequence": "[[f:mehmed-iv|IV. Mehmed]] onu sık sık huzuruna çağırıp dinledi; Itrî padişahın önündeki fasıllarda okudu ve sarayın okulu Enderun'da musiki dersleri verdi. Kendi isteğiyle esirciler kethüdalığına getirildi: amacı esirler arasındaki güzel sesli gençleri bulup yetiştirmek ve onların ülkelerinin musikisini öğrenmekti. Aynı zamanda ta'lik yazıda usta bir hattat ve sade dilli bir şairdi.",
+      "depth": "Itrî'nin hayatına dair kesin tarih çok azdır; saraya hangi yıl girdiği bilinmez, buradaki yıl yaklaşıktır. Doğum yılı da kaynaklarda yoktur: Rauf Yektâ Bey 1640'ı, Suphi Ezgi 1630'u tahmin etmiştir. Ölüm yılı yakın dönem kaynaklarında 1711, bazılarında 1712 olarak geçer; Ekrem Karadeniz ise doğru yılın 1730-31 olabileceğini ileri sürmüştür. Rauf Yektâ'ya göre Yenikapı Mevlevihanesi'ne devam edip ney öğrenmişti, ancak bu bilgi eski kaynaklarda geçmez.",
+      "sources": ["tdv", "wiki-en"]
+    },
+    {
+      "id": "segah-tekbir",
+      "year": 1690,
+      "text": "Segâh tekbirini ve salât-ı ümmiyyeyi besteledi.",
+      "cause": "Osmanlı camilerinde ezan, tekbir ve salavat gibi metinler müezzinler tarafından ezgiyle okunurdu; bu ezgilerin kalıcı ve güzel bir biçime kavuşması bestekârlara düşüyordu. Itrî saray fasıllarının yanında cami ve tekke musikisine de eser verdi.",
+      "consequence": "Itrî'nin [[c:makam|makam]]larından segâhta bestelediği bayram tekbiri ve salât-ı ümmiyye, dar bir ses aralığında büyük bir etki yaratan cami musikisi şaheserleri olarak bugüne kadar okunuyor. Rast makamındaki naatı Mevlevihanelerde ayinden önce okunmaya devam etti; [[f:dede-efendi|Dede Efendi]]'nin de Yenikapı'daki ayinlerde bu naatı okuduğu anlatılır. Hâfız-ı Şîrâzî'nin bir gazeli üzerine yaptığı nevâ kârı da türünün en güzel örneklerinden sayılır.",
+      "depth": "Bu eserlerin hangi yıl bestelendiği bilinmez; buradaki yıl yaklaşıktır. Bir kaynağa göre Itrî binden fazla murabba, nakış ve kâr besteledi; Yılmaz Öztuna günümüze ulaşan 42, Ekrem Karadeniz 49 eser sayar. Eserlerin çoğu nota yerine ustadan öğrenciye ezberle aktarıldığı için kayboldu. Bugün unutulmuş müberka', necd ve rekb gibi makamlarda da eser verdi.",
+      "sources": ["tdv", "wiki-en"]
+    }
+  ],
+  "journey": [
+    { "place": { "slug": "istanbul-mevlanakapi", "nameTr": "Mevlanakapı, İstanbul", "lat": 41.0068, "lon": 28.9247 }, "precision": "district", "from": 1640, "to": 1640, "event": "İstanbul surlarının dibindeki Mevlanakapı yakınlarında, Yayla semtinde doğdu." },
+    { "place": { "slug": "istanbul-topkapi", "nameTr": "Topkapı Sarayı, İstanbul", "historicName": "Kostantiniyye", "lat": 41.0115, "lon": 28.9834 }, "precision": "building", "from": 1670, "to": 1687, "event": "IV. Mehmed döneminde sarayda hanendelik ve Enderun'da musiki hocalığı yaptı; başladığı yıl kesin bilinmez." },
+    { "place": { "slug": "istanbul", "nameTr": "İstanbul", "historicName": "Kostantiniyye", "lat": 41.0082, "lon": 28.9784 }, "precision": "city", "from": 1712, "to": 1712, "event": "Surların dışında çiçek ve meyve bahçeleriyle uğraşarak yaşadığı İstanbul'da öldü; mezarının yeri kesin değildir." }
+  ],
+  "relations": [
+    { "to": "mehmed-iv", "type": "served_under", "note": "IV. Mehmed döneminde sarayda hanende ve Enderun'da musiki hocası olarak görev yaptı; padişah onu sık sık dinlemek için çağırırdı." }
+  ],
+  "concepts": [
+    {
+      "slug": "makam",
+      "term": "Makam",
+      "meaning": "Türk musikisinde bir ezginin hangi seslerle, hangi seste durarak ve nasıl bir gidişle ilerleyeceğini belirleyen kurallar bütünü; segâh, rast, nevâ birer makamdır.",
+      "root": { "letters": "k-v-m", "language": "Arapça", "meaning": "ayakta durmak, kalkmak" },
+      "related": [
+        { "term": "makam (mevki)", "meaning": "birinin durduğu yer, görev ve rütbe" },
+        { "term": "kıyam", "meaning": "ayağa kalkma; namazda ayakta durma" },
+        { "term": "ikamet", "meaning": "bir yerde durup oturma" },
+        { "term": "istikamet", "meaning": "doğrultu, yön" }
+      ]
+    }
+  ],
+  "sources": [
+    { "id": "tdv", "title": "Itrî Efendi, Buhûrîzâde", "publisher": "TDV İslâm Ansiklopedisi", "url": "https://islamansiklopedisi.org.tr/itri-efendi-buhurizade" },
+    { "id": "wiki", "title": "Buhûrîzâde Mustafa Itrî", "publisher": "Vikipedi", "url": "https://tr.wikipedia.org/wiki/Buh%C3%BBr%C3%AEz%C3%A2de_Mustafa_Itr%C3%AE", "license": "CC BY-SA 4.0" },
+    { "id": "wiki-en", "title": "Buhurizade Mustafa Itri", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Buhurizade_Mustafa_Itri", "license": "CC BY-SA 4.0" }
+  ],
+  "generation": { "model": "claude", "ruleset": "0.3.0", "date": "2026-12-19", "status": "generated" }
+}

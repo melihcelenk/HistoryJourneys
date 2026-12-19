@@ -86,3 +86,70 @@ slug and fails when the same slug has different coordinates.
 | luyi | Luyi | Chu devletinde Ku | 33.864 | 115.485 |
 | hangu | Hangu Geçidi |  | 34.633 | 110.933 |
 | chen | Huaiyang | Chen devleti | 33.732 | 114.886 |
+| venedik | Venedik | Venezia | 45.4408 | 12.3155 |
+| mantova | Mantova | Mantua | 45.1564 | 10.7914 |
+| prag | Prag | Praha | 50.0755 | 14.4378 |
+| eisenach | Eisenach |  | 50.9807 | 10.3147 |
+| arnstadt | Arnstadt |  | 50.8342 | 10.9464 |
+| lubeck | Lübeck |  | 53.8655 | 10.6866 |
+| muhlhausen | Mühlhausen |  | 51.2086 | 10.4528 |
+| weimar | Weimar |  | 50.9795 | 11.3235 |
+| kothen | Köthen | Cöthen | 51.7517 | 11.9706 |
+| leipzig | Leipzig |  | 51.3397 | 12.3731 |
+| halle | Halle |  | 51.4828 | 11.9697 |
+| hamburg | Hamburg |  | 53.5511 | 9.9937 |
+| hannover | Hannover |  | 52.3759 | 9.732 |
+| dublin | Dublin |  | 53.3498 | -6.2603 |
+| rohrau | Rohrau |  | 48.0697 | 16.8617 |
+| eisenstadt | Eisenstadt | Kismarton | 47.8457 | 16.5233 |
+| eszterhaza | Fertőd | Eszterháza | 47.6176 | 16.8702 |
+| salzburg | Salzburg |  | 47.8095 | 13.055 |
+| milano | Milano |  | 45.4642 | 9.19 |
+| bonn | Bonn |  | 50.7374 | 7.0982 |
+| heiligenstadt | Heiligenstadt, Viyana |  | 48.2541 | 16.3577 |
+| teplice | Teplice | Teplitz | 50.6404 | 13.8245 |
+| zeliezovce | Želiezovce | Zseliz | 48.051 | 18.6614 |
+| zelazowa-wola | Żelazowa Wola |  | 52.2575 | 20.3197 |
+| varsova | Varşova | Warszawa | 52.2297 | 21.0122 |
+| valldemossa | Valldemossa (Mallorca) |  | 39.7106 | 2.6222 |
+| nohant | Nohant-Vic |  | 46.6297 | 1.9744 |
+| riga | Riga |  | 56.9496 | 24.1052 |
+| dresden | Dresden |  | 51.0504 | 13.7373 |
+| zurih | Zürih | Zürich | 47.3769 | 8.5417 |
+| munih | Münih | München | 48.1351 | 11.582 |
+| bayreuth | Bayreuth |  | 49.9456 | 11.5713 |
+| le-roncole | Roncole Verdi | Le Roncole | 44.9525 | 10.0722 |
+| busseto | Busseto |  | 44.9808 | 10.0425 |
+| sant-agata | Sant'Agata (Villanova sull'Arda) |  | 45.0056 | 10.0363 |
+| dusseldorf | Düsseldorf |  | 51.2277 | 6.7735 |
+| detmold | Detmold |  | 51.9383 | 8.8792 |
+| bremen | Bremen |  | 53.0793 | 8.8017 |
+| votkinsk | Votkinsk |  | 57.0486 | 53.9872 |
+| sankt-petersburg | Sankt Petersburg |  | 59.9311 | 30.3609 |
+| moskova | Moskova | Moskva | 55.7558 | 37.6173 |
+| clarens | Clarens (Montreux) |  | 46.4412 | 6.8936 |
+| klin | Klin |  | 56.3333 | 36.7333 |
+| floransa | Floransa | Firenze | 43.7696 | 11.2558 |
+| saint-germain-en-laye | Saint-Germain-en-Laye |  | 48.8989 | 2.0938 |
+| eastbourne | Eastbourne |  | 50.7684 | 0.2905 |
+| honfleur | Honfleur |  | 49.4192 | 0.2333 |
+| paris-montmartre | Montmartre, Paris |  | 48.8867 | 2.3431 |
+| arcueil | Arcueil |  | 48.8058 | 2.3364 |
+| paris-chatelet | Théâtre du Châtelet, Paris |  | 48.8578 | 2.3466 |
+| lomonosov | Lomonosov | Oranienbaum | 59.9066 | 29.7713 |
+| morges | Morges |  | 46.5113 | 6.4985 |
+| nice | Nice |  | 43.7102 | 7.262 |
+| sontsivka | Sontsivka | Sontsovka | 48.0489 | 37.1906 |
+| ettal | Ettal |  | 47.5694 | 11.0953 |
+| tiflis | Tiflis |  | 41.7151 | 44.8271 |
+| almati | Almatı | Alma-Ata | 43.2389 | 76.8897 |
+| istanbul-mevlanakapi | Mevlanakapı, İstanbul |  | 41.0068 | 28.9247 |
+| istanbul-sehzadebasi | Şehzadebaşı, İstanbul |  | 41.0147 | 28.958 |
+| istanbul-yenikapi-mevlevihanesi | Yenikapı Mevlevihanesi, İstanbul |  | 41.0072 | 28.9222 |
+| istanbul-ahirkapi | Ahırkapı, İstanbul |  | 41.0037 | 28.981 |
+| istanbul-molla-gurani | Molla Gürani, İstanbul |  | 41.015 | 28.938 |
+| istanbul-babiali | Babıali, İstanbul |  | 41.0117 | 28.9765 |
+| istanbul-aksaray | Aksaray, İstanbul |  | 41.0098 | 28.9512 |
+| kudus | Kudüs | Kudüs-i Şerif | 31.7683 | 35.2137 |
+| cenevre | Cenevre | Genève | 46.2044 | 6.1432 |
+| osmaniye | Osmaniye |  | 37.0746 | 36.2464 |

@@ -1,0 +1,243 @@
+{
+  "slug": "satie",
+  "nameTr": "Erik Satie",
+  "nameEn": "Erik Satie",
+  "wikiTitleTr": "Erik Satie",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist"
+  ],
+  "birth": {
+    "year": 1866,
+    "place": "Honfleur"
+  },
+  "death": {
+    "year": 1925,
+    "place": "Paris"
+  },
+  "summary": [
+    "Erik Satie, 1866'da Normandiya'nın Honfleur kasabasında doğan ve 19. yüzyılın sonuyla 20. yüzyılın başında Paris'te yaşayan Fransız besteci ve piyanisttir.",
+    "Montmartre kabarelerinde piyano çalarak geçinirken 1888'de yazdığı üç sade ve yavaş piyano parçası Gymnopédie'ler, en tanınan eseri oldu.",
+    "Süssüz, kısa ve şakacı müziğiyle Debussy'den Altılar grubuna kadar genç Fransız bestecilere yol gösterdi; arkada çalan \"mobilya müziği\" fikriyle de fon müziğinin habercisi oldu."
+  ],
+  "actions": [
+    {
+      "id": "gymnopedie",
+      "year": 1888,
+      "text": "Gymnopédie'leri besteledi.",
+      "cause": "Satie, Paris Konservatuvarı'nda başarısız bulunup 1882'de okuldan atıldı; 1885'te yeniden alındıysa da 1886'da askerlik için ayrıldı. 1887'den sonra Montmartre'da, sanatçıların buluştuğu Chat Noir kabaresinin yakınında yaşadı ve orada piyanist olarak çalıştı.",
+      "consequence": "2 Nisan 1888'e kadar üç parçalık [[c:gymnopedie|Gymnopédie]] dizisini tamamladı; birinci ve üçüncü parçalar aynı yıl basıldı. Yavaş, tekrar eden basit ezgileri ve yumuşak akorlarıyla bu parçalar, dönemin gösterişli Romantik piyano müziğinin tam tersiydi. Uzun süre az bilinen eserler, dostu [[f:debussy|Debussy]] 1897'de iki tanesini orkestraya uyarlayınca daha geniş bir dinleyiciye ulaştı.",
+      "depth": "Debussy'nin uyarlamasının tarihi kaynaklarda farklı verilir: Debussy maddesi 1896'yı, Gymnopédie'ler maddesi Şubat 1897'yi gösterir. Debussy notaları yayımlarken numaraları da değiştirdi; Satie'nin birinci Gymnopédie'si onun düzenlemesinde üçüncü oldu.",
+      "sources": [
+        "enwiki",
+        "larousse",
+        "enwiki-gymnopedie"
+      ]
+    },
+    {
+      "id": "debussy-dostlugu",
+      "year": 1891,
+      "text": "Debussy ile dost oldu.",
+      "cause": "1880'lerin sonunda Satie, Chat Noir'dan sonra Montmartre'daki Auberge du Clou kafesinde ikinci piyanist olarak çalışıyordu. Roma'daki burs döneminden 1887'de Paris'e dönmüş olan [[f:debussy|Claude Debussy]] de bu çevreye geliyordu ve ikisi burada tanıştı.",
+      "consequence": "İki besteci yakın dost oldu; Debussy, Satie'nin erken dönem armoni denemeleri yüzünden ona \"öncü\" diyordu. Debussy, Satie'nin birinci ve üçüncü Gymnopédie'sini orkestraya uyarlayıp konserde yönetti. Ocak 1911'de Maurice Ravel bir konserde Satie'nin eski eserlerini çalınca Satie, yeni Fransız müziğinin öncüsü olarak tanınmaya başladı.",
+      "depth": "İkisinin hangi yıl tanıştığı kaynaklarda farklıdır: Oxford Müzik Sözlüğü 1891, Debussy'nin Wikipedia maddesi 1890 der. Kimin kimi etkilediği de tartışmalıdır: bazı müzik tarihçilerine göre Satie'nin sade armonileri Debussy'ye yol gösterdi, bazılarına göre ise etki Debussy'den Satie'ye doğruydu.",
+      "sources": [
+        "enwiki",
+        "oxford",
+        "larousse"
+      ]
+    },
+    {
+      "id": "parade",
+      "year": 1917,
+      "text": "Parade balesinin müziğini yazdı.",
+      "cause": "Satie 1898'den beri Paris'in güneyindeki Arcueil'de yaşıyordu; 1905-1912 arasında, 39 yaşında yeniden öğrenci olup Schola Cantorum'da kontrpuan çalıştı. Şair Jean Cocteau 1915'te onunla tanıştı ve sonra Sergey Diaghilev'in Rus Baleleri için ortak bir eser önerdi.",
+      "consequence": "Parade, 18 Mayıs 1917'de Paris'teki Théâtre du Châtelet'de sahnelendi; dekor ve kostümleri Pablo Picasso hazırlamıştı, Cocteau da partisyona daktilo, sis düdüğü ve tabanca sesi ekletti. Seyircinin bir bölümü yuhaladı ve salon neredeyse karıştı; olumsuz eleştiri yazan bir yazara hakaret dolu bir kartpostal gönderen Satie, sekiz gün hapis cezası aldı. Aynı topluluk 1913'te [[f:stravinski|Stravinski]]'nin Bahar Ayini'ni de sahnelemişti; Parade'den sonra genç besteciler Satie'nin çevresinde toplandı ve bunların bir kısmından Altılar grubu doğdu.",
+      "depth": "Şair Guillaume Apollinaire, Parade'in programı için yazdığı yazıda esere \"bir tür sürrealizm\" dedi; sürrealizm sözcüğü böylece, bu adı taşıyan sanat akımından birkaç yıl önce ilk kez kullanılmış oldu. Satie ise Cocteau'nun partisyona eklediği gürültü aletlerinden hoşnut değildi.",
+      "sources": [
+        "enwiki-parade",
+        "larousse",
+        "enwiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "honfleur",
+        "nameTr": "Honfleur",
+        "lat": 49.4192,
+        "lon": 0.2333
+      },
+      "precision": "city",
+      "from": 1866,
+      "to": 1870,
+      "event": "Normandiya kıyısındaki bu liman kasabasında doğdu; aile 1870-1871 savaşından sonra Paris'e taşındı."
+    },
+    {
+      "place": {
+        "slug": "honfleur",
+        "nameTr": "Honfleur",
+        "lat": 49.4192,
+        "lon": 0.2333
+      },
+      "precision": "city",
+      "from": 1872,
+      "to": 1878,
+      "event": "Annesi 1872'de ölünce dedesiyle ninesinin yanına gönderildi; 1874'ten sonra yerel orgcu Gustave Vinot'dan ders aldı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1878,
+      "to": 1886,
+      "event": "Ninesi ölünce Paris'e döndü; Kasım 1879'da girdiği konservatuvardan 1882'de atıldı, 1885'te yeniden alındı."
+    },
+    {
+      "place": {
+        "slug": "paris-montmartre",
+        "nameTr": "Montmartre, Paris",
+        "lat": 48.8867,
+        "lon": 2.3431
+      },
+      "precision": "district",
+      "from": 1887,
+      "to": 1898,
+      "event": "Chat Noir kabaresinin yakınında yaşadı ve piyanist olarak çalıştı; Gymnopédie'leri bu yıllarda yazdı ve Debussy ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "arcueil",
+        "nameTr": "Arcueil",
+        "lat": 48.8058,
+        "lon": 2.3364
+      },
+      "precision": "city",
+      "from": 1898,
+      "to": 1925,
+      "event": "Paris'in güneyindeki bu banliyöye taşındı ve ömrünün sonuna kadar burada yaşadı."
+    },
+    {
+      "place": {
+        "slug": "paris-chatelet",
+        "nameTr": "Théâtre du Châtelet, Paris",
+        "lat": 48.8578,
+        "lon": 2.3466
+      },
+      "precision": "building",
+      "from": 1917,
+      "to": 1917,
+      "event": "Parade balesi 18 Mayıs'ta Rus Baleleri tarafından sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1925,
+      "to": 1925,
+      "event": "1 Temmuz 1925'te Saint-Joseph Hastanesi'nde öldü; Arcueil mezarlığına gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "influenced",
+      "note": "Debussy, 1890'ların başından beri dostu olan Satie'yi erken armoni denemeleri yüzünden \"öncü\" diye andı ve onun iki Gymnopédie'sini orkestraya uyarladı; etkinin yönü ise tartışmalıdır."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "gymnopedie",
+      "term": "Gymnopédie",
+      "meaning": "Satie'nin üç yavaş piyano parçasına verdiği ad. Antik Sparta'da çıplak gençlerin dans ve şarkılarla tanrıları onurlandırdığı Gymnopaidia şenliğinin adından alınmıştır.",
+      "root": {
+        "letters": "gymnos + pais",
+        "language": "Yunanca",
+        "meaning": "çıplak + çocuk"
+      },
+      "related": [
+        {
+          "term": "jimnastik",
+          "meaning": "beden eğitimi; eski Yunanlar bu çalışmaları çıplak yapardı"
+        },
+        {
+          "term": "pedagoji",
+          "meaning": "çocuk eğitimi bilimi"
+        },
+        {
+          "term": "pediatri",
+          "meaning": "çocuk hastalıkları bilimi"
+        },
+        {
+          "term": "ansiklopedi",
+          "meaning": "her konuyu çevreleyen bilgi; enkyklios paideia, \"çepeçevre eğitim\""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Erik Satie",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erik_Satie",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "larousse",
+      "title": "Erik Satie (Dictionnaire de la musique)",
+      "publisher": "Larousse",
+      "url": "https://www.larousse.fr/encyclopedie/musdico/Erik_Satie/170015"
+    },
+    {
+      "id": "enwiki-gymnopedie",
+      "title": "Gymnopédies",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gymnop%C3%A9dies",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki-parade",
+      "title": "Parade (ballet)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parade_(ballet)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "oxford",
+      "title": "Debussy, Achille-Claude (The Concise Oxford Dictionary of Music)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/debussy-achille-claude"
+    }
+  ],
+  "portrait": {
+    "file": "Ericsatie.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ericsatie.jpg",
+    "title": "Henri Manuel'in çektiği portre fotoğrafı",
+    "author": "Henri Manuel",
+    "created": "1920 dolayı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.53,
+      "y": 0.35,
+      "size": 0.7
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

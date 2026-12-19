@@ -35,5 +35,53 @@
     "nameTr": "Çin felsefesi",
     "description": "Taoculuğun ve Konfüçyüsçülüğün kurucuları.",
     "members": ["lao-zi", "konfucyus"]
+  },
+  {
+    "slug": "barok-muzik",
+    "nameTr": "Barok müzik",
+    "description": "1600'lerden 1750'ye: konçerto, füg ve oratoryo.",
+    "members": ["vivaldi", "bach", "handel"]
+  },
+  {
+    "slug": "klasik-donem-muzigi",
+    "nameTr": "Klasik dönem müziği",
+    "description": "Viyana'da senfoni ve sonat; Beethoven romantizme açılan köprüdür.",
+    "members": ["haydn", "mozart", "beethoven"]
+  },
+  {
+    "slug": "romantik-muzik",
+    "nameTr": "Romantik müzik",
+    "description": "19. yüzyıl: şarkı, piyano, büyük opera ve senfoni.",
+    "members": ["schubert", "chopin", "wagner", "verdi", "brahms", "caykovski"]
+  },
+  {
+    "slug": "izlenimcilik",
+    "nameTr": "İzlenimcilik ve yüzyıl dönümü",
+    "description": "Paris'te romantizmden kopuş: renk, atmosfer, sadelik.",
+    "members": ["debussy", "satie"]
+  },
+  {
+    "slug": "yirminci-yuzyil-muzigi",
+    "nameTr": "20. yüzyıl müziği",
+    "description": "Ritimde ve armonide yeni yollar arayan Rus besteciler.",
+    "members": ["stravinski", "prokofyev"]
+  },
+  {
+    "slug": "klasik-turk-musikisi",
+    "nameTr": "Klasik Türk musikisi",
+    "description": "Saray ve Mevlevihane çevresinde yetişen büyük bestekârlar.",
+    "members": ["itri", "dede-efendi"]
+  },
+  {
+    "slug": "gec-osmanli-musikisi",
+    "nameTr": "Geç Osmanlı musikisi",
+    "description": "İmparatorluğun son yıllarında taş plağa geçen ustalar.",
+    "members": ["tanburi-cemil-bey"]
+  },
+  {
+    "slug": "turk-besleri",
+    "nameTr": "Cumhuriyet dönemi: Türk Beşleri",
+    "description": "Halk ezgilerini çok sesli müzikle buluşturan ilk kuşak.",
+    "members": ["cemal-resit-rey", "ulvi-cemal-erkin", "ahmet-adnan-saygun"]
   }
 ]

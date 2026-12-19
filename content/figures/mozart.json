@@ -1,0 +1,230 @@
+{
+  "slug": "mozart",
+  "nameTr": "Wolfgang Amadeus Mozart",
+  "nameEn": "Wolfgang Amadeus Mozart",
+  "wikiTitleTr": "Wolfgang Amadeus Mozart",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist"
+  ],
+  "birth": {
+    "year": 1756,
+    "place": "Salzburg"
+  },
+  "death": {
+    "year": 1791,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Wolfgang Amadeus Mozart, 1756'da Salzburg'da doğan ve henüz 35 yaşındayken Viyana'da ölen Klasik dönem bestecisidir.",
+    "Altı yaşında Münih sarayında çaldı; çocukluğunu ailesiyle Paris'ten Londra'ya kadar Avrupa saraylarında konser vererek geçirdi.",
+    "Ölümünden bir yıl sonra Viyana'ya giden genç Beethoven'a \"Mozart'ın ruhunu Haydn'ın elinden alacaksın\" denmesi, onun sonraki kuşak için ölçü olduğunu gösterir."
+  ],
+  "actions": [
+    {
+      "id": "bach-ve-handel-calismasi",
+      "year": 1782,
+      "text": "Viyana'da Bach ve Händel'in eserlerini inceledi.",
+      "cause": "Mozart, Salzburg başpiskoposu Colloredo ile kavga edip Haziran 1781'de görevden alındı ve Viyana'ya serbest besteci ve piyanist olarak yerleşti. 1782'de Constanze Weber ile evlendi; aynı yıl Türk sarayında geçen operası Saraydan Kız Kaçırma büyük başarı kazandı. İmparatorluk kütüphanecisi Gottfried van Swieten ise evinde eski ustaların, özellikle [[f:bach|Bach]] ile [[f:handel|Händel]]'in müziğinin çalındığı toplantılar düzenliyordu.",
+      "consequence": "1782-1783'te van Swieten aracılığıyla bu eserleri tanıyan Mozart, Bach'ın bazı eserlerini kendi eliyle yeniden yazdı. Seslerin birbirini kovaladığı bu sıkı yazı tekniğini kendi müziğine de taşıdı ve Bach etkisinde kontrpuanlı eserler yazdı. Böylece Viyana'da Bach'ı tanıyan ilk büyük bestecilerden biri oldu.",
+      "depth": "Kaynaklar bu dönemi farklı tarihler: bir kaynak Mozart'ın Bach'ı 1782-1783'te van Swieten'in yanında incelediğini yazar, bir başkası Bach'ın eserlerini asıl 1780'lerin sonunda Alman şehirlerine yaptığı yolculuklarda incelediğini söyler. İkisi de doğru olabilir: tanışma Viyana'da, derinleşme sonraki yıllarda olmuş olabilir.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "haydn-dortluleri",
+      "year": 1785,
+      "text": "Altı yaylı dörtlüsünü Haydn'a adadı.",
+      "cause": "[[f:haydn|Joseph Haydn]] 1781'de yeni yaylı dörtlülerini bitirmiş, türün en saygın ustası olmuştu. Mozart 1784 civarında Viyana'da Haydn ile tanıştı; ikisi birlikte dörtlü çaldı ve birbirlerinin müziğine hayran kaldı. Mozart 1782-1785 arasında altı yaylı dörtlü yazdı.",
+      "consequence": "Dörtlüler 1785'te Viyana'da Artaria tarafından basıldı; Mozart onları 1 Eylül 1785 tarihli bir ithaf mektubuyla Haydn'a adadı. Haydn aynı yıl Mozart'ın babası Leopold'a, Tanrı huzurunda yemin ederek, oğlunun şahsen ya da adıyla tanıdığı en büyük besteci olduğunu söyledi. Bu altı eser bugün \"Haydn Dörtlüleri\" diye anılır.",
+      "depth": "Mozart'ın bu dörtlüleri yazarken Haydn'ın 1781 tarihli dörtlülerini doğrudan örnek alıp almadığı kaynaklarda kesin söylenmez; kesin olan, aynı yıllarda Viyana'da yaşayan iki bestecinin birbirine hayran olduğudur.",
+      "sources": [
+        "haydn-quartets",
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "don-giovanni",
+      "year": 1787,
+      "text": "Don Giovanni operasını Prag'da sahneledi.",
+      "cause": "Mozart'ın 1786'da Viyana'da sahnelenen Figaro'nun Düğünü operası, Prag'da Viyana'dakinden de büyük ilgi görmüştü. Mozart Prag'a davet edildi ve orada \"Prag\" adıyla anılan 38. senfonisini de seslendirdi. Prag'dan yeni bir opera siparişi aldı.",
+      "consequence": "Don Giovanni 29 Ekim 1787'de Prag'da sahnelendi ve büyük başarı kazandı; 1788'de Viyana'da ise dinleyiciler müziği \"fazla ileri\" ve \"zor\" buldu. Eser sonraki kuşakları da besledi: genç [[f:chopin|Chopin]] operanın \"Là ci darem la mano\" düeti üzerine yazdığı Op. 2 çeşitlemelerini Viyana'da seslendirdi. [[f:caykovski|Çaykovski]] ise operanın 100. yılında, 1887'de, Mozart'ın az bilinen eserlerine dayanan Mozartiana süitini yazdı.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "mozartiana"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "salzburg",
+        "nameTr": "Salzburg",
+        "lat": 47.8095,
+        "lon": 13.055
+      },
+      "precision": "city",
+      "from": 1756,
+      "to": 1762,
+      "event": "Salzburg'da Getreidegasse 9 numaralı evde doğdu; 1762'de ailesiyle ilk konser yolculuğuna çıktı."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1764,
+      "to": 1765,
+      "event": "Ailesiyle çıktığı büyük Avrupa turunda Londra'da kaldı ve Johann Christian Bach ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "milano",
+        "nameTr": "Milano",
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "precision": "city",
+      "from": 1770,
+      "to": 1770,
+      "event": "İlk İtalya yolculuğunda operası Mitridate'yi Milano'da sahneledi."
+    },
+    {
+      "place": {
+        "slug": "salzburg",
+        "nameTr": "Salzburg",
+        "lat": 47.8095,
+        "lon": 13.055
+      },
+      "precision": "city",
+      "from": 1773,
+      "to": 1777,
+      "event": "Salzburg sarayında çalıştı; 1777'de iş aramak için annesiyle yola çıktı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1778,
+      "to": 1778,
+      "event": "Annesi Anna Maria 3 Temmuz'da Paris'te öldü."
+    },
+    {
+      "place": {
+        "slug": "salzburg",
+        "nameTr": "Salzburg",
+        "lat": 47.8095,
+        "lon": 13.055
+      },
+      "precision": "city",
+      "from": 1779,
+      "to": 1781,
+      "event": "Salzburg sarayına döndü; 1781'de başpiskopos Colloredo tarafından görevden alındı."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1781,
+      "to": 1791,
+      "event": "Serbest besteci olarak Viyana'ya yerleşti; 5 Aralık 1791'de evinde öldü ve Sankt Marx mezarlığına gömüldü."
+    },
+    {
+      "place": {
+        "slug": "prag",
+        "nameTr": "Prag",
+        "historicName": "Praha",
+        "lat": 50.0755,
+        "lon": 14.4378
+      },
+      "precision": "city",
+      "from": 1787,
+      "to": 1787,
+      "event": "Don Giovanni operası 29 Ekim'de Prag'da sahnelendi."
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "influenced",
+      "note": "Beethoven 1792'de Mozart'ın halefi olacağı beklentisiyle Viyana'ya geldi, onun eserlerini inceledi ve ilk yıllarında Mozart havası taşıyan eserler yazdı."
+    },
+    {
+      "to": "chopin",
+      "type": "influenced",
+      "note": "Chopin Mozart'ı kendini en çok biçimlendiren iki besteciden biri saydı; Op. 2 çeşitlemelerini Don Giovanni'den bir düet üzerine yazdı ve cenazesinde Mozart'ın Requiem'i söylendi."
+    },
+    {
+      "to": "caykovski",
+      "type": "influenced",
+      "note": "Mozart'ı \"müzikteki tanrısı\" sayan Çaykovski, 1887'de Don Giovanni'nin 100. yılı için Mozart'ın eserlerine dayanan Mozartiana süitini yazdı."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "whe",
+      "title": "Wolfgang Amadeus Mozart",
+      "publisher": "World History Encyclopedia",
+      "url": "https://worldhistory.org/Wolfgang_Amadeus_Mozart"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Wolfgang Amadeus Mozart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "haydn-quartets",
+      "title": "String Quartets Dedicated to Haydn (Mozart)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Haydn_Quartets_(Mozart)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mozartiana",
+      "title": "Orchestral Suite No. 4 (Tchaikovsky)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orchestral_Suite_No._4_(Tchaikovsky)",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Wolfgang-amadeus-mozart 1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+    "title": "Barbara Krafft'ın ölümünden sonra yaptığı yağlı boya portre",
+    "author": "Barbara Krafft",
+    "created": "1819",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.54,
+      "y": 0.35,
+      "size": 0.68
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

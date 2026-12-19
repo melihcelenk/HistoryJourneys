@@ -1,0 +1,163 @@
+{
+  "slug": "tanburi-cemil-bey",
+  "nameTr": "Tanburî Cemil Bey",
+  "nameEn": "Tanburi Cemil Bey",
+  "wikiTitleTr": "Tanburî Cemil Bey",
+  "kind": "artist",
+  "roles": [
+    "Sazende",
+    "Bestekâr"
+  ],
+  "birth": {
+    "year": 1873,
+    "place": "İstanbul (Molla Gürani)"
+  },
+  "death": {
+    "year": 1916,
+    "place": "İstanbul (Aksaray)"
+  },
+  "summary": [
+    "Tanburî Cemil Bey, 1873'te İstanbul'da doğan, tanburun yanında kemençe, lavta ve viyolonseli de ustalıkla çalan son dönem Osmanlı sazendesi ve bestecisidir.",
+    "Tanburu ağır ve ölçülü çalan eski tavrı değiştirerek ona daha hareketli, canlı bir ses kazandırdı.",
+    "Silindirlere ve taş plaklara doldurduğu taksimler, kendisinden sonraki kuşak sazendelerin örnek aldığı kayıtlar oldu."
+  ],
+  "actions": [
+    {
+      "id": "hariciye-memurlugu",
+      "year": 1892,
+      "text": "Hariciye Nezareti'nde memurluğa başladı ve müziği bir tutku olarak sürdürdü.",
+      "cause": "Cemil'in babası Mehmed Tevfik Bey o üç yaşındayken öldü ve onu amcası Refik Bey büyüttü. Hamidiye Ticaret Mektebi'ne ve Mekteb-i Mülkiye'ye birer yıl devam etti ama ikisini de bitirmedi. Musikiye ağabeyi Ahmed Bey'le başladı; Kemani Aleksan Ağa'dan Hamparsum ve Batı notasını, Tanburi Ali Efendi'den klasik tavrı öğrendi.",
+      "consequence": "19 Ekim 1892'de Babıali Tercüme Kalemi'ne, iki hafta sonra Hariciye Nezareti'ne geçti ve orada kalemin başına kadar yükseldi; [[f:abdulhamid-ii|II. Abdülhamid]] ona ikinci rütbe Mecidî nişanı verdi. Memurluğu sürerken Sabah gazetesinde musiki yazıları yazdı ve 1900'de ilk baskısı çıkan Rehber-i Musiki adlı nazariyat kitabını yayımladı. Kitap 1903'te ve 1922'de yeniden basıldı.",
+      "depth": "Doğum tarihi için üç farklı tarih verilir: oğlu Mesut Cemil 1873'ü, İbnülemin ve Rauf Yektâ 9 Mayıs 1871'i, Başbakanlık kayıtları 17 Eylül 1872'yi gösterir. Rehber-i Musiki'nin baskı yılları hicri takvimle 1318, 1321 ve 1341 olarak kayıtlıdır; buradaki yıllar bunların karşılığıdır.",
+      "sources": [
+        "tdv",
+        "wiki-en"
+      ]
+    },
+    {
+      "id": "kendini-muzige-verdi",
+      "year": 1908,
+      "text": "II. Meşrutiyet'ten sonra memurluğu bırakıp kendini tamamen müziğe verdi.",
+      "cause": "1908'de II. Meşrutiyet ilan edilince devlet dairelerinde köklü değişiklikler oldu. Cemil Bey o sırada saz çevrelerinde ustalığıyla tanınıyordu; eline aldığı her sazı kısa sürede öğrenip çalabildiği anlatılırdı.",
+      "consequence": "Hariciye'deki görevinden kendi isteğiyle ayrıldı ve Darülbedayi'nin musiki bölümünde bir süre hocalık yaptı; Refik Fersan, Fahire Fersan, Hikmet Bey ve Fuad Bey onun öğrencileri arasındaydı. Yakın dostu kemençeci Vasilaki'nin çalışından yararlanarak tanburda yepyeni bir tavır geliştirdi ve [[c:taksim|taksim]]lerini silindirlere ve taş plaklara doldurdu. Şedd-i araban ve ferahfeza saz semaileri en tanınan eserleridir. 1916 yazında Aksaray'daki evinde öldü.",
+      "depth": "Görevden tam olarak hangi yıl ayrıldığı bilinmez; kaynaklar yalnızca \"II. Meşrutiyet'ten sonra\" der. TDV İslâm Ansiklopedisi Darülbedayi'nin 1912'de açıldığını yazar; birçok kaynak ise açılışı 1914 olarak verir. Ölüm günü de iki türlü geçer: oğluna göre 28 Temmuz, İbnülemin'e göre 5 Ağustos 1916. Merkezefendi Mezarlığı'na gömüldü ama mezarının yeri bugün bilinmiyor.",
+      "sources": [
+        "tdv",
+        "wiki-en"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "istanbul-molla-gurani",
+        "nameTr": "Molla Gürani, İstanbul",
+        "lat": 41.015,
+        "lon": 28.938
+      },
+      "precision": "district",
+      "from": 1873,
+      "to": 1873,
+      "event": "Molla Gürani semtinde doğdu."
+    },
+    {
+      "place": {
+        "slug": "istanbul-babiali",
+        "nameTr": "Babıali, İstanbul",
+        "lat": 41.0117,
+        "lon": 28.9765
+      },
+      "precision": "building",
+      "from": 1892,
+      "to": 1908,
+      "event": "Babıali Tercüme Kalemi'nde, sonra Hariciye Nezareti'nde memur olarak çalıştı."
+    },
+    {
+      "place": {
+        "slug": "istanbul-aksaray",
+        "nameTr": "Aksaray, İstanbul",
+        "lat": 41.0098,
+        "lon": 28.9512
+      },
+      "precision": "district",
+      "from": 1916,
+      "to": 1916,
+      "event": "Aksaray'daki evinde 43 yaşında öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "abdulhamid-ii",
+      "type": "served_under",
+      "note": "II. Abdülhamid döneminde Hariciye Nezareti'nde memur olarak çalıştı ve padişahtan ikinci rütbe Mecidî nişanı aldı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "taksim",
+      "term": "Taksim",
+      "meaning": "Bir sazendenin, önceden bestelenmiş bir esere bağlı kalmadan, bir makamın seslerini o an aklına geldiği gibi gezdirerek çaldığı serbest bölüm.",
+      "root": {
+        "letters": "k-s-m",
+        "language": "Arapça",
+        "meaning": "bölmek, paylaştırmak"
+      },
+      "related": [
+        {
+          "term": "kısım",
+          "meaning": "bir bütünün parçası"
+        },
+        {
+          "term": "kısmet",
+          "meaning": "birine düşen pay, nasip"
+        },
+        {
+          "term": "maksem",
+          "meaning": "suyun dağıtıldığı yer; İstanbul'daki Taksim Meydanı adını buradaki su maksemi binasından alır"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "Cemil Bey, Tanbûrî",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/cemil-bey-tanburi"
+    },
+    {
+      "id": "wiki",
+      "title": "Tanburî Cemil Bey",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Tanbur%C3%AE_Cemil_Bey",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Cemil Bey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cemil_Bey",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Cemil.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemil.jpg",
+    "title": "Tanburi Cemil Bey'in eski bir gazeteden alınmış fotoğrafı",
+    "author": "Bilinmiyor",
+    "created": "1916'dan önce",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.5,
+      "size": 1.0
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

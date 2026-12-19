@@ -1,0 +1,267 @@
+{
+  "slug": "caykovski",
+  "nameTr": "Pyotr İlyiç Çaykovski",
+  "nameEn": "Pyotr Ilyich Tchaikovsky",
+  "wikiTitleTr": "Pyotr İlyiç Çaykovski",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1840,
+    "place": "Votkinsk"
+  },
+  "death": {
+    "year": 1893,
+    "place": "Sankt Petersburg"
+  },
+  "summary": [
+    "Pyotr İlyiç Çaykovski, 1840'ta Urallara yakın Votkinsk kasabasında doğan ve 19. yüzyılın Romantik dönemine damgasını vuran Rus bestecidir.",
+    "Hukuk okuyup Adalet Bakanlığı'nda memurluk yaptıktan sonra 1862'de yeni açılan Sankt Petersburg Konservatuvarı'nın ilk öğrencileri arasına katıldı.",
+    "Bale müziğini dansa eşlik eden bir süs olmaktan çıkarıp senfoni kadar ciddi bir sanata dönüştürdü; ondan sonra gelen Rus besteciler, başta Stravinski, bu yoldan yürüdü."
+  ],
+  "actions": [
+    {
+      "id": "kugu-golu",
+      "year": 1877,
+      "text": "Kuğu Gölü balesini besteledi.",
+      "cause": "19. yüzyılda bale müziği, dansçılara ritim veren basit bir eşlik sayılırdı ve genellikle bu işe özel tiyatro bestecileri yazardı. Mayıs 1875'te Moskova İmparatorluk Tiyatroları'nın müdürü Vladimir Begiçev, o sırada Moskova Konservatuvarı'nda hocalık yapan Çaykovski'den 800 ruble karşılığında bir [[c:bale|bale]] müziği istedi.",
+      "consequence": "Kuğu Gölü 4 Mart 1877'de Moskova'daki Bolşoy Tiyatrosu'nda sahnelendi; eleştirmenler müziği fazla gürültülü ve fazla senfonik buldu. Çaykovski yine de baleden vazgeçmedi: Uyuyan Güzel 1890'da, Fındıkkıran 1892'de Sankt Petersburg'da sahnelendi. Bugün bu üç eser klasik balenin en tanınmış örnekleridir.",
+      "depth": "Kuğu Gölü'nün bugünkü ünü Çaykovski'nin sağlığında gelmedi. Besteci 1893'te öldükten sonra Riccardo Drigo müziği yeniden düzenledi; Marius Petipa ve Lev İvanov da eseri 1895'te Sankt Petersburg'daki Mariinski Tiyatrosu'nda yeniden sahneye koydu. Eser asıl başarısını bu sahnelemeyle kazandı.",
+      "sources": [
+        "wiki",
+        "enwiki",
+        "enwiki-kugu"
+      ]
+    },
+    {
+      "id": "von-meck",
+      "year": 1877,
+      "text": "Nadejda von Meck'in desteğiyle hocalığı bırakıp kendini besteciliğe verdi.",
+      "cause": "Çaykovski 1866'dan beri Moskova Konservatuvarı'nda ders veriyor, geçimini hocalık ve müzik eleştirmenliğiyle sağlıyordu. Temmuz 1877'de eski öğrencisi Antonina Milyukova ile evlendi; evlilik birkaç hafta içinde çöktü ve besteci aynı yılın sonbaharında yurt dışına çıktı.",
+      "consequence": "Zengin bir hami olan Nadejda von Meck, 1877'den başlayarak 13 yıl boyunca ona düzenli bir maaş bağladı. Bu destek sayesinde Çaykovski 1878'de konservatuvardan ayrıldı; aynı yıl İsviçre'nin Clarens kasabasında Keman Konçertosu'nu yaklaşık bir ayda yazdı. Von Meck ailesi 1880'lerin başında genç [[f:debussy|Claude Debussy]]'yi de ev piyanisti olarak yanında tutuyordu.",
+      "depth": "Çaykovski'nin 1877'de bir sinir krizinden kurtulmak için yurt dışına gittiği uzun süre anlatıldı. Tchaikovsky Research'ün arşiv belgelerine dayanan değerlendirmesine göre bu kriz, evlilikten kurtulmak için büyütülmüş, hatta uydurulmuş olabilir. Von Meck'in desteği 1890'da sona erdi ve ikisinin ilişkisi bozuldu.",
+      "sources": [
+        "enwiki",
+        "tcr-hayat",
+        "tcr-keman"
+      ]
+    },
+    {
+      "id": "patetik-senfoni",
+      "year": 1893,
+      "text": "Altıncı Senfoni'yi yönetti ve dokuz gün sonra öldü.",
+      "cause": "Çaykovski 1885'ten sonra Moskova'nın kuzeybatısındaki Klin çevresinde kır evlerinde yaşadı; Mayıs 1892'den ölümüne kadar Klin'de bir ev kiraladı. Şubat 1893'te burada Altıncı Senfoni'ye başladı ve orkestrasyonunu Ağustos'ta bitirdi.",
+      "consequence": "Senfoni 28 Ekim 1893'te Sankt Petersburg'da bestecinin kendi yönetiminde ilk kez çalındı; kardeşi Modest'in önerdiği \"Patetik\" (tutkulu, duygulu) adıyla basıldı. Dokuz gün sonra, 6 Kasım 1893'te Çaykovski 53 yaşında öldü ve Aleksandr Nevski Manastırı'ndaki Tihvin Mezarlığı'na gömüldü. Ölümünün 35. yılında, 1928'de [[f:stravinski|İgor Stravinski]] onun ezgilerinden yararlanarak Peri'nin Öpücüğü balesini yazdı.",
+      "depth": "Ölüm nedeni genellikle kolera olarak kabul edilir. Bazı yazarlar ise ölümün kasıtlı, yani bir intihar olduğunu ileri sürmüştür; ölüm nedeni de, ölümün kasıtlı olup olmadığı da bugün hâlâ tartışılır.",
+      "sources": [
+        "enwiki",
+        "enwiki-6",
+        "tcr-klin",
+        "fis"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "votkinsk",
+        "nameTr": "Votkinsk",
+        "lat": 57.0486,
+        "lon": 53.9872
+      },
+      "precision": "city",
+      "from": 1840,
+      "to": 1848,
+      "event": "Urallar yakınındaki Votkinsk kasabasında doğdu ve çocukluğunun ilk yıllarını burada geçirdi."
+    },
+    {
+      "place": {
+        "slug": "sankt-petersburg",
+        "nameTr": "Sankt Petersburg",
+        "lat": 59.9311,
+        "lon": 30.3609
+      },
+      "precision": "city",
+      "from": 1850,
+      "to": 1865,
+      "event": "Hukuk Okulu'nda okudu (1850-1859), Adalet Bakanlığı'nda çalıştı ve 1862'de açılan konservatuvarın ilk öğrencileri arasına katıldı."
+    },
+    {
+      "place": {
+        "slug": "moskova",
+        "nameTr": "Moskova",
+        "historicName": "Moskva",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "precision": "city",
+      "from": 1866,
+      "to": 1877,
+      "event": "Moskova Konservatuvarı'nda hocalık yaptı; Kuğu Gölü 1877'de Bolşoy Tiyatrosu'nda sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "clarens",
+        "nameTr": "Clarens (Montreux)",
+        "lat": 46.4412,
+        "lon": 6.8936
+      },
+      "precision": "city",
+      "from": 1878,
+      "to": 1878,
+      "event": "Eski öğrencisi kemancı İosif Kotek'le kaldığı Clarens'ta Keman Konçertosu'nu Mart-Nisan 1878'de yazdı."
+    },
+    {
+      "place": {
+        "slug": "klin",
+        "nameTr": "Klin",
+        "lat": 56.3333,
+        "lon": 36.7333
+      },
+      "precision": "region",
+      "from": 1885,
+      "to": 1893,
+      "event": "Klin çevresindeki köylerde, 1892'den sonra Klin'deki evinde yaşadı; bu yıllarda 1891'de Amerika'ya gidip New York'ta Carnegie Hall'un açılış konserinde orkestra yönetti."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1890,
+      "to": 1890,
+      "event": "Ocak-Nisan 1890'da kaldığı Floransa'da Maça Kızı operasının taslağını yaklaşık altı haftada bitirdi."
+    },
+    {
+      "place": {
+        "slug": "sankt-petersburg",
+        "nameTr": "Sankt Petersburg",
+        "lat": 59.9311,
+        "lon": 30.3609
+      },
+      "precision": "city",
+      "from": 1893,
+      "to": 1893,
+      "event": "Altıncı Senfoni'yi 28 Ekim'de yönetti; dokuz gün sonra burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "stravinski",
+      "type": "influenced",
+      "note": "Stravinski 1928'de, Çaykovski'nin ölümünün 35. yılını anmak için onun ezgilerinden yararlanarak Peri'nin Öpücüğü balesini yazdı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "bale",
+      "term": "Bale",
+      "meaning": "Müzik eşliğinde, sözsüz olarak dansla bir hikâye anlatan sahne eseri. Türkçeye Fransızca ballet sözcüğünden geçti; o da İtalyanca balletto, yani \"küçük dans\" sözcüğünden gelir.",
+      "root": {
+        "letters": "ballare",
+        "language": "Geç Latince",
+        "meaning": "dans etmek"
+      },
+      "related": [
+        {
+          "term": "balo",
+          "meaning": "dans edilen büyük eğlence (İtalyanca ballo, \"dans\")"
+        },
+        {
+          "term": "balerin",
+          "meaning": "kadın bale dansçısı"
+        },
+        {
+          "term": "balad",
+          "meaning": "aslında dans eşliğinde söylenen şarkı; bugün ağır tempolu, hikâye anlatan şarkı"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Pyotr İlyiç Çaykovski",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Pyotr_%C4%B0lyi%C3%A7_%C3%87aykovski",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki",
+      "title": "Pyotr Ilyich Tchaikovsky",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pyotr_Ilyich_Tchaikovsky",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki-kugu",
+      "title": "Swan Lake",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Swan_Lake",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki-6",
+      "title": "Symphony No. 6 (Tchaikovsky)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._6_(Tchaikovsky)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "tcr-hayat",
+      "title": "Tchaikovsky: A Life",
+      "publisher": "Tchaikovsky Research",
+      "url": "https://en.tchaikovsky-research.net/pages/Tchaikovsky:_A_Life"
+    },
+    {
+      "id": "tcr-keman",
+      "title": "Violin Concerto",
+      "publisher": "Tchaikovsky Research",
+      "url": "https://en.tchaikovsky-research.net/pages/Violin_Concerto"
+    },
+    {
+      "id": "tcr-klin",
+      "title": "Klin",
+      "publisher": "Tchaikovsky Research",
+      "url": "https://en.tchaikovsky-research.net/pages/Klin"
+    },
+    {
+      "id": "tcr-floransa",
+      "title": "Florence",
+      "publisher": "Tchaikovsky Research",
+      "url": "https://en.tchaikovsky-research.net/pages/Florence"
+    },
+    {
+      "id": "fis",
+      "title": "Biography",
+      "publisher": "Fondation Igor Stravinsky",
+      "url": "https://fondation-igor-stravinsky.org/en/composer/biography/"
+    }
+  ],
+  "portrait": {
+    "file": "Porträt des Komponisten Pjotr I. Tschaikowski (1840-1893).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porträt_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg",
+    "title": "Nikolay Kuznetsov'un yağlı boya portresi",
+    "author": "Nikolay Kuznetsov",
+    "created": "1906'dan önce",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.55,
+      "y": 0.235,
+      "size": 0.5
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "chopin",
+  "nameTr": "Frédéric Chopin",
+  "nameEn": "Frédéric Chopin",
+  "wikiTitleTr": "Frédéric Chopin",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist"
+  ],
+  "birth": {
+    "year": 1810,
+    "place": "Żelazowa Wola"
+  },
+  "death": {
+    "year": 1849,
+    "place": "Paris"
+  },
+  "summary": [
+    "Frédéric Chopin, 1810'da Varşova yakınlarındaki Żelazowa Wola köyünde doğan Polonyalı besteci ve piyanisttir.",
+    "20 yaşında Polonya'dan ayrıldı, bir daha hiç dönmedi; ölünce kalbi kız kardeşi tarafından Varşova'ya götürüldü.",
+    "Neredeyse yalnızca piyano için yazdı ve piyanonun nasıl \"şarkı söyleyebileceğini\" gösterdi; Debussy ona \"hepsinin en büyüğü\" dedi."
+  ],
+  "actions": [
+    {
+      "id": "polonyadan-ayrildi",
+      "year": 1830,
+      "text": "Polonya'dan ayrıldı ve Paris'e yerleşti.",
+      "cause": "Chopin Varşova'da çocukken dâhi bir piyanist olarak tanındı ve 1826-1829 arasında Varşova Konservatuvarı'nda okudu. Polonya o sırada Rus Çarı'na bağlı bir krallıktı ve kentte yönetime karşı öfke büyüyordu. Chopin, Avrupa'da kendini tanıtmak için 2 Kasım 1830'da Varşova'dan ayrıldı; birkaç hafta sonra Kasım Ayaklanması patladı.",
+      "consequence": "Yol arkadaşı ayaklanmaya katılmak için geri dönerken Chopin Viyana'da tek başına kaldı. Ayaklanma 1831'de Ruslarca bastırılınca 5 Ekim 1831'de Paris'e geldi ve bir daha Polonya'yı görmedi. Paris'te Polonyalı sürgünlerin arasında yaşadı; mazurka ve polonezlerinde Polonya halk danslarını piyanoya taşıdı.",
+      "depth": "Chopin'in doğum tarihi bile tartışmalıdır: kilise kaydı 22 Şubat 1810'u gösterir, ailesi ise 1 Mart'ı kutlardı ve bugün genellikle bu tarih kabul edilir. 1849'da Paris'te öldüğünde, isteği üzerine kalbi çıkarıldı; kız kardeşi Ludwika 1850'de kalbi Polonya'ya götürdü ve kalp Varşova'daki Kutsal Haç Kilisesi'ne kondu.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "nokturnler",
+      "year": 1832,
+      "text": "Gece havasındaki şarkı gibi piyano parçaları olan noktürnleri geliştirdi.",
+      "cause": "\"Noktürn\" adlı piyano parçalarını ilk yazan, İrlandalı besteci John Field'dı. Field'ın parçaları salonlarda çalınan, hoş ama basit eserlerdi. Chopin piyanonun sesini bir şarkıcının sesi gibi uzatıp süslemeyi seviyordu; ilk noktürn dizisini (Op. 9) 1832'de Paris'te yayımladı.",
+      "consequence": "Chopin hayatı boyunca 21 [[c:nokturn|noktürn]] yazdı ve Field'ın salon türünü çok daha derin, daha iyi kurulmuş eserlere dönüştürdü. Piyanoda şarkı söyleyen bir ezgi ve onu taşıyan geniş bir eşlik fikri, sonraki kuşakların piyano müziğini değiştirdi. [[f:debussy|Claude Debussy]] 1915'te Durand yayınevi için Chopin'in eserlerini yayına hazırladı ve aynı yıl yazdığı Etüdler'i Chopin'in anısına adadı.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "wiki-nokturn",
+        "debussy-en"
+      ]
+    },
+    {
+      "id": "george-sand",
+      "year": 1838,
+      "text": "Yazar George Sand ile yaşamaya başladı ve en verimli yıllarını onun yanında geçirdi.",
+      "cause": "Chopin Paris salonlarında çok sevilen bir piyanistti ama sağlığı zayıftı. 1838'de, asıl adı Aurore Dudevant olan ünlü romancı George Sand ile birlikte olmaya başladı. Sand, onun sağlığına iyi gelir umuduyla kışı Akdeniz'deki Mallorca adasında geçirmeyi önerdi.",
+      "consequence": "8 Kasım 1838'den 13 Şubat 1839'a kadar Mallorca'da geçen kış zor geçti ve Chopin'in sağlığına iyi gelmedi; yine de orada birçok eser tamamladı. 1839'dan 1846'ya kadar yazlarını Sand'in Orta Fransa'daki Nohant malikânesinde geçirdi ve en önemli eserlerinin çoğunu orada yazdı. İlişki 1847'de bitti; bundan sonra Chopin çok az eser yazdı.",
+      "depth": "Chopin'in ölüm belgesinde neden olarak verem yazar. Bugün bazı araştırmacılar kistik fibrozis gibi başka hastalıklar da öne sürmüştür; 2017'de korunmuş kalbi üzerinde yapılan bir inceleme, kronik vereme bağlı bir kalp zarı iltihabına işaret etti.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "zelazowa-wola",
+        "nameTr": "Żelazowa Wola",
+        "lat": 52.2575,
+        "lon": 20.3197
+      },
+      "precision": "city",
+      "from": 1810,
+      "to": 1810,
+      "event": "Fransız bir baba ile Polonyalı bir annenin oğlu olarak bu küçük köyde doğdu."
+    },
+    {
+      "place": {
+        "slug": "varsova",
+        "nameTr": "Varşova",
+        "historicName": "Warszawa",
+        "lat": 52.2297,
+        "lon": 21.0122
+      },
+      "precision": "city",
+      "from": 1810,
+      "to": 1830,
+      "event": "Ailesi Ekim 1810'da Varşova'ya taşındı; burada lise ve konservatuvarda okudu, çocuk dâhi olarak ün kazandı."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1830,
+      "to": 1831,
+      "event": "Polonya'da Kasım Ayaklanması patlarken Viyana'da tek başına kaldı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1831,
+      "to": 1849,
+      "event": "5 Ekim 1831'de geldiği Paris'e yerleşti; ders verdi, salonlarda çaldı ve eserlerini burada yayımladı."
+    },
+    {
+      "place": {
+        "slug": "valldemossa",
+        "nameTr": "Valldemossa (Mallorca)",
+        "lat": 39.7106,
+        "lon": 2.6222
+      },
+      "precision": "city",
+      "from": 1838,
+      "to": 1839,
+      "event": "George Sand ile Mallorca'da, önce Palma'da sonra Valldemossa'daki eski bir manastırda kışı geçirdi."
+    },
+    {
+      "place": {
+        "slug": "nohant",
+        "nameTr": "Nohant-Vic",
+        "lat": 46.6297,
+        "lon": 1.9744
+      },
+      "precision": "city",
+      "from": 1839,
+      "to": 1846,
+      "event": "Yazlarını George Sand'in Nohant'taki malikânesinde geçirdi ve eserlerinin çoğunu burada besteledi."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1848,
+      "to": 1848,
+      "event": "İngiltere ve İskoçya'yı gezdi; son halka açık konserini 16 Kasım'da Londra'da Polonyalı mülteciler yararına verdi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1849,
+      "to": 1849,
+      "event": "17 Ekim'de Place Vendôme'daki evinde 39 yaşında öldü ve Père Lachaise Mezarlığı'na gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "debussy",
+      "type": "influenced",
+      "note": "Debussy, Chopin'i \"hepsinin en büyüğü\" sayardı; 1915'te Durand yayınevi için onun piyano eserlerini yayına hazırladı ve aynı yıl yazdığı Etüdler'i Chopin'in anısına adadı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "nokturn",
+      "term": "Noktürn",
+      "meaning": "Gece havasını yansıtan, genellikle yavaş ve şarkı gibi akan kısa piyano parçası.",
+      "root": {
+        "letters": "nox, noctis",
+        "language": "Latince",
+        "meaning": "gece"
+      },
+      "related": [
+        {
+          "term": "nokturnal",
+          "meaning": "gece etkin olan; geceye ait"
+        },
+        {
+          "term": "ekinoks",
+          "meaning": "gece ile gündüzün eşit olduğu gün (\"eşit gece\")"
+        },
+        {
+          "term": "nocturne",
+          "meaning": "Fransızca \"geceye ait\"; kelime Türkçeye bu yoldan geldi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Frédéric Chopin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Frédéric Chopin (Türkçe çeviri)",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/trans/tr/1-21871/frederic-chopin/"
+    },
+    {
+      "id": "wiki-nokturn",
+      "title": "Nocturne",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nocturne",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "debussy-en",
+      "title": "Claude Debussy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Frederic Chopin photo.jpeg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg",
+    "title": "Louis-Auguste Bisson'un çektiği fotoğraf",
+    "author": "Louis-Auguste Bisson",
+    "created": "1849",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.52,
+      "y": 0.22,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

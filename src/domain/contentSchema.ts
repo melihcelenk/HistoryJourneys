@@ -10,7 +10,8 @@ const MAX_ACTIONS = 4;
 const MIN_JOURNEY_STOPS = 3; // rule R17
 const MAX_JOURNEY_STOPS = 30; // a figure with a detailed journey package (AJ-1) has many more stops than most
 const MIN_SOURCES = 2; // rule R14, CG-8: at least two independent sources
-const MIN_LINE_MEMBERS = 2;
+const MIN_LINE_MEMBERS = 1; // a group of the figure picker may hold a single figure
+const MIN_LINKED_LINE_MEMBERS = 2; // a line that links its members needs two to link
 
 const slug = z.string().regex(SLUG_PATTERN);
 const text = z.string().min(1);
@@ -166,14 +167,19 @@ export const relationTypeSchema = z.object({
   mode: relationModeSchema,
 });
 
-export const lineSchema = z.object({
-  slug,
-  nameTr: text,
-  description: text,
-  /** When set, consecutive members get a relation of this type (later member -> earlier member). */
-  linkType: text.optional(),
-  members: z.array(slug).min(MIN_LINE_MEMBERS),
-});
+export const lineSchema = z
+  .object({
+    slug,
+    nameTr: text,
+    description: text,
+    /** When set, consecutive members get a relation of this type (later member -> earlier member). */
+    linkType: text.optional(),
+    members: z.array(slug).min(MIN_LINE_MEMBERS),
+  })
+  .refine((line) => !line.linkType || line.members.length >= MIN_LINKED_LINE_MEMBERS, {
+    path: ['members'],
+    message: `a line with a link type needs at least ${MIN_LINKED_LINE_MEMBERS} members`,
+  });
 
 export type FigureSeed = z.infer<typeof figureSchema>;
 export type ConceptSeed = z.infer<typeof conceptSchema>;

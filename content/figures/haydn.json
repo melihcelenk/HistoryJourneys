@@ -1,0 +1,262 @@
+{
+  "slug": "haydn",
+  "nameTr": "Joseph Haydn",
+  "nameEn": "Joseph Haydn",
+  "wikiTitleTr": "Joseph Haydn",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Saray müziği yöneticisi"
+  ],
+  "birth": {
+    "year": 1732,
+    "place": "Rohrau"
+  },
+  "death": {
+    "year": 1809,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Joseph Haydn, 1732'de Avusturya'nın Rohrau köyünde doğan ve yaklaşık 30 yıl Esterházy prenslerinin saray müziğini yöneten Klasik dönem bestecisidir.",
+    "Yüzden fazla senfoni yazdığı için \"senfoninin babası\", yaylı dörtlüyü bir tür hâline getirdiği için de \"yaylı dörtlünün babası\" diye anılır.",
+    "Hem Mozart'ın yakın dostu hem Beethoven'ın hocası olarak Viyana'nın üç büyük Klasik bestecisini birbirine bağladı."
+  ],
+  "actions": [
+    {
+      "id": "esterhazy-sarayi",
+      "year": 1761,
+      "text": "Esterházy prenslerinin saray müziğini yönetmeye başladı.",
+      "cause": "Haydn sekiz yaşında Viyana'daki Aziz Stephan Katedrali korosuna girmiş, sesi değişince 1749'da korodan çıkarılmış ve yıllarca ders vererek geçinmişti. 1757'de Kont Morzin'in yanında ilk sürekli işini buldu. 1761'de Macar soylusu Esterházy ailesi onu yardımcı kapelmayster olarak işe aldı.",
+      "consequence": "Haydn 1766'da baş kapelmayster oldu ve 1790'a kadar önce Eisenstadt'ta, sonra Macaristan kırsalındaki Eszterháza yaz sarayında çalıştı. Kendi orkestrasıyla her yeni fikri hemen deneyebildiği bu yıllarda yüzlerce eser yazdı; [[c:senfoni|senfoni]] ve yaylı dörtlü onun elinde Avrupa'nın her yerinde örnek alınan türler oldu. 1784 civarında Viyana'da tanıştığı [[f:mozart|Mozart]] ile birlikte dörtlü çaldılar ve birbirlerinden etkilendiler.",
+      "depth": "Haydn senfoniyi icat etmedi; ondan önce de İtalyan ve Alman besteciler senfoni yazıyordu. Ona \"babası\" denmesi, türü onlarca yıl boyunca geliştirip sonraki bestecilere örnek olacak hâle getirmesindendir. Senfonilerinin sayısı da kaynağa göre değişir: bazı listeler 104, bazıları 107 sayar. Kont Morzin'in yanına girdiği yıl da kesin değildir; 1757 ya da 1759 olarak verilir.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "yaratilis",
+      "year": 1798,
+      "text": "Londra'da dinlediği Händel oratoryolarından etkilenerek Yaratılış'ı yazdı.",
+      "cause": "1790'da Esterházy sarayındaki görevi sona erince Haydn serbest kaldı ve 1791-1792 ile 1794-1795'te iki kez Londra'ya gitti. Orada çok ünlü olduğunu görünce şaşırdı. Londra'da [[f:handel|Händel]]'in oratoryolarını büyük koro ve orkestralarla dinledi ve benzer ağırlıkta bir eser yazmak istedi.",
+      "consequence": "Konser düzenleyicisi Johann Peter Salomon, bir zamanlar Händel'e önerilen ama onun bestelemediği İngilizce bir metni 1795'te Haydn'a verdi. Gottfried van Swieten metni Almancaya çevirdi; Haydn'ın dünyanın yaratılışını anlatan oratoryosu Die Schöpfung (Yaratılış) Nisan 1798'de Viyana'da Schwarzenberg Sarayı'nda davetlilere, 19 Mart 1799'da Burgtheater'da halka seslendirildi. Pek çok eleştirmen onu Haydn'ın en büyük eseri sayar.",
+      "depth": "Metnin İngilizce aslını kimin yazdığı bilinmez; Londralı oratoryo yöneticisi Thomas Linley'nin aracı olduğu düşünülür. Haydn'ı etkileyen tek şey Händel de değildi: 1792'de gökbilimci William Herschel'i ziyaret etmesinin de eserdeki evren tasvirlerine etki ettiği düşünülür.",
+      "sources": [
+        "creation",
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "beethovene-ders",
+      "year": 1792,
+      "text": "Genç Beethoven'a Viyana'da ders verdi.",
+      "cause": "1792'de Bonn'dan Viyana'ya gelen 21 yaşındaki [[f:beethoven|Beethoven]], Mozart'ın bir yıl önce ölmesiyle boşalan yerin adayı olarak görülüyordu. Bonn'daki koruyucusu Kont Waldstein ona \"Mozart'ın ruhunu Haydn'ın elinden alacaksın\" diye yazmıştı. Haydn, Londra'dan dönmüş, Viyana'nın en saygın bestecisiydi.",
+      "consequence": "Beethoven Kasım 1792'den itibaren Haydn'dan ders aldı. Haydn 1794 başında ikinci kez Londra'ya gidince dersler bitti; Beethoven kontrpuan çalışmalarını Johann Albrechtsberger ile sürdürdü. Haydn öğrencisinin yeteneğini tanıdı ama ikisi pek anlaşamadı.",
+      "depth": "Derslerin süresi kaynaklarda 1792-1793 ya da 1792-1794 diye geçer, çünkü dersler Haydn'ın Ocak 1794'te Londra'ya gidişine kadar sürdü. Bazı kaynaklar Haydn'ın yaz aylarında Eisenstadt'ta da Beethoven'a kontrpuan öğrettiğini yazar.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "rohrau",
+        "nameTr": "Rohrau",
+        "lat": 48.0697,
+        "lon": 16.8617
+      },
+      "precision": "city",
+      "from": 1732,
+      "to": 1732,
+      "event": "Aşağı Avusturya'daki Rohrau köyünde doğdu; vaftiz kaydı 1 Nisan tarihlidir."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1740,
+      "to": 1760,
+      "event": "Aziz Stephan Katedrali korosunda dokuz yıl şarkı söyledi, sonra ders vererek geçindi."
+    },
+    {
+      "place": {
+        "slug": "eisenstadt",
+        "nameTr": "Eisenstadt",
+        "historicName": "Kismarton",
+        "lat": 47.8457,
+        "lon": 16.5233
+      },
+      "precision": "city",
+      "from": 1761,
+      "to": 1766,
+      "event": "Esterházy prenslerinin sarayında yardımcı kapelmayster oldu."
+    },
+    {
+      "place": {
+        "slug": "eszterhaza",
+        "nameTr": "Fertőd",
+        "historicName": "Eszterháza",
+        "lat": 47.6176,
+        "lon": 16.8702
+      },
+      "precision": "building",
+      "from": 1766,
+      "to": 1790,
+      "event": "Baş kapelmayster olarak Eszterháza yaz sarayında orkestrayı yönetti, senfoni ve dörtlülerinin çoğunu yazdı."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1791,
+      "to": 1792,
+      "event": "İlk Londra yolculuğunda büyük ün kazandı ve Händel'in oratoryolarını dinledi."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1792,
+      "to": 1793,
+      "event": "Viyana'ya döndü ve genç Beethoven'a ders verdi."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1794,
+      "to": 1795,
+      "event": "İkinci Londra yolculuğunda son senfonilerini seslendirdi."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1795,
+      "to": 1809,
+      "event": "Yaratılış'ı yazdı; Napolyon'un orduları şehri işgal ettikten kısa süre sonra 31 Mayıs 1809'da evinde öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "beethoven",
+      "type": "taught",
+      "note": "Beethoven 1792'nin sonundan Haydn'ın 1794 başında Londra'ya gidişine kadar Viyana'da ondan ders aldı."
+    },
+    {
+      "to": "mozart",
+      "type": "influenced",
+      "note": "Mozart, Haydn'ın yaylı dörtlülerini örnek aldı ve 1782-1785 arasında yazdığı altı dörtlüyü 1785'te ona adadı."
+    },
+    {
+      "to": "prokofyev",
+      "type": "influenced",
+      "note": "Prokofyev'e göre 1917'de yazdığı Klasik Senfoni, Haydn yaşasaydı o dönemde kullanacağı üslupla yazılmıştı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "senfoni",
+      "term": "Senfoni",
+      "meaning": "Büyük orkestra için yazılan, genellikle birkaç bölümden oluşan uzun çalgı eseri.",
+      "root": {
+        "letters": "symphonia",
+        "language": "Yunanca",
+        "meaning": "birlikte ses, seslerin uyumu (syn \"birlikte\" + phone \"ses\")"
+      },
+      "related": [
+        {
+          "term": "telefon",
+          "meaning": "uzaktan ses (tele + phone)"
+        },
+        {
+          "term": "fonetik",
+          "meaning": "seslerin bilimi"
+        },
+        {
+          "term": "senkron",
+          "meaning": "eş zamanlı (syn + khronos \"zaman\")"
+        },
+        {
+          "term": "sempati",
+          "meaning": "duygudaşlık (syn + pathos \"duygu\")"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "whe",
+      "title": "Joseph Haydn",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Joseph_Haydn"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Joseph Haydn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Haydn",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "creation",
+      "title": "The Creation (Haydn)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Creation_(Haydn)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-tr",
+      "title": "Joseph Haydn",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Franz_Joseph_Haydn",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Joseph Haydn, målning av Thomas Hardy från 1792.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Haydn,_målning_av_Thomas_Hardy_från_1792.jpg",
+    "title": "Thomas Hardy'nin yağlı boya portresi (Royal College of Music, Londra)",
+    "author": "Thomas Hardy",
+    "created": "1791",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.49,
+      "y": 0.34,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

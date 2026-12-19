@@ -1,0 +1,210 @@
+{
+  "slug": "vivaldi",
+  "nameTr": "Antonio Vivaldi",
+  "nameEn": "Antonio Vivaldi",
+  "wikiTitleTr": "Antonio Vivaldi",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Kemancı",
+    "Rahip"
+  ],
+  "birth": {
+    "year": 1678,
+    "place": "Venedik"
+  },
+  "death": {
+    "year": 1741,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Antonio Vivaldi, 1678'de Venedik'te doğan, kızıl saçları yüzünden \"Kızıl Rahip\" diye anılan İtalyan Barok besteci ve kemancıdır.",
+    "Venedik'teki Pietà yetimhanesinin kız orkestrasıyla yaklaşık 30 yıl çalıştı ve 500'den fazla konçerto yazdı; en ünlüsü Dört Mevsim'dir.",
+    "Hızlı-yavaş-hızlı üç bölümlü konçerto kalıbı onun eserleriyle yayıldı ve genç Bach bu konçertoları kopyalayarak kendi üslubunu kurdu."
+  ],
+  "actions": [
+    {
+      "id": "estro-armonico",
+      "year": 1711,
+      "text": "On iki konçertoluk L'estro armonico'yu Amsterdam'da yayımladı.",
+      "cause": "Vivaldi 1703'te rahip olmuş ama bir yıl sonra, büyük olasılıkla göğüs rahatsızlığı yüzünden ayin yönetmekten muaf tutulmuştu. Aynı yıl Venedik'te terk edilmiş ve yetim çocukların büyüdüğü Ospedale della Pietà'da keman öğretmeye başladı. Buradaki yetenekli kızlardan kurulan orkestra, onun yeni eserlerini deneyebileceği ünlü bir topluluktu.",
+      "consequence": "1711'de Estienne Roger'nin Amsterdam'da bastığı on iki [[c:konserto|konçerto]] büyük ilgi gördü ve Venedik'in dışında da çalınmaya başladı. Vivaldi aynı yıl Pietà'ya geri çağrıldı, 1716'da konserlerin yöneticisi oldu. Weimar'da çalışan genç [[f:bach|Johann Sebastian Bach]] bu konçertolardan bazılarını klavsen ve org için yeniden yazdı; dört klavsen için olan BWV 1065 bunlardan biridir.",
+      "depth": "Vivaldi'nin Pietà'daki görevinin tarihleri kaynaklarda farklı verilir: bazıları 1703'te başladığını, bazıları 1709'dan itibaren keman öğrettiğini yazar. Bach'ın kaç Vivaldi konçertosunu uyarladığı da kaynağa göre değişir; bir sayım altı klavsen, üç org ve bir dört klavsen uyarlaması verir, başka bir kaynak on konçerto der.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "dort-mevsim",
+      "year": 1725,
+      "text": "Dört Mevsim konçertolarını yayımladı.",
+      "cause": "Vivaldi o yıllarda konçertoyu bir solist ile orkestranın karşılıklı çaldığı bir türe çevirmişti: orkestra başta bir ana tema çalıyor, bu tema bölüm boyunca tekrar tekrar dönüyordu. 1718-1720 arasında Mantova'da Hessen-Darmstadt prensinin saray müziğini yönetmiş, 1723-1724'te Roma'da operalarını sahnelemişti. Artık sadece müzik değil, müzikle bir sahne anlatmak istiyordu.",
+      "consequence": "1725'te Amsterdam'da basılan on iki konçertoluk derlemenin ilk dördü İlkbahar, Yaz, Sonbahar ve Kış'ı anlatıyordu. Her konçertoya bir şiir eşlik ediyor, bölümlerin başlıkları dinleyiciye kuş cıvıltısını, fırtınayı ya da buz üstünde yürüyen insanları hayal ettiriyordu. Eseri Bohemyalı Kont Wenzel von Morzin'e adadı; bugün Batı müziğinin en çok çalınan eserlerinden biridir.",
+      "depth": "Dört Mevsim'in 1723 civarında yazıldığı, 1725'te basıldığı düşünülür. Konçertolara eşlik eden şiirleri kimin yazdığı bilinmez; bazı araştırmacılar Vivaldi'nin kendisinin yazmış olabileceğini düşünür. Vivaldi'nin eserleri ölümünden sonra uzun süre unutuldu ve ancak 20. yüzyılda yeniden çalınmaya başladı.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "viyana-yolculugu",
+      "year": 1741,
+      "text": "Venedik'ten ayrılıp Viyana'ya gitti ve orada yoksul öldü.",
+      "cause": "İmparator VI. Karl 1728'de Trieste'de Vivaldi ile tanışmış, ona şövalyelik unvanı ve altın madalya vererek Viyana'ya davet etmişti. Venedik'te ise Vivaldi'nin müziğinin modası geçmeye başlamıştı. Vivaldi yolculuğun parasını bulmak için elindeki el yazması eserlerin bir kısmını sattı.",
+      "consequence": "VI. Karl, Vivaldi Viyana'ya vardıktan kısa süre sonra öldü ve besteci koruyucusuz kaldı. Vivaldi 28 Temmuz 1741'de Viyana'da öldü; cenaze töreni Aziz Stephan Katedrali'nde yapıldı ve Karlskirche'nin yanındaki bir mezarlıkta sade bir mezara gömüldü. Bir zamanlar Avrupa'nın en ünlü bestecilerinden olan Vivaldi parasız ölmüştü.",
+      "depth": "Vivaldi'nin Viyana'ya ne zaman vardığı ve neden gittiği tam bilinmez. Bir kaynak ölümünden yaklaşık bir ay önce vardığını yazar, başka bir kaynak imparatorun (Ekim 1740'ta) ölümünden hemen önce geldiğini söyler. Bazı tarihçilere göre Viyana'da bir operada sahneye çıkacak olan şarkıcı Anna Girò'ya eşlik ediyordu.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "venedik",
+        "nameTr": "Venedik",
+        "historicName": "Venezia",
+        "lat": 45.4408,
+        "lon": 12.3155
+      },
+      "precision": "city",
+      "from": 1678,
+      "to": 1717,
+      "event": "Venedik'te doğdu; 1703'te rahip oldu ve Pietà yetimhanesinde keman öğretmeye başladı."
+    },
+    {
+      "place": {
+        "slug": "mantova",
+        "nameTr": "Mantova",
+        "historicName": "Mantua",
+        "lat": 45.1564,
+        "lon": 10.7914
+      },
+      "precision": "city",
+      "from": 1718,
+      "to": 1720,
+      "event": "Hessen-Darmstadt prensi Philipp'in saray müziğini üç yıl yönetti."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1723,
+      "to": 1724,
+      "event": "Operalarını sahneledi; Papa XIII. Benedictus onu dinlemek için davet etti."
+    },
+    {
+      "place": {
+        "slug": "venedik",
+        "nameTr": "Venedik",
+        "historicName": "Venezia",
+        "lat": 45.4408,
+        "lon": 12.3155
+      },
+      "precision": "city",
+      "from": 1725,
+      "to": 1725,
+      "event": "Dört Mevsim'i de içeren konçertoları Amsterdam'da basıldı."
+    },
+    {
+      "place": {
+        "slug": "prag",
+        "nameTr": "Prag",
+        "historicName": "Praha",
+        "lat": 50.0755,
+        "lon": 14.4378
+      },
+      "precision": "city",
+      "from": 1730,
+      "to": 1730,
+      "event": "Babasıyla birlikte Viyana ve Prag'a gitti."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1741,
+      "to": 1741,
+      "event": "İmparatorun davetiyle geldiği Viyana'da 28 Temmuz'da öldü ve sade bir mezara gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "bach",
+      "type": "influenced",
+      "note": "Bach, Weimar yıllarında Vivaldi'nin konçertolarını klavsen ve org için yeniden yazarak onun konçerto kalıbını öğrendi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "konserto",
+      "term": "Konçerto",
+      "meaning": "Bir ya da birkaç solo çalgının orkestrayla karşılıklı çaldığı, genellikle hızlı-yavaş-hızlı üç bölümden oluşan eser.",
+      "root": {
+        "letters": "concerto",
+        "language": "İtalyanca",
+        "meaning": "uyum içinde birlikte çalma; Latince kökü concertare hem \"birlikte çalışmak\" hem \"yarışmak\" anlamına gelir"
+      },
+      "related": [
+        {
+          "term": "konser",
+          "meaning": "dinleyici önünde müzik dinletisi"
+        },
+        {
+          "term": "konçertino",
+          "meaning": "küçük konçerto"
+        },
+        {
+          "term": "konsertmayster",
+          "meaning": "orkestranın birinci kemancısı, \"konser ustası\""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "whe",
+      "title": "Antonio Vivaldi",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Antonio_Vivaldi"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Antonio Vivaldi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Onbekend - Antonio Vivaldi - Bologna Museo Internationale e biblioteca della musica di bologna 28-04-2012 9-21-050.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onbekend_-_Antonio_Vivaldi_-_Bologna_Museo_Internationale_e_biblioteca_della_musica_di_bologna_28-04-2012_9-21-050.jpg",
+    "title": "Antonio Vivaldi'nin yağlı boya portresi (Bologna, Uluslararası Müzik Müzesi ve Kütüphanesi)",
+    "author": "Bilinmiyor",
+    "created": "1723",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.49,
+      "y": 0.31,
+      "size": 0.55
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

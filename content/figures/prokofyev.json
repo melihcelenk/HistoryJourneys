@@ -1,0 +1,209 @@
+{
+  "slug": "prokofyev",
+  "nameTr": "Sergey Prokofyev",
+  "nameEn": "Sergei Prokofiev",
+  "wikiTitleTr": "Sergey Prokofyev",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1891,
+    "place": "Sontsovka (bugünkü Sontsivka, Ukrayna)"
+  },
+  "death": {
+    "year": 1953,
+    "place": "Moskova"
+  },
+  "summary": [
+    "Sergey Prokofyev, 1891'de bugün Ukrayna'da kalan Sontsovka köyünde doğan ve 20. yüzyılın en önemli Rus bestecilerinden sayılan besteci ve piyanisttir.",
+    "1918'de Rusya'dan ayrılıp 18 yıl yurt dışında yaşadıktan sonra 1936'da Moskova'ya yerleşti ve aynı yıl çocuklara orkestrayı tanıtan Peter ve Kurt'u yazdı.",
+    "Sovyet yönetimi onu 1948'de \"biçimcilik\"le suçladı, ama Romeo ve Juliet gibi eserleri sansürü aşarak dünyanın her yerinde çalınmaya devam etti."
+  ],
+  "actions": [
+    {
+      "id": "klasik-senfoni",
+      "year": 1917,
+      "text": "Haydn'ın üslubunda Klasik Senfoni'yi yazdı.",
+      "cause": "Prokofyev 1904'te, 13 yaşında, Aleksandr Glazunov'un teşvikiyle Sankt Petersburg Konservatuvarı'na girdi ve 1914'te kendi Birinci Piyano Konçertosu'nu çalarak piyano ödülünü kazandı. 1917 yazında, Rusya'da devrim sürerken, 18. yüzyıl ustası [[f:haydn|Joseph Haydn]]'ın senfoni biçimine dönmeyi denedi.",
+      "consequence": "Prokofyev'in deyişiyle bu eser, \"Haydn bugün yaşasaydı yazacağı\" bir senfoniydi. Senfoni 21 Nisan 1918'de Petrograd'da ilk kez çalındı; Prokofyev aynı yıl Rusya'dan ayrılıp Japonya üzerinden Amerika'ya gitti. Klasik Senfoni, eski biçimleri yeni armonilerle birleştiren yeni klasisizmin erken örneklerinden biri sayılır.",
+      "depth": "1920'lerde [[f:stravinski|Stravinski]] de yeni klasisizme yöneldi, ama iki besteci arasındaki ilişki gergindi. 1922'de Stravinski, Prokofyev'in Diaghilev'e çaldığı Üç Portakal Aşkı operasının ilk perdesinden sonrasını dinlemek istemedi ve ikisi neredeyse yumruk yumruğa geldi. Prokofyev, Stravinski'nin Bach'ı andıran üslubunu sevmediğini söylüyordu; Stravinski ise yıllar sonra onu kendisinden sonra zamanının en büyük Rus bestecisi saydı.",
+      "sources": [
+        "enwiki",
+        "ircam"
+      ]
+    },
+    {
+      "id": "sovyetlere-donus",
+      "year": 1936,
+      "text": "Sovyetler Birliği'ne kesin olarak dönüp Moskova'ya yerleşti.",
+      "cause": "Prokofyev 1918'de Rusya'dan ayrılmış, önce Amerika'da, sonra Bavyera'daki Ettal köyünde ve 1923'ün sonundan itibaren Paris'te yaşamıştı. Diaghilev'in Rus Baleleri onun Soytarı (1921) ve Müsrif Oğul (1929) balelerini Paris'te sahneledi. 1927'de Moskova ve Leningrad'da iki aydan uzun süren bir konser turu yaptı.",
+      "consequence": "Mayıs 1936'da ailesiyle Moskova'ya yerleşti. Aynı yıl Natalya Sats'ın Merkez Çocuk Tiyatrosu için, her karakterin bir çalgıyla anlatıldığı Peter ve Kurt'u yazdı; 1938'de yönetmen Sergey Eisenstein'ın Aleksandr Nevski filminin müziğini besteledi. Leningrad'daki Kirov Tiyatrosu'nun ısmarladığı Romeo ve Juliet balesi 11 Ocak 1940'ta orada sahnelendi.",
+      "depth": "Romeo ve Juliet'in ilk sahnelenişi aslında Sovyetler Birliği'nde değil, Çekoslovakya'nın Brno kentinde oldu; kaynaklar eseri ilk ısmarlayan tiyatroyu da farklı verir. Dönüşün bedeli ağır oldu: Prokofyev'in eşi Lina, Şubat 1948'de casuslukla suçlanıp tutuklandı, 20 yıl zorunlu çalışma cezasına çarptırıldı ve ancak 1956'da serbest bırakıldı.",
+      "sources": [
+        "enwiki",
+        "ircam"
+      ]
+    },
+    {
+      "id": "jdanov-karari",
+      "year": 1948,
+      "text": "Sovyet yönetimince \"biçimcilik\"le suçlandı.",
+      "cause": "İkinci Dünya Savaşı'nda Prokofyev Kasım 1941'den Haziran 1942'ye kadar Tiflis'e gönderildi, 1943'te Alma-Ata'da Eisenstein'ın Korkunç İvan filmi üzerinde çalıştı; savaş yıllarında Savaş ve Barış operasına da başladı. Savaştan sonra Sovyet yönetimi bestecilerden halkın kolayca anlayacağı eserler istiyordu.",
+      "consequence": "Sovyet Komünist Partisi Merkez Komitesi'nin Şubat 1948'de yayımladığı kararla Prokofyev, başka önde gelen bestecilerle birlikte \"biçimcilik\" yapmakla suçlandı; sekiz eseri yasaklandı ve bir özeleştiri yazması istendi. Temmuz 1949'da felç geçirdi ve doktorları çalışmasını sınırladı. 5 Mart 1953'te Stalin'le aynı gün öldü; ülkenin önde gelen müzik dergisi ilk 115 sayfasını Stalin'e ayırdı, Prokofyev'in ölümünü ancak 116. sayfada kısa bir haberle verdi.",
+      "depth": "Kararın tarihi kaynaklarda 10 ya da 11 Şubat 1948 olarak geçer. Prokofyev'in öldüğü yer de farklı aktarılır: bazı kaynaklar Moskova der, bazıları Moskova yakınındaki Nikolina Gora'yı gösterir. Novodeviçi Mezarlığı'na gömüldü.",
+      "sources": [
+        "enwiki",
+        "ircam"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "sontsivka",
+        "nameTr": "Sontsivka",
+        "historicName": "Sontsovka",
+        "lat": 48.0489,
+        "lon": 37.1906
+      },
+      "precision": "city",
+      "from": 1891,
+      "to": 1904,
+      "event": "Bugün Ukrayna'nın Donetsk bölgesinde kalan Sontsovka köyünde doğdu ve 13 yaşına kadar burada büyüdü."
+    },
+    {
+      "place": {
+        "slug": "sankt-petersburg",
+        "nameTr": "Sankt Petersburg",
+        "lat": 59.9311,
+        "lon": 30.3609
+      },
+      "precision": "city",
+      "from": 1904,
+      "to": 1918,
+      "event": "Konservatuvarda okudu; 1914'te piyano ödülünü kazandı; Klasik Senfoni 1918'de burada ilk kez çalındı."
+    },
+    {
+      "place": {
+        "slug": "ettal",
+        "nameTr": "Ettal",
+        "lat": 47.5694,
+        "lon": 11.0953
+      },
+      "precision": "city",
+      "from": 1922,
+      "to": 1923,
+      "event": "Amerika yıllarından sonra Bavyera'daki bu köyde Ateşli Melek operası üzerinde çalıştı ve şarkıcı Lina Codina ile evlendi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1923,
+      "to": 1936,
+      "event": "Paris'te yaşadı; Diaghilev'in topluluğu Müsrif Oğul'u 1929'da burada sahneledi."
+    },
+    {
+      "place": {
+        "slug": "moskova",
+        "nameTr": "Moskova",
+        "historicName": "Moskva",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "precision": "city",
+      "from": 1936,
+      "to": 1941,
+      "event": "Ailesiyle Moskova'ya yerleşti; Peter ve Kurt'u ve Aleksandr Nevski'nin müziğini yazdı."
+    },
+    {
+      "place": {
+        "slug": "tiflis",
+        "nameTr": "Tiflis",
+        "lat": 41.7151,
+        "lon": 44.8271
+      },
+      "precision": "city",
+      "from": 1941,
+      "to": 1942,
+      "event": "Alman saldırısından sonra Kasım 1941'den Haziran 1942'ye kadar Tiflis'e gönderildi."
+    },
+    {
+      "place": {
+        "slug": "almati",
+        "nameTr": "Almatı",
+        "historicName": "Alma-Ata",
+        "lat": 43.2389,
+        "lon": 76.8897
+      },
+      "precision": "city",
+      "from": 1943,
+      "to": 1943,
+      "event": "Eisenstein'ın yanında Korkunç İvan filminin ve Külkedisi balesinin müziği üzerinde çalıştı."
+    },
+    {
+      "place": {
+        "slug": "moskova",
+        "nameTr": "Moskova",
+        "historicName": "Moskva",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "precision": "city",
+      "from": 1944,
+      "to": 1953,
+      "event": "1948'de biçimcilikle suçlandı; 5 Mart 1953'te Stalin'le aynı gün öldü ve Novodeviçi Mezarlığı'na gömüldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Sergey Prokofyev",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Sergey_Sergevi%C3%A7_Prokofyev",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki",
+      "title": "Sergei Prokofiev",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sergei_Prokofiev",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ircam",
+      "title": "Serge Prokofiev (biography © Boosey & Hawkes)",
+      "publisher": "IRCAM – Brahms",
+      "url": "https://brahms.ircam.fr/serge-prokofiev"
+    }
+  ],
+  "portrait": {
+    "file": "Sergei Prokofiev circa 1918 over Chair Bain.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg",
+    "title": "Bain News Service'in portre fotoğrafı (Kongre Kütüphanesi)",
+    "author": "Bain News Service",
+    "created": "1918 dolayı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.445,
+      "y": 0.27,
+      "size": 0.56
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

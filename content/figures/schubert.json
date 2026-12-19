@@ -1,0 +1,211 @@
+{
+  "slug": "schubert",
+  "nameTr": "Franz Schubert",
+  "nameEn": "Franz Schubert",
+  "wikiTitleTr": "Franz Schubert",
+  "kind": "artist",
+  "roles": [
+    "Besteci"
+  ],
+  "birth": {
+    "year": 1797,
+    "place": "Viyana"
+  },
+  "death": {
+    "year": 1828,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Franz Schubert, 1797'de Viyana'da doğan ve yalnızca 31 yıl yaşayan Avusturyalı bestecidir.",
+    "Kısa hayatına 600'den fazla şarkı sığdırdı; 17 yaşında Goethe'nin Faust'undan bestelediği \"Çıkrık Başında Gretchen\" onun ilk büyük başyapıtı sayılır.",
+    "Hayattayken ancak dostlarından oluşan küçük bir çevre onu tanıyordu; ölümünden sonra bulunan eserleri Schumann'dan Brahms'a Romantik bestecilerin örneği oldu."
+  ],
+  "actions": [
+    {
+      "id": "gretchen-ve-lied",
+      "year": 1814,
+      "text": "Goethe'nin şiirlerini şarkıya dönüştürerek Alman sanat şarkısını yeniden yarattı.",
+      "cause": "Schubert 1808'de 11 yaşında Viyana'daki saray korosunun yatılı okulu Stadtkonvikt'e girdi ve orada İtalyan besteci Antonio Salieri'den ders aldı. O dönemde piyano eşliğinde söylenen şarkılar, ev eğlencesi için yazılmış basit parçalar sayılırdı. Genç Schubert ise Goethe gibi büyük şairlerin şiirlerini okuyor, sözün anlamını müzikle anlatmanın yollarını arıyordu.",
+      "consequence": "19 Ekim 1814'te, 17 yaşındayken \"Çıkrık Başında Gretchen\"i besteledi: piyanonun durmadan dönen ezgisi, çıkrığın dönüşünü ve kızın içindeki huzursuzluğu birlikte anlatıyordu. Ardından \"Erlkönig\" geldi; şarkıcı Johann Michael Vogl'un Mart 1821'de seslendirmesiyle büyük başarı kazandı. Schubert ölene kadar 600'den fazla şarkı yazdı ve [[c:lied|Lied]] türünü şiirle müziğin eşit olduğu ciddi bir sanata dönüştürdü.",
+      "depth": "Schubert Lied'i icat etmedi; Alman şarkı geleneği yüzyıllar öncesine uzanır ve ondan önce de bu türde yazan besteciler vardı. Onun farkı, şiirle müzik arasında yeni bir denge kurması ve türü kendinden sonraki Schumann, Brahms ve Hugo Wolf için bir ölçüt hâline getirmesidir.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "npr",
+        "wiki-lied"
+      ]
+    },
+    {
+      "id": "bitmemis-senfoni",
+      "year": 1822,
+      "text": "Yalnızca iki bölümü tamamlanan \"Bitmemiş Senfoni\"yi yazdı.",
+      "cause": "Schubert 1820'lerin başında Viyana'da kalabalık bir dost çevresinin içinde yaşıyordu; bu dostların evlerinde yalnızca onun müziğinin çalındığı \"Schubertiad\" denen akşamlar düzenleniyordu. Şarkıları bu küçük çevrede çok seviliyordu, ama en büyük iki senfonisi onun sağlığında hiç çalınmadı. 1822'de si minör senfonisine başladı.",
+      "consequence": "Senfoninin yalnızca iki bölümü tamamlandı ve eser onun sağlığında hiç çalınmadı. Schubert öldüğünde büyük eserlerinin çoğu yayımlanmamıştı: Robert Schumann 1838'de Viyana'da \"Büyük\" Do majör Senfoni'nin el yazmasını buldu, Mendelssohn 1839'da Leipzig'de ilk kez yönetti. 1884-1897 arasında çıkan toplu basımda senfonileri yayına [[f:brahms|Johannes Brahms]] hazırladı.",
+      "depth": "Senfoninin neden bitmediği tartışmalıdır: Schubert onu bilerek iki bölümde mi bıraktı, yarıda mı vazgeçti, yoksa kalan bölümler kayboldu mu, bilinmiyor. Günümüze kalan bir eskiz, Schubert'in eseri bir süre sonra bir kenara bıraktığı görüşünü güçlendirir.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "beethovenin-cenazesi",
+      "year": 1827,
+      "text": "Beethoven'ın cenazesinde meşale taşıdı.",
+      "cause": "Schubert, [[f:beethoven|Beethoven]] ile aynı şehirde, onun gölgesinde yetişti; ilk piyano sonatlarında Beethoven'ın etkisi açıkça duyulur. Beethoven 26 Mart 1827'de öldüğünde Viyana büyük bir cenaze töreni düzenledi ve yaklaşık 10.000 kişi sokaklara döküldü.",
+      "consequence": "Schubert, cenaze alayında tabutun yanında meşale taşıyanlardan biriydi. Tam bir yıl sonra, 26 Mart 1828'de hayatındaki tek halka açık konserini, yalnızca kendi eserleriyle verdi. Aynı yılın 19 Kasım'ında 31 yaşında öldü ve kendi isteğiyle Währing mezarlığında Beethoven'ın yakınına gömüldü; 1888'de ikisinin kemikleri birlikte Viyana Merkez Mezarlığı'na taşındı.",
+      "depth": "İki bestecinin yüz yüze görüşüp görüşmediği kesin değildir; bazı kaynaklar bir kez karşılaştıklarını yazar, ama bu buluşmanın ayrıntıları belirsizdir. Schubert'in ölüm nedeni resmî kayıtlarda tifo olarak geçer; bazı tarihçiler ise frengiden öldüğünü düşünür.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1797,
+      "to": 1818,
+      "event": "Viyana'nın Himmelpfortgrund semtinde bir okul öğretmeninin oğlu olarak doğdu; saray korosunun okulunda okudu."
+    },
+    {
+      "place": {
+        "slug": "zeliezovce",
+        "nameTr": "Želiezovce",
+        "historicName": "Zseliz",
+        "lat": 48.051,
+        "lon": 18.6614
+      },
+      "precision": "city",
+      "from": 1818,
+      "to": 1818,
+      "event": "Yazı Esterházy ailesinin malikânesinde müzik öğretmeni olarak geçirdi."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1818,
+      "to": 1824,
+      "event": "Dostlarıyla \"Schubertiad\" akşamları düzenledi; 1822'de Bitmemiş Senfoni'ye başladı."
+    },
+    {
+      "place": {
+        "slug": "zeliezovce",
+        "nameTr": "Želiezovce",
+        "historicName": "Zseliz",
+        "lat": 48.051,
+        "lon": 18.6614
+      },
+      "precision": "city",
+      "from": 1824,
+      "to": 1824,
+      "event": "Yazın yeniden Esterházy ailesinin yanına, müzik öğretmenliğine döndü."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1824,
+      "to": 1828,
+      "event": "1827'de \"Kış Yolculuğu\" şarkılarını yazdı ve Beethoven'ın cenazesinde meşale taşıdı; 1828'de 31 yaşında öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "brahms",
+      "type": "influenced",
+      "note": "Brahms, Schubert'in 1884-1897 arasında yayımlanan toplu eserlerinde senfonileri içeren ilk dizinin editörlüğünü yaptı; Schubert'in ezgiciliği onun müziğinde de iz bıraktı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "lied",
+      "term": "Lied",
+      "meaning": "Almanca \"şarkı\" demektir; müzikte, tek ses ve piyano için yazılan, şiirle müziğe eşit ağırlık veren sanat şarkısını anlatır.",
+      "root": {
+        "letters": "Lied",
+        "language": "Almanca",
+        "meaning": "şarkı"
+      },
+      "related": [
+        {
+          "term": "Lieder",
+          "meaning": "Lied'in çoğulu: şarkılar"
+        },
+        {
+          "term": "Volkslied",
+          "meaning": "halk şarkısı"
+        },
+        {
+          "term": "Liederabend",
+          "meaning": "\"şarkı akşamı\": yalnızca Lied'lerden oluşan konser"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Franz Schubert",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Franz_Schubert",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Franz Schubert",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Franz_Schubert/"
+    },
+    {
+      "id": "npr",
+      "title": "After 200 Years, A Schubert Song Still Resonates",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/deceptivecadence/2014/10/19/352513546/after-200-years-a-schubert-song-still-resonates"
+    },
+    {
+      "id": "wiki-lied",
+      "title": "Lied",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lied",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Franz Schubert by Wilhelm August Rieder 1875 larger version.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875_larger_version.png",
+    "title": "Wilhelm August Rieder'in ölümünden sonra yaptığı yağlı boya portre",
+    "author": "Wilhelm August Rieder",
+    "created": "1875",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.47,
+      "y": 0.28,
+      "size": 0.42
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

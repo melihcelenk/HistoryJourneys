@@ -1,0 +1,243 @@
+{
+  "slug": "verdi",
+  "nameTr": "Giuseppe Verdi",
+  "nameEn": "Giuseppe Verdi",
+  "wikiTitleTr": "Giuseppe Verdi",
+  "kind": "artist",
+  "roles": [
+    "Besteci"
+  ],
+  "birth": {
+    "year": 1813,
+    "place": "Le Roncole (Busseto)"
+  },
+  "death": {
+    "year": 1901,
+    "place": "Milano"
+  },
+  "summary": [
+    "Giuseppe Verdi, 1813'te Kuzey İtalya'da, Busseto yakınlarındaki Le Roncole köyünde doğan İtalyan opera bestecisidir.",
+    "Karısını ve iki çocuğunu art arda kaybettikten sonra yazdığı Nabucco 1842'de Milano'da büyük başarı kazandı; operanın \"Va, pensiero\" korosunu 1901'de cenazesinde halk kendiliğinden söyledi.",
+    "Rigoletto, La Traviata ve Aida gibi operaları bugün de dünyanın opera sahnelerinin vazgeçilmezidir ve adı İtalya'nın birleşme mücadelesinin simgelerinden biri oldu."
+  ],
+  "actions": [
+    {
+      "id": "nabucco",
+      "year": 1842,
+      "text": "Ailesini kaybettikten sonra yazdığı Nabucco ile ilk büyük başarısını kazandı.",
+      "cause": "Verdi'nin ilk [[c:opera|operası]] Oberto Kasım 1839'da Milano'daki ünlü La Scala tiyatrosunda sahnelendi. Ama 1838'de kızı Virginia, 1839'da oğlu Icilio, Haziran 1840'ta da karısı Margherita öldü. Bu acılar içinde yazdığı komik opera da başarısız olunca genç besteci büyük bir bunalıma düştü.",
+      "consequence": "9 Mart 1842'de La Scala'da sahnelenen Nabucco, Babil'de esir düşen Yahudilerin hikâyesini anlatıyordu ve Verdi'yi bir anda ünlü yaptı. Esirlerin vatan özlemini söyledikleri \"Va, pensiero\" korosu, İtalya'nın birleşme mücadelesinin (Risorgimento) ülküleriyle özdeşleşti. Ardından 1851'de Rigoletto, 1853'te Il Trovatore ve La Traviata geldi.",
+      "depth": "Nabucco'nun ilk gecesinde \"Va, pensiero\"nun seyircinin isteğiyle tekrarlandığı ve bunun Avusturya yönetimine karşı bir gösteri olduğu sık anlatılır. Oysa o gece tekrar çalınan parça başka bir koroydu (\"Immenso Jehova\"); bu ünlü hikâye bir efsanedir.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "milletvekilligi",
+      "year": 1861,
+      "text": "İtalya'nın ilk parlamentosuna milletvekili seçildi.",
+      "cause": "1859'dan itibaren İtalyan seyirciler tiyatrolarda \"Viva VERDI!\" diye bağırmaya başladı. Bu, hem besteciyi alkışlamak hem de \"Viva Vittorio Emanuele Re D'Italia\", yani \"Yaşasın İtalya Kralı Vittorio Emanuele\" demenin gizli bir yoluydu. Verdi'nin adı böylece İtalya'nın birleşme mücadelesinin simgesi hâline geldi.",
+      "consequence": "3 Şubat 1861'de Torino'da toplanan ilk İtalyan parlamentosuna seçildi. Ama aynı yıl başbakan Cavour ölünce meclise neredeyse hiç gitmedi ve müziğine döndü. 1874'te çok saydığı yazar Alessandro Manzoni'nin anısına bestelediği Requiem, Milano'da ilk kez seslendirildi.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "aida",
+      "year": 1871,
+      "text": "Kahire'deki opera binası için Aida'yı besteledi.",
+      "cause": "Mısır'ı yöneten Hidiv İsmail Paşa, Süveyş Kanalı'nın açılışı için Kahire'de bir opera binası yaptırmıştı. Mısır o yıllarda resmen Osmanlı Devleti'ne bağlıydı; İsmail Paşa \"hidiv\" unvanını 1867'de Sultan [[f:abdulaziz|Abdülaziz]]'den bir fermanla almıştı. Verdi kanalın açılışını kutlayan bir eser yazmayı geri çevirdi; ama Fransız Mısırbilimci Auguste Mariette'in Eski Mısır'da geçen hikâyesi ve 150.000 franklık teklif onu ikna etti.",
+      "consequence": "Dekor ve kostümler 1870-1871'deki Paris kuşatmasında mahsur kalınca gösteri ertelendi; Aida 24 Aralık 1871'de Kahire'de sahnelendi. Verdi Kahire'ye gitmedi ve salonun davetli devlet adamları ile eleştirmenlerle dolmasından hoşnut değildi. Onun asıl ilk gösteri saydığı Avrupa prömiyeri 8 Şubat 1872'de Milano'da, La Scala'da yapıldı.",
+      "depth": "Verdi'nin Eski Mısır'a özel bir ilgisi yoktu; Mısır'ı \"hiçbir zaman hayranlık duyamadığım bir uygarlık\" diye anmıştı. Kahire'deki prömiyerin ertelenmesi sırasında opera binasında Aida yerine onun Rigoletto'su sahnelendi.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "aida",
+        "ismail"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "le-roncole",
+        "nameTr": "Roncole Verdi",
+        "historicName": "Le Roncole",
+        "lat": 44.9525,
+        "lon": 10.0722
+      },
+      "precision": "city",
+      "from": 1813,
+      "to": 1823,
+      "event": "9 ya da 10 Ekim 1813'te bu köyde, o sırada Fransız İmparatorluğu'na bağlı topraklarda doğdu."
+    },
+    {
+      "place": {
+        "slug": "busseto",
+        "nameTr": "Busseto",
+        "lat": 44.9808,
+        "lon": 10.0425
+      },
+      "precision": "city",
+      "from": 1823,
+      "to": 1831,
+      "event": "10 yaşında okumak için yakındaki Busseto'ya gönderildi; tüccar Antonio Barezzi onu himayesine aldı."
+    },
+    {
+      "place": {
+        "slug": "busseto",
+        "nameTr": "Busseto",
+        "lat": 44.9808,
+        "lon": 10.0425
+      },
+      "precision": "city",
+      "from": 1835,
+      "to": 1838,
+      "event": "Milano'daki öğreniminden dönüp kasabanın müzik öğretmeni oldu; 1836'da Barezzi'nin kızı Margherita ile evlendi."
+    },
+    {
+      "place": {
+        "slug": "milano",
+        "nameTr": "Milano",
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "precision": "city",
+      "from": 1839,
+      "to": 1847,
+      "event": "İlk operası Oberto 1839'da, Nabucco 1842'de La Scala'da sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1847,
+      "to": 1849,
+      "event": "Sonradan evleneceği soprano Giuseppina Strepponi ile iki yıl Paris'te yaşadı."
+    },
+    {
+      "place": {
+        "slug": "sant-agata",
+        "nameTr": "Sant'Agata (Villanova sull'Arda)",
+        "lat": 45.0056,
+        "lon": 10.0363
+      },
+      "precision": "building",
+      "from": 1851,
+      "to": 1900,
+      "event": "1 Mayıs 1851'de Sant'Agata'daki çiftlik evine yerleşti; hayatının geri kalanında burada yaşayıp beste yaptı."
+    },
+    {
+      "place": {
+        "slug": "milano",
+        "nameTr": "Milano",
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "precision": "city",
+      "from": 1901,
+      "to": 1901,
+      "event": "Kaldığı Grand Hotel et de Milan'da felç geçirdi ve 27 Ocak 1901'de öldü; cenazesinde kalabalık \"Va, pensiero\"yu söyledi."
+    }
+  ],
+  "relations": [
+    {
+      "to": "wagner",
+      "type": "opposed",
+      "note": "Aynı yıl doğan iki opera ustası hiç tanışmadı; Paris'te ve basında birbirinin karşıtı gibi gösterildiler, Verdi de Wagner'i giderek can sıkıcı bir rakip olarak gördü, ama bu rekabeti büyüten daha çok taraftarları ve eleştirmenlerdi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "opera",
+      "term": "Opera",
+      "meaning": "Sözlerin baştan sona şarkıyla söylendiği, orkestra eşliğinde sahnelenen tiyatro eseri.",
+      "root": {
+        "letters": "opus (çoğulu opera)",
+        "language": "Latince",
+        "meaning": "iş, emek, eser"
+      },
+      "related": [
+        {
+          "term": "opus",
+          "meaning": "bestecilerin eserlerine verilen sıra numarası (\"eser\")"
+        },
+        {
+          "term": "operasyon",
+          "meaning": "bir işin yapılması, ameliyat"
+        },
+        {
+          "term": "operatör",
+          "meaning": "bir makineyi ya da işi yürüten kişi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Giuseppe Verdi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giuseppe_Verdi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Giuseppe Verdi",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Giuseppe_Verdi/"
+    },
+    {
+      "id": "aida",
+      "title": "Aida",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aida",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ismail",
+      "title": "Isma'il Pasha of Egypt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Isma%27il_Pasha_of_Egypt",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "classicfm",
+      "title": "Verdi and Wagner",
+      "publisher": "Classic FM",
+      "url": "https://classicfm.com/composers/verdi/guides/verdi-facts/wagner"
+    },
+    {
+      "id": "bpb",
+      "title": "Wagner und Verdi – Nationalkomponisten oder Europäer?",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/160067/wagner-und-verdi-nationalkomponisten-oder-europaeer/?p=all"
+    }
+  ],
+  "portrait": {
+    "file": "Giuseppi Verdi by Ferdinand Mulnier c1870.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giuseppi_Verdi_by_Ferdinand_Mulnier_c1870.jpg",
+    "title": "Ferdinand Mulnier'nin çektiği portre fotoğrafı",
+    "author": "Ferdinand Mulnier",
+    "created": "1870 dolayı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.54,
+      "y": 0.36,
+      "size": 0.68
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

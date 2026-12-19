@@ -1,0 +1,219 @@
+{
+  "slug": "beethoven",
+  "nameTr": "Ludwig van Beethoven",
+  "nameEn": "Ludwig van Beethoven",
+  "wikiTitleTr": "Ludwig van Beethoven",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist"
+  ],
+  "birth": {
+    "year": 1770,
+    "place": "Bonn"
+  },
+  "death": {
+    "year": 1827,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Ludwig van Beethoven, 1770'te Bonn'da doğan ve hayatının son 35 yılını Viyana'da geçiren Alman bestecidir.",
+    "Kulakları 1798'den itibaren duymamaya başladı; en ünlü eseri 9. Senfoni'yi neredeyse tamamen sağırken besteledi.",
+    "Klasik dönemin kalıplarını zorlayarak Romantik döneme köprü kurdu; ondan sonra gelen besteciler senfoni yazarken hep onunla ölçüldü."
+  ],
+  "actions": [
+    {
+      "id": "viyanaya-tasindi",
+      "year": 1792,
+      "text": "Haydn'dan ders almak için Bonn'dan Viyana'ya taşındı.",
+      "cause": "Beethoven, Köln prens-seçicisinin Bonn'daki sarayında 13 yaşından itibaren yardımcı orgculuk yapıyordu. 1787'de ilk kez Viyana'ya gitmiş, ama annesi ağır hastalanınca iki hafta sonra dönmek zorunda kalmıştı; annesi aynı yaz öldü. 1792'de Prens-seçici Maximilian Franz ve dostu Kont Waldstein, onu dönemin en ünlü bestecisi [[f:haydn|Joseph Haydn]]'ın yanına göndermek için para ve destek verdi.",
+      "consequence": "Waldstein yola çıkarken ona \"Çalışarak [[f:mozart|Mozart]]'ın ruhunu Haydn'ın ellerinden alacaksın\" diye yazdı. Beethoven Kasım 1792'de Viyana'ya geldi; Haydn'la, Haydn 1794'te İngiltere'ye gidince de Johann Albrechtsberger'le çalıştı. Kısa sürede şehrin en çok konuşulan piyanisti ve doğaçlamacısı oldu ve ölene kadar Viyana'da yaşadı.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "heiligenstadt-vasiyeti",
+      "year": 1802,
+      "text": "Sağırlaştığını anlayınca Heiligenstadt Vasiyeti'ni yazdı.",
+      "cause": "Beethoven 1798'den itibaren işitmesinin zayıfladığını fark etti; 1801'de bunu mektuplarında açıkça yazıyordu. Bir müzisyen için sağırlık hem mesleğinin hem de insanlar arasındaki hayatının sonu demekti. 1802'de nisandan ekime kadar Viyana'nın hemen dışındaki Heiligenstadt köyünde kaldı.",
+      "consequence": "Orada kardeşlerine hiç göndermediği uzun bir mektup yazdı; umutsuzluğunu ama müziği için yaşamaya devam edeceğini anlattı. Hemen ardından 1803-1804'te alışılmışın çok dışında uzun ve fırtınalı 3. Senfoni'yi, Eroica'yı besteledi. 1818'e gelindiğinde artık hiçbir şey duymuyordu, ama müziği kafasında \"duyarak\" bestelemeyi hiç bırakmadı.",
+      "depth": "Eroica'yı önce Napolyon'a adamış, eserin başlığını \"Bonaparte\" koymuştu. Napolyon 1804'te kendini imparator ilan edince bu adı kazıdı; senfoni 1806'da \"büyük bir adamın anısını kutlamak için\" alt başlığıyla yayımlandı. Sağırlığının nedeni bugün de kesin olarak bilinmiyor.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "dokuzuncu-senfoni",
+      "year": 1824,
+      "text": "Neredeyse tamamen sağırken 9. Senfoni'yi besteledi.",
+      "cause": "O güne kadar senfoniler yalnızca orkestra için yazılırdı; büyük bir bestecinin senfonisine insan sesi girmemişti. Londra'daki Filarmoni Derneği 1817'de Beethoven'dan yeni bir senfoni istedi. Beethoven, Friedrich Schiller'in \"Neşeye\" (An die Freude) şiirini bu senfoninin son bölümüne koydu ve oraya koro ile solo şarkıcılar ekledi.",
+      "consequence": "Senfoni 7 Mayıs 1824'te Viyana'daki Kärntnertortheater'da ilk kez çalındı ve korolu senfoni türünü başlattı. Son bölümün ezgisi, sözsüz hâliyle 1972'de Avrupa Konseyi'nin, 1985'te bugünkü Avrupa Birliği'nin marşı oldu. [[f:wagner|Richard Wagner]] bu eseri 1846'da Dresden'de yönetti; [[f:brahms|Johannes Brahms]]'ın 1876'daki ilk senfonisi de finali bu ezgiyi andırdığı için \"Beethoven'ın Onuncusu\" diye anıldı.",
+      "depth": "İlk gösteride Beethoven sahnede durup tempoları gösterdi, ama orkestrayı asıl yöneten tiyatronun şefi Michael Umlauf'tu; müzisyenlere Beethoven'a bakmamalarını söylemişti. Alkışları duyamayan Beethoven'ı kontralto Caroline Unger seyirciye doğru çevirdi; bunun bir bölümün sonunda mı yoksa eserin sonunda mı olduğu kaynaklarda farklı anlatılır.",
+      "sources": [
+        "wiki-en",
+        "sym9",
+        "whe",
+        "bayreuth"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "bonn",
+        "nameTr": "Bonn",
+        "lat": 50.7374,
+        "lon": 7.0982
+      },
+      "precision": "city",
+      "from": 1770,
+      "to": 1787,
+      "event": "Bonn'da doğdu; 17 Aralık 1770'te vaftiz edildi ve çocuk yaşta sarayda yardımcı orgcu oldu."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1787,
+      "to": 1787,
+      "event": "İlk kez Viyana'ya geldi; annesi hastalanınca iki hafta sonra döndü."
+    },
+    {
+      "place": {
+        "slug": "bonn",
+        "nameTr": "Bonn",
+        "lat": 50.7374,
+        "lon": 7.0982
+      },
+      "precision": "city",
+      "from": 1787,
+      "to": 1792,
+      "event": "Annesini kaybettikten sonra beş yıl daha Bonn sarayında çalıştı."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1792,
+      "to": 1827,
+      "event": "Haydn'dan ders almak için geldiği Viyana'ya yerleşti ve hayatının sonuna kadar burada yaşadı."
+    },
+    {
+      "place": {
+        "slug": "heiligenstadt",
+        "nameTr": "Heiligenstadt, Viyana",
+        "lat": 48.2541,
+        "lon": 16.3577
+      },
+      "precision": "district",
+      "from": 1802,
+      "to": 1802,
+      "event": "Viyana'nın dışındaki bu köyde, sağırlığı yüzünden yaşadığı umutsuzluğu anlatan Heiligenstadt Vasiyeti'ni yazdı."
+    },
+    {
+      "place": {
+        "slug": "teplice",
+        "nameTr": "Teplice",
+        "historicName": "Teplitz",
+        "lat": 50.6404,
+        "lon": 13.8245
+      },
+      "precision": "city",
+      "from": 1812,
+      "to": 1812,
+      "event": "Kaplıca kenti Teplitz'te şair Goethe ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1827,
+      "to": 1827,
+      "event": "26 Mart'ta öldü; cenazesine yaklaşık 10.000 kişi katıldı ve Währing mezarlığına gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "schubert",
+      "type": "influenced",
+      "note": "Viyana'da Beethoven'ı örnek alarak yetişen Schubert, 1827'de onun cenazesinde meşale taşıdı ve isteği üzerine onun yakınına gömüldü."
+    },
+    {
+      "to": "wagner",
+      "type": "influenced",
+      "note": "Wagner 9. Senfoni'yi gençliğinden beri inceledi, 1846'da Dresden'de ve 1872'de Bayreuth'ta yönetti ve onu \"geleceğin sanatının insanlık İncili\" diye andı."
+    },
+    {
+      "to": "brahms",
+      "type": "influenced",
+      "note": "Brahms ilk senfonisini Beethoven'ın mirasını sürdürme baskısı altında yıllarca yazdı; finali 9. Senfoni'yi andırdığı için eser \"Beethoven'ın Onuncusu\" diye anıldı."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Ludwig van Beethoven",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beethoven",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Ludwig van Beethoven (Türkçe çeviri)",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/trans/tr/1-21997/ludwig-van-beethoven/"
+    },
+    {
+      "id": "sym9",
+      "title": "Symphony No. 9 (Beethoven)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "bayreuth",
+      "title": "Symphony No. 9",
+      "publisher": "Bayreuther Festspiele",
+      "url": "https://www.bayreuther-festspiele.de/en/?p=23451"
+    }
+  ],
+  "portrait": {
+    "file": "Beethoven.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+    "title": "Joseph Karl Stieler'in Missa Solemnis'i yazarken yaptığı yağlı boya portre",
+    "author": "Joseph Karl Stieler",
+    "created": "1820",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.55,
+      "y": 0.27,
+      "size": 0.58
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

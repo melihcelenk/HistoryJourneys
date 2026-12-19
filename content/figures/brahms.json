@@ -1,0 +1,205 @@
+{
+  "slug": "brahms",
+  "nameTr": "Johannes Brahms",
+  "nameEn": "Johannes Brahms",
+  "wikiTitleTr": "Johannes Brahms",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1833,
+    "place": "Hamburg"
+  },
+  "death": {
+    "year": 1897,
+    "place": "Viyana"
+  },
+  "summary": [
+    "Johannes Brahms, 1833'te Hamburg'da doğan ve hayatının son 35 yılını Viyana'da geçiren Alman bestecidir.",
+    "20 yaşında Robert Schumann'ın övgü dolu bir yazısıyla bütün Almanya'da tanındı; ilk senfonisini bitirmesi ise kendi deyişiyle 21 yıl sürdü.",
+    "Senfoni, konçerto ve oda müziği gibi klasik türlere bağlı kalarak Romantik müziğin \"muhafazakâr\" kanadının önderi sayıldı."
+  ],
+  "actions": [
+    {
+      "id": "schumann-ile-tanisti",
+      "year": 1853,
+      "text": "Robert Schumann ile tanıştı ve onun yazısıyla bir anda ünlendi.",
+      "cause": "Brahms Hamburg'da bir müzisyenin oğlu olarak doğdu ve piyanist olarak yetişti. 1853'te Macar kemancı Ede Reményi ile bir konser turuna çıktı; Hannover'de ömür boyu dostu olacak kemancı Joseph Joachim'le, Weimar'da da Franz Liszt'le tanıştı. Ekim 1853'te Düsseldorf'ta besteci Robert Schumann'ı ve eşi piyanist Clara Schumann'ı ziyaret etti.",
+      "consequence": "Schumann, genç konuğunun eserlerinden o kadar etkilendi ki 28 Ekim 1853'te Neue Zeitschrift für Musik dergisinde \"Yeni Yollar\" (Neue Bahnen) adlı bir yazı yayımlayıp onu övgüyle tanıttı. Yirmi yaşındaki Brahms bir anda bütün Almanya'nın merakla izlediği bir isim oldu. Schumann onu \"genç kartal\" diye anıyordu.",
+      "depth": "Schumann'ın övgüsü Brahms için bir yük de oldu: çevresi ondan [[f:beethoven|Beethoven]]'ın mirasını sürdürecek büyük eserler bekliyordu ve Brahms bu beklentiyi karşılamanın çok zor olduğunu hissediyordu. İlk senfonisini yıllarca bitirememesinin bir nedeni de buydu.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "sym1"
+      ]
+    },
+    {
+      "id": "1860-bildirisi",
+      "year": 1860,
+      "text": "Yeni Alman Okulu'na karşı bir bildiri hazırladı.",
+      "cause": "1850'lerde Alman müzik dünyası ikiye bölünmüştü. Weimar'da Franz Liszt çevresinde toplanan ve [[f:wagner|Richard Wagner]]'i de kendi saflarında sayan \"Yeni Alman Okulu\", müziğin hikâye anlatmasını ve eski kalıpların aşılmasını savunuyordu. Brahms, Joachim ve Clara Schumann ise senfoni ve sonat gibi klasik türlerin hâlâ yaşadığına inanıyordu.",
+      "consequence": "Büyük olasılıkla Brahms'ın yazdığı ve önce dört kişinin imzaladığı bildiri, \"Yeni Alman Okulu\" denen akımın eserlerine karşı çıkıyordu. Metin yayımlanmadan sızdı ve rakip dergi Neue Zeitschrift für Musik 4 Mayıs 1860'ta onunla alay eden bir parodi bastı; bildiri iki gün sonra yirmiden fazla imzayla yayımlandı. Brahms bu olaydan pişman oldu ve bir daha hiçbir kamusal müzik kavgasına katılmadı.",
+      "depth": "Bu çekişmeye sonradan \"Romantiklerin Savaşı\" dendi. Brahms'ın asıl karşı çıktığı Liszt ve izleyicileriydi; Wagner'in müziğine ise hayrandı ve 1862-1863'te onun Viyana konserlerinin hazırlığına yardım etti. Kavgayı büyütenler daha çok taraftarlar ve Eduard Hanslick gibi eleştirmenlerdi; Wagner ise sonraki yıllarda Brahms'ı sert bir dille eleştirdi.",
+      "sources": [
+        "wiki-en",
+        "wotr",
+        "wagner-en"
+      ]
+    },
+    {
+      "id": "birinci-senfoni",
+      "year": 1876,
+      "text": "Yıllarca üzerinde çalıştığı Birinci Senfoni'sini tamamladı.",
+      "cause": "Beethoven'ın dokuz senfonisinden sonra çevresi Brahms'tan bu mirası sürdürecek bir senfoni bekliyordu. Brahms'ın ilk eskizleri 1854'e kadar uzanıyordu, ama eseri bir türlü bitiremedi. Bu arada 1863'ten itibaren yerleştiği Viyana'da Alman Requiem'i (1868) ve Macar Dansları ile büyük ün kazandı.",
+      "consequence": "Senfoni 4 Kasım 1876'da Karlsruhe'de ilk kez çalındı. Finalindeki ana ezgi Beethoven'ın 9. Senfonisi'nin finalini andırıyordu; şef Hans von Bülow 1877'de esere \"Beethoven'ın Onuncusu\" dedi. Brahms bu benzetmeden rahatsız olsa da \"Bunu her eşek görür\" diye karşılık verdi; ardından 1885'e kadar üç senfoni daha yazdı.",
+      "depth": "Brahms senfoninin 21 yıl sürdüğünü (1855-1876) söylemişti; bazı araştırmacılar ise ciddi çalışmanın en az 14 yıl sürdüğünü yazar. \"Beethoven'ın Onuncusu\" adı da yanıltıcı bulunur: iki bestecinin müziği arasındaki farklar benzerliklerden fazladır.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "sym1"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "hamburg",
+        "nameTr": "Hamburg",
+        "lat": 53.5511,
+        "lon": 9.9937
+      },
+      "precision": "city",
+      "from": 1833,
+      "to": 1853,
+      "event": "7 Mayıs 1833'te Hamburg'da bir müzisyenin oğlu olarak doğdu ve burada piyanist olarak yetişti."
+    },
+    {
+      "place": {
+        "slug": "weimar",
+        "nameTr": "Weimar",
+        "lat": 50.9795,
+        "lon": 11.3235
+      },
+      "precision": "city",
+      "from": 1853,
+      "to": 1853,
+      "event": "Kemancı Reményi ile çıktığı turda Franz Liszt'i ziyaret etti, ama onun müziğini beğenmedi."
+    },
+    {
+      "place": {
+        "slug": "dusseldorf",
+        "nameTr": "Düsseldorf",
+        "lat": 51.2277,
+        "lon": 6.7735
+      },
+      "precision": "city",
+      "from": 1853,
+      "to": 1853,
+      "event": "Ekimde Robert ve Clara Schumann'ı ziyaret etti; Schumann onu \"Yeni Yollar\" yazısıyla tanıttı."
+    },
+    {
+      "place": {
+        "slug": "detmold",
+        "nameTr": "Detmold",
+        "lat": 51.9383,
+        "lon": 8.8792
+      },
+      "precision": "city",
+      "from": 1857,
+      "to": 1860,
+      "event": "Detmold sarayının müzisyeni olarak kışları burada geçirdi ve iki serenadını yazdı."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1862,
+      "to": 1897,
+      "event": "1862 sonbaharında ilk kez geldiği Viyana'yı yurt edindi; 3 Nisan 1897'de burada karaciğer kanserinden öldü."
+    },
+    {
+      "place": {
+        "slug": "bremen",
+        "nameTr": "Bremen",
+        "lat": 53.0793,
+        "lon": 8.8017
+      },
+      "precision": "city",
+      "from": 1868,
+      "to": 1868,
+      "event": "Alman Requiem'i Bremen Katedrali'nde büyük bir başarıyla seslendirildi."
+    }
+  ],
+  "relations": [
+    {
+      "to": "wagner",
+      "type": "opposed",
+      "note": "\"Romantiklerin Savaşı\"nda Brahms, Wagner'in karşısındaki muhafazakâr kampın önderi sayıldı ve 1860'ta Yeni Alman Okulu'na karşı bir bildiri hazırladı; yine de Wagner'in müziğine hayrandı, asıl çekişme iki tarafın taraftarları ve eleştirmenleri arasındaydı."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Johannes Brahms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Johannes Brahms",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Johannes_Brahms/"
+    },
+    {
+      "id": "sym1",
+      "title": "Symphony No. 1 (Brahms)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._1_(Brahms)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wotr",
+      "title": "War of the Romantics",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Romantics",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wagner-en",
+      "title": "Richard Wagner",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_Wagner",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "JohannesBrahms.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg",
+    "title": "C. Brasch atölyesinin (Berlin) çektiği portre fotoğrafı",
+    "author": "C. Brasch",
+    "created": "1889",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.48,
+      "y": 0.38,
+      "size": 0.7
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

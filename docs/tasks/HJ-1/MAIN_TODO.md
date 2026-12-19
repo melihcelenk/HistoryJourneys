@@ -43,6 +43,7 @@
 | 15 | Altıncı geri bildirim: harita seçimi, portre kırpmaları ve haritada portreler | 🟢 Tamamlandı | 100% | `PHASE15.md` |
 | 16 | Yeni figür: I. Konstantin | 🟡 Kısmi | 90% | `PHASE16.md` |
 | 17 | Antik filozoflar ve milattan önceki yıllar | 🟢 Tamamlandı | 100% | `PHASE17.md` |
+| 18 | Besteciler: dönemlerine göre 22 besteci | 🟢 Tamamlandı | 100% | `PHASE18.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -305,3 +306,10 @@ haritadaki bayraklarda da görünür.
 **Durum:** 🟡 Kısmi · **Ayrıntı:** [`PHASE16.md`](PHASE16.md)
 
 İstanbul'u başkent yapan Roma imparatoru I. Konstantin kartı, yolculuğu ve Fatih Sultan Mehmed'e giden bağıyla eklenir.
+
+### 🟢 Faz 18 — Besteciler
+
+**Durum:** 🟢 Tamamlandı · **Tamamlanma:** 100% · **Ayrıntı:** [`PHASE18.md`](PHASE18.md)
+
+Barok'tan 20. yüzyıla 16 Batılı besteci ve Itrî'den Türk Beşleri'ne 6 Türk bestecisi, dönemlerine göre ayrı hatlarda
+eklenir. Aralarındaki hoca, etki ve hizmet bağları onları birbirine ve Osmanlı ile Cumhuriyet figürlerine bağlar.

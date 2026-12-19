@@ -15,6 +15,9 @@ Which pictures of the figures are used, which are not, and why. The rule is in
   nearly all of them, which are not used. Instead: woodcuts of the Nuremberg Chronicle (1493), two details of
   Raphael's School of Athens, Gérôme's Diogenes, a Roman mosaic of Anaximander, a 1655 engraving of Pyrrho and a
   1699 mezzotint of Zeno of Elea. All are later likenesses and marked representative. Every picture was looked at.
+- **Added 2026-12-19:** 22 composers. 19 have a portrait: oil portraits and photographs from the composers'
+  lifetime, and posthumous portraits of Mozart and Schubert. Itri, Dede Efendi and Ulvi Cemal Erkin have no acceptable
+  picture on Commons. Commons was read through a browser; every picture was looked at and the crops were checked.
 - **Second look:** The first review asked that the date or the author of every work be documented on its file page,
   and accepted 28. That left out Atatürk and nine sultans whose pictures are plainly old works. The rule was widened
   (R21) and 13 more pictures were accepted; for Mehmed II the picture was replaced by the one the owner pointed at.
@@ -97,6 +100,25 @@ None of these names both a date and an author on its file page; each was looked 
 | neron | Woodcut of the Nuremberg Chronicle, 1493 (Rijksmuseum print) | Dated 1493 | CC0 | yes |
 | lao-zi | Detail of "Laozi Riding an Ox" by Zhang Lu, Ming dynasty (early 16th century) | Painting of an earlier age; author died in the 16th century | Public domain | yes |
 | konfucyus | Rubbing of "Confucius Teaching", a picture attributed to Wu Daozi (8th century) | Flat print of an engraved picture of an earlier age, not a statue | Public domain | yes |
+| vivaldi | Anonymous oil portrait, 1723 (Museo internazionale e biblioteca della musica, Bologna); the sitter is identified by tradition | Dated 1723 by its Commons category | Public domain | no |
+| bach | Oil portrait by Elias Gottlob Haussmann, 1748 | Dated 1748 | Public domain | no |
+| handel | Oil portrait attributed to Balthasar Denner, about 1726–1728 (National Portrait Gallery, London) | Dated; painter died in 1749 | Public domain | no |
+| haydn | Oil portrait by Thomas Hardy, 1791 (Royal College of Music) | Dated 1791 | Public domain | no |
+| mozart | Posthumous oil portrait by Barbara Krafft, 1819 | Dated 1819 | Public domain | yes |
+| beethoven | Oil portrait by Joseph Karl Stieler, 1820 (Beethoven with the Missa solemnis) | Dated 1820 | Public domain | no |
+| schubert | Posthumous oil portrait by Wilhelm August Rieder, 1875 | Dated 1875 | Public domain | yes |
+| chopin | Photograph by Louis-Auguste Bisson, 1849 | Dated 1849 | Public domain | no |
+| wagner | Photograph by Franz Hanfstaengl, 1871 | Dated; photographer died in 1877 | Public domain | no |
+| verdi | Photograph by Ferdinand Mulnier, about 1870 | Dated; photographer died in 1891 | Public domain | no |
+| brahms | Photograph by C. Brasch, Berlin, 1889 | Dated 1889 | Public domain | no |
+| caykovski | Oil portrait by Nikolai Kuznetsov; Commons dates the file 1906, the portrait is usually dated 1893 | Painter died in 1929 | Public domain | yes |
+| debussy | Photograph, Atelier Nadar, 1890–1910 (Gallica) | Dated before 1910 | Public domain | no |
+| satie | Photograph by Henri Manuel, about 1920 | Photographer died in 1947 | Public domain | no |
+| stravinski | Photograph, Bain News Service, about 1920–1925 (Library of Congress) | Photograph dated more than 70 years ago | Public domain | no |
+| prokofyev | Photograph, Bain News Service, about 1918 (Library of Congress) | Photograph dated more than 70 years ago | Public domain | no |
+| tanburi-cemil-bey | Photograph from an Ottoman newspaper, before 1916, author unknown; the file is small, so the medallion is soft | Photograph more than 70 years old, author unknown | Public domain | no |
+| cemal-resit-rey | Photograph published in the newspaper Akşam, 3 May 1950, author unknown; a grainy halftone | Photograph dated more than 70 years ago, author unknown | Public domain | no |
+| ahmet-adnan-saygun | Studio photograph of him as a boy, İzmir, 1915, author unknown | Photograph dated more than 70 years ago, author unknown | Public domain | no |
 
 ## Not accepted
 
@@ -111,6 +133,9 @@ None of these names both a date and an author on its file page; each was looked 
 | kosem-sultan | Miniature of about 1650, CC BY-SA 4.0 | Licence is not accepted |
 | mimar-sinan | Photograph of a bust, 2009 | Photograph of a bust |
 | piri-reis | Photograph of a bust, 2014, CC0 | Photograph of a bust |
+| itri | Banknote likeness by the Central Bank of Turkey, CC BY-SA 3.0; otherwise only his grave | Modern work; licence is not accepted |
+| dede-efendi | Charcoal-style drawing uploaded in 2020 as the uploader's own work; "Dede Efendi.jpg" (1899) shows Zekai Dede Efendi | Modern work of undocumented origin; the old photograph shows another person |
+| ulvi-cemal-erkin | Photograph that shows him at about sixty, wrongly dated 1896 on Commons | Taken about the 1960s, less than 70 years ago, author unknown |
 
 ## What is not certain
 

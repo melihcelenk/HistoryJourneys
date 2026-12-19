@@ -1,0 +1,234 @@
+{
+  "slug": "bach",
+  "nameTr": "Johann Sebastian Bach",
+  "nameEn": "Johann Sebastian Bach",
+  "wikiTitleTr": "Johann Sebastian Bach",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Orgcu"
+  ],
+  "birth": {
+    "year": 1685,
+    "place": "Eisenach"
+  },
+  "death": {
+    "year": 1750,
+    "place": "Leipzig"
+  },
+  "summary": [
+    "Johann Sebastian Bach, 1685'te Almanya'nın Eisenach şehrinde doğan ve hayatının son 27 yılını Leipzig'de kilise müziği yöneterek geçiren Barok besteci ve orgcudur.",
+    "Her majör ve minör tonda birer prelüd ve füg yazdığı İyi Düzenlenmiş Klavye 48 parçadan oluşur.",
+    "Ölümünden sonra geri planda kaldı ama 1829'da Mendelssohn'un Matta Pasyonu'nu yeniden seslendirmesiyle keşfedildi ve Mozart'tan Brahms'a kadar bestecilerin örnek aldığı usta oldu."
+  ],
+  "actions": [
+    {
+      "id": "vivaldi-uyarlamalari",
+      "year": 1712,
+      "text": "Weimar'da Vivaldi'nin konçertolarını klavsen ve org için yeniden yazdı.",
+      "cause": "Bach 1708'de Weimar sarayına orgcu olarak girdi, 1714'te konser yöneticisi (Konzertmeister) oldu. O yıllarda İtalya'dan gelen yeni konçertolar Almanya'da çok seviliyordu ve en çok basılan bestecilerden biri Venedikli [[f:vivaldi|Antonio Vivaldi]]'ydi. Bach İtalya'ya hiç gitmedi; yeni üslubu notaları elden geçirerek öğrendi.",
+      "consequence": "Bach, Vivaldi'nin keman konçertolarını tek başına çalınacak klavsen ve org eserlerine çevirdi; bir konçertoyu dört klavsen için uyarladı. Bu çalışma ona temanın nasıl tekrar edileceğini ve solist ile orkestranın nasıl konuşturulacağını öğretti. Yaklaşık 1712'den sonra Vivaldi, Bach'ı en çok etkileyen besteci oldu; bu etki Brandenburg Konçertoları'nda da duyulur.",
+      "depth": "Uyarlamaların tam yılları bilinmez; hepsi Weimar yıllarına (1708-1717) tarihlenir. Kaç konçerto uyarladığı da kaynağa göre değişir: bir sayım altı klavsen, üç org ve bir dört klavsen uyarlaması verir, başka bir kaynak on konçerto der.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "thomaskantor",
+      "year": 1723,
+      "text": "Leipzig'de Thomaskantor oldu.",
+      "cause": "Bach 1717'de Weimar dükünden ayrılmak isteyince bir ay hapsedildi, sonra görevden çıkarıldı. Köthen'de Prens Leopold'un saray müziğini yönetti; burada kilise için değil saray için, çoğunlukla çalgı müziği yazdı. 1723'te Leipzig'deki Aziz Thomas Kilisesi'nin müzik yöneticisi ve okulunun öğretmeni olarak seçildi.",
+      "consequence": "Bach ölümüne kadar 27 yıl Leipzig'de kaldı ve şehrin kiliselerinde her hafta çalınacak kantatlar yazdı. Matta Pasyonu ve Si minör Missa gibi büyük eserleri bu yıllarda ortaya çıktı. 1736'da Saksonya kralının saray bestecisi unvanını aldı; 1750'de başarısız bir göz ameliyatından sonra Leipzig'de öldü.",
+      "sources": [
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "iyi-duzenlenmis-klavye",
+      "year": 1722,
+      "text": "Her tonda bir prelüd ve füg yazdığı İyi Düzenlenmiş Klavye'nin ilk cildini tamamladı.",
+      "cause": "Bach'ın zamanında klavyeli çalgılar bazı tonlarda kulağa hoş, bazılarında bozuk gelecek şekilde akort ediliyordu. Bach bütün tonlarda çalınabilen bir akortun mümkün olduğunu göstermek ve öğrencilerine ders malzemesi vermek istedi. Seslerin birbirini taklit ederek aynı temayı işlediği [[c:fug|füg]] ise onun en sevdiği biçimdi.",
+      "consequence": "On iki majör ve on iki minör tonun her biri için birer prelüd ve füg yazdı; yaklaşık 20 yıl sonra ikinci cildi de derleyerek toplamı 48 parçaya çıkardı. 1782'de Viyana'da [[f:mozart|Mozart]] Bach'ın füglerinden bazılarını kendi eliyle yeniden yazdı. [[f:chopin|Chopin]] 1835'te başladığı 24 Prelüd'ü bu eserden esinlenerek yazdı; [[f:brahms|Brahms]] da 4. Senfonisi'nin son bölümünü Bach'ın bir kantatından aldığı temanın üzerine kurdu.",
+      "depth": "Bach'ın eserlerinin çoğu sağlığında basılmadı; İyi Düzenlenmiş Klavye ancak 1801'de basıldı. Son büyük eseri Füg Sanatı da yarım kaldı ve 1751'de oğlu tarafından yayımlandı. Bach'ın geniş kitlelerce yeniden keşfi, Mendelssohn'un 1829'da Berlin'de Matta Pasyonu'nu yönetmesiyle başladı.",
+      "sources": [
+        "wiki-en",
+        "whe",
+        "wiki-en-brahms"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "eisenach",
+        "nameTr": "Eisenach",
+        "lat": 50.9807,
+        "lon": 10.3147
+      },
+      "precision": "city",
+      "from": 1685,
+      "to": 1695,
+      "event": "Eisenach'ta bir müzisyen ailesinin çocuğu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "arnstadt",
+        "nameTr": "Arnstadt",
+        "lat": 50.8342,
+        "lon": 10.9464
+      },
+      "precision": "city",
+      "from": 1703,
+      "to": 1707,
+      "event": "Yeni Kilise'nin orgcusu oldu."
+    },
+    {
+      "place": {
+        "slug": "lubeck",
+        "nameTr": "Lübeck",
+        "lat": 53.8655,
+        "lon": 10.6866
+      },
+      "precision": "city",
+      "from": 1705,
+      "to": 1706,
+      "event": "İzin süresini aşarak dört ay kaldığı Lübeck'te orgcu Buxtehude'yi dinledi."
+    },
+    {
+      "place": {
+        "slug": "muhlhausen",
+        "nameTr": "Mühlhausen",
+        "lat": 51.2086,
+        "lon": 10.4528
+      },
+      "precision": "city",
+      "from": 1707,
+      "to": 1708,
+      "event": "Aziz Blasius Kilisesi'nde orgcu olarak çalıştı."
+    },
+    {
+      "place": {
+        "slug": "weimar",
+        "nameTr": "Weimar",
+        "lat": 50.9795,
+        "lon": 11.3235
+      },
+      "precision": "city",
+      "from": 1708,
+      "to": 1717,
+      "event": "Saray orgcusu ve konser yöneticisi oldu; Vivaldi'nin konçertolarını uyarladı."
+    },
+    {
+      "place": {
+        "slug": "kothen",
+        "nameTr": "Köthen",
+        "historicName": "Cöthen",
+        "lat": 51.7517,
+        "lon": 11.9706
+      },
+      "precision": "city",
+      "from": 1717,
+      "to": 1723,
+      "event": "Prens Leopold'un saray müziğini yönetti."
+    },
+    {
+      "place": {
+        "slug": "leipzig",
+        "nameTr": "Leipzig",
+        "lat": 51.3397,
+        "lon": 12.3731
+      },
+      "precision": "city",
+      "from": 1723,
+      "to": 1750,
+      "event": "Aziz Thomas Kilisesi'nin müzik yöneticisi olarak 27 yıl çalıştı ve burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "mozart",
+      "type": "influenced",
+      "note": "Mozart 1782'de Viyana'da Gottfried van Swieten aracılığıyla Bach'ın eserlerini inceledi ve bazı füglerini kendi eliyle yeniden yazdı."
+    },
+    {
+      "to": "chopin",
+      "type": "influenced",
+      "note": "Chopin, Bach'ı kendini en çok biçimlendiren iki besteciden biri saydı ve 24 Prelüd'ünü İyi Düzenlenmiş Klavye'den esinlenerek yazdı."
+    },
+    {
+      "to": "brahms",
+      "type": "influenced",
+      "note": "Brahms bazı eserlerini Bach'ı örnek alarak yazdı; 4. Senfonisi'nin son bölümü Bach'ın 150 numaralı kantatından alınan bir tema üzerine kuruludur."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "fug",
+      "term": "Füg",
+      "meaning": "Bir temanın önce tek bir seste duyulduğu, sonra öteki seslerin onu sırayla taklit ederek \"kovaladığı\" çok sesli müzik biçimi.",
+      "root": {
+        "letters": "fuga",
+        "language": "Latince",
+        "meaning": "kaçış, kaçma"
+      },
+      "related": [
+        {
+          "term": "santrifüj",
+          "meaning": "\"merkezden kaçan\"; dönerek maddeleri ayıran makine"
+        },
+        {
+          "term": "refüj",
+          "meaning": "sığınak; yolun ortasındaki ada (Fransızca refuge, aynı kökten)"
+        },
+        {
+          "term": "fügato",
+          "meaning": "bir eserin içinde füg gibi işlenen bölüm"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "whe",
+      "title": "Johann Sebastian Bach",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Johann_Sebastian_Bach"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Johann Sebastian Bach",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-en-brahms",
+      "title": "Johannes Brahms",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Johann Sebastian Bach.png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.png",
+    "title": "Elias Gottlob Haussmann'ın yağlı boya portresi",
+    "author": "Elias Gottlob Haussmann",
+    "created": "1748",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.485,
+      "y": 0.245,
+      "size": 0.61
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

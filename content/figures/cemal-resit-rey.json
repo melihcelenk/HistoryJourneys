@@ -1,0 +1,252 @@
+{
+  "slug": "cemal-resit-rey",
+  "nameTr": "Cemal Reşit Rey",
+  "nameEn": "Cemal Reşit Rey",
+  "wikiTitleTr": "Cemal Reşit Rey",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1904,
+    "place": "Kudüs"
+  },
+  "death": {
+    "year": 1985,
+    "place": "İstanbul"
+  },
+  "summary": [
+    "Cemal Reşit Rey, 1904'te Osmanlı'ya bağlı Kudüs'te doğan ve Cumhuriyet'in ilk çok sesli müzik bestecileri olan Türk Beşleri'nin en yaşlısı sayılan bestecidir.",
+    "Çocukluğu ve gençliği Paris ile Cenevre'de geçti; Fransız piyanist Marguerite Long'dan ders aldı.",
+    "Bugün de söylenen Onuncu Yıl Marşı'nın bestecisidir ve konservatuvarda kurduğu yaylı çalgılar topluluğu sonradan İstanbul Devlet Senfoni Orkestrası'na dönüştü."
+  ],
+  "actions": [
+    {
+      "id": "istanbula-donus",
+      "year": 1923,
+      "text": "Paris'teki öğrenimini bitirip İstanbul'a döndü ve Darülelhan'da piyano hocası oldu.",
+      "cause": "Babası yazar ve devlet adamı Ahmet Reşit Bey, aileyi 1913'te Paris'e taşıdı; dokuz yaşındaki Cemal orada Marguerite Long'un öğrencisi oldu. Birinci Dünya Savaşı çıkınca aile Cenevre'ye geçti ve Cemal eğitimini Cenevre Konservatuvarı'nda sürdürdü. 1919'da Paris'e dönerek konservatuvarda kompozisyon ve orkestra şefliği dersleri aldı.",
+      "consequence": "1923'te İstanbul'a döndü ve şehrin konservatuvarı Darülelhan'da piyano öğretmeni oldu; orada ilk yaylı çalgılar orkestrasını ve oda müziği topluluklarını kurdu. 1925'te yazdığı 12 Anadolu Türküsü, halk ezgilerini çok sesli müziğe taşıyan ilk örneklerdendi. Bebek Efsanesi (1928-29) ve Fatih gibi [[c:senfonik-siir|senfonik şiir]]lerinde İstanbul'un tarihini ve hayatını anlattı.",
+      "depth": "Müzik yazarlarına göre Rey'i en çok etkileyen, büyüdüğü Fransa'nın müziğiydi. 1931'de yazdığı Enstantaneler, [[f:debussy|Debussy]] ile başlayan izlenimcilik akımının izlerini taşır ve bölüm adları Debussy'nin bir piyano eserinin adlarına benzer. Bazı yazarlar orkestrasındaki renklerde Ravel'in, polifonik denemelerinde ise [[f:stravinski|Stravinski]]'nin Petruşka balesinin etkisini görür. Kudüs'te doğduğu gün kaynaklarda 24 Eylül, 25 Eylül ve 25 Ekim olarak farklı verilir.",
+      "sources": [
+        "biyografya",
+        "kure",
+        "dogan-caferova",
+        "eker"
+      ]
+    },
+    {
+      "id": "onuncu-yil-marsi",
+      "year": 1933,
+      "text": "Cumhuriyet'in 10. yılı için Onuncu Yıl Marşı'nı besteledi.",
+      "cause": "1933'te Cumhuriyet'in onuncu yılı büyük törenlerle kutlanacaktı ve kutlamalar için halkın birlikte söyleyebileceği bir marş isteniyordu. Sözleri Behçet Kemal Çağlar ile Faruk Nafiz Çamlıbel yazdı; besteyi Rey yaptı.",
+      "consequence": "\"Çıktık açık alınla on yılda her savaştan\" diye başlayan marş, onuncu yıl kutlamalarından bu yana resmî törenlerde söylenmeye devam ediyor. Aynı yıllarda Rey, ağabeyi Ekrem Reşit Rey'in yazdığı Lüküs Hayat gibi operetlerle İstanbul'da geniş bir dinleyici kitlesine ulaştı.",
+      "depth": "Lüküs Hayat'ın ilk sahnelendiği yıl kaynaklarda 1932 ve 1933 olarak iki türlü geçer. Rey, 1934'te [[f:ataturk|Atatürk]]'ün Meclis'i açış konuşmasında musikinin hızla ilerlemesi gerektiğini söylemesinin ardından 26 Kasım 1934'te çalışmaya başlayan Musiki Komisyonu'nda da yer aldı.",
+      "sources": [
+        "biyografya",
+        "wiki-en",
+        "eker"
+      ]
+    },
+    {
+      "id": "sehir-orkestrasi",
+      "year": 1945,
+      "text": "İstanbul Şehir Orkestrası'nı yönetti ve Filarmoni Derneği'ni kurdu.",
+      "cause": "1934'teki musiki reformundan sonra çok sesli müziği yaymak devletin hedefleri arasına girmişti. Rey'in yıllar önce konservatuvarda kurduğu yaylı çalgılar topluluğu da büyüyerek bir orkestranın çekirdeği olmuştu.",
+      "consequence": "1945'te kurulan Şehir Orkestrası'nın yöneticisi oldu ve aynı yıl kurduğu Filarmoni Derneği sayesinde yabancı sanatçılar İstanbul'da konser vermeye başladı. [[f:ulvi-cemal-erkin|Ulvi Cemal Erkin]] gibi Ankara'daki arkadaşlarının orkestra eserlerini Türkiye'de ilk yöneten de oydu. Orkestra 1970'te İstanbul Devlet Senfoni Orkestrası adını alınca görevden ayrıldı; 1982'den ölümüne kadar Mimar Sinan Üniversitesi Devlet Konservatuvarı'nda kompozisyon öğretti.",
+      "depth": "Bir başka kaynağa göre Rey 1949-1969 arasında İstanbul Radyosu Orkestrası'nın da baş şefiydi. 1938'de bir süre Ankara Radyosu'nda Batı müziği bölümünü yönetmişti. Bugün İstanbul'daki Cemal Reşit Rey Konser Salonu onun adını taşır.",
+      "sources": [
+        "biyografya",
+        "kure",
+        "eker",
+        "baker"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "kudus",
+        "nameTr": "Kudüs",
+        "historicName": "Kudüs-i Şerif",
+        "lat": 31.7683,
+        "lon": 35.2137
+      },
+      "precision": "city",
+      "from": 1904,
+      "to": 1904,
+      "event": "Osmanlı devlet adamı ve yazar Ahmet Reşit Bey'in oğlu olarak Kudüs'te doğdu."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1913,
+      "to": 1914,
+      "event": "Ailesiyle Paris'e taşındı ve piyanist Marguerite Long'un öğrencisi oldu."
+    },
+    {
+      "place": {
+        "slug": "cenevre",
+        "nameTr": "Cenevre",
+        "historicName": "Genève",
+        "lat": 46.2044,
+        "lon": 6.1432
+      },
+      "precision": "city",
+      "from": 1914,
+      "to": 1919,
+      "event": "Birinci Dünya Savaşı yıllarında Cenevre Konservatuvarı'nda okudu."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1919,
+      "to": 1923,
+      "event": "Paris Konservatuvarı'nda kompozisyon ve orkestra şefliği dersleri aldı; ilk operalarını yazdı."
+    },
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1923,
+      "to": 1937,
+      "event": "Darülelhan'da piyano hocası oldu; Onuncu Yıl Marşı'nı ve operetlerini bu yıllarda besteledi."
+    },
+    {
+      "place": {
+        "slug": "ankara",
+        "nameTr": "Ankara",
+        "historicName": "Angora",
+        "lat": 39.9334,
+        "lon": 32.8597
+      },
+      "precision": "city",
+      "from": 1938,
+      "to": 1938,
+      "event": "Ankara Radyosu'nda Batı müziği bölümünün başına getirildi."
+    },
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1945,
+      "to": 1985,
+      "event": "Şehir Orkestrası'nı yönetti, Filarmoni Derneği'ni kurdu ve 1985'te İstanbul'da öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "senfonik-siir",
+      "term": "Senfonik şiir",
+      "meaning": "Bir hikâyeyi, bir manzarayı ya da bir şiiri tek bölümlük bir orkestra eseriyle anlatan müzik türü; adını 19. yüzyılda Franz Liszt koydu.",
+      "root": {
+        "letters": "symphōnia",
+        "language": "Yunanca",
+        "meaning": "birlikte ses çıkarma, uyum (syn: birlikte, phōnē: ses)"
+      },
+      "related": [
+        {
+          "term": "senfoni",
+          "meaning": "orkestra için birkaç bölümlük büyük eser"
+        },
+        {
+          "term": "fonetik",
+          "meaning": "seslerin bilimi"
+        },
+        {
+          "term": "telefon",
+          "meaning": "sesi uzağa ileten alet"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "biyografya",
+      "title": "Cemal Reşit Rey",
+      "publisher": "Biyografya",
+      "url": "https://www.biyografya.com/biyografi/1406?lang=en"
+    },
+    {
+      "id": "kure",
+      "title": "Cemal Reşit Rey",
+      "publisher": "Kure Ansiklopedi",
+      "url": "https://kureansiklopedi.com/detay/cemal-resit-rey-44544"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Cemal Reşit Rey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cemal_Re%C5%9Fit_Rey",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "baker",
+      "title": "Rey, Cemal Reshid",
+      "publisher": "Baker's Biographical Dictionary of Musicians (Encyclopedia.com)",
+      "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/rey-cemal-reshid"
+    },
+    {
+      "id": "eker",
+      "title": "The Unique Trajectory of Cemal Reşit Rey within Musical Landscape of Early Republican Türkiye (B. Eker, Turkish Academic Research Review, 2026)",
+      "publisher": "DergiPark",
+      "url": "https://dergipark.org.tr/tr/download/article-file/5569972"
+    },
+    {
+      "id": "dogan-caferova",
+      "title": "Necil Kazım Akses'in Minyatürler İsimli Solo Piyano Eserinde İzlenimcilik Etkisi (Ö. Doğan, A. Caferova, NWSA, 2015)",
+      "publisher": "DergiPark",
+      "url": "https://dergipark.org.tr/en/download/article-file/186636"
+    },
+    {
+      "id": "wiki-tr-besler",
+      "title": "Türk Beşleri",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Be%C5%9Fleri",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "1950 05 03 Aksam Cemal Resit Rey.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1950_05_03_Aksam_Cemal_Resit_Rey.jpg",
+    "title": "Akşam gazetesinde yayımlanmış fotoğraf: Cemal Reşit Rey piyano başında",
+    "author": "Bilinmiyor",
+    "created": "1950",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.335,
+      "y": 0.225,
+      "size": 0.4
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

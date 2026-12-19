@@ -1,0 +1,222 @@
+{
+  "slug": "ahmet-adnan-saygun",
+  "nameTr": "Ahmet Adnan Saygun",
+  "nameEn": "Ahmet Adnan Saygun",
+  "wikiTitleTr": "Ahmet Adnan Saygun",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Müzikolog",
+    "Orkestra şefi"
+  ],
+  "birth": {
+    "year": 1907,
+    "place": "İzmir"
+  },
+  "death": {
+    "year": 1991,
+    "place": "İstanbul"
+  },
+  "summary": [
+    "Ahmet Adnan Saygun, 1907'de İzmir'de doğan, [[c:turk-besleri|Türk Beşleri]]'nden biri olan ve The Times gazetesinin \"Türk müziğinin ulu çınarı\" diye andığı bestecidir.",
+    "1934'te Atatürk'ün isteğiyle, İran Şahı'nın Ankara ziyareti için Özsoy operasını yaklaşık bir ayda besteledi.",
+    "Yunus Emre Oratoryosu 1958'de New York'ta Leopold Stokowski yönetiminde çalındı ve Saygun 1971'de Türkiye'nin ilk Devlet Sanatçıları arasına girdi."
+  ],
+  "actions": [
+    {
+      "id": "ozsoy-operasi",
+      "year": 1934,
+      "text": "Atatürk'ün isteğiyle Özsoy operasını besteledi.",
+      "cause": "Saygun 1928-1931 arasında devlet bursuyla Paris'teki Schola Cantorum'da Vincent d'Indy'den kompozisyon öğrenmiş, dönünce Ankara'daki Musiki Muallim Mektebi'nde ders vermeye başlamıştı. 1934 yazında İran Şahı Rıza Pehlevi Türkiye'yi ziyaret edecekti. [[f:ataturk|Atatürk]], bu ziyareti iki ülkenin ortak geçmişini anlatan bir sahne eseriyle taçlandırmak istedi ve operayı Saygun'a ısmarladı.",
+      "consequence": "Münir Hayri Egeli'nin librettosuyla yazılan Özsoy, Firdevsi'nin Şehname'sindeki Feridun ile oğulları Tur ve İrec'in hikâyesini anlatır; Tur Türkleri, İrec İranlıları temsil eder ve kardeşler sonunda barışır. Eser yaklaşık bir ayda yazıldı ve 19 Haziran 1934'te Ankara Halkevi'nde Atatürk ile Şah'ın önünde sahnelendi. Aynı yıl Saygun vekâleten Riyaset-i Cumhur Orkestrası'nın şefliğine getirildi ve 23 Kasım 1934'te ilk konserini verdi.",
+      "depth": "Özsoy sık sık \"ilk Türk operası\" diye anılır; ama [[f:cemal-resit-rey|Cemal Reşit Rey]] 1920'lerin başında Paris'te Yann Marek ve Sultan Cem gibi operalar yazmıştı. Bu yüzden Özsoy'a daha doğru olarak Cumhuriyet döneminde Türkiye'de sahnelenen ilk Türk operası denir. Saygun aynı yıl ikinci bir kısa opera olan Taşbebek'i de yazdı.",
+      "sources": [
+        "wiki-en",
+        "aassm",
+        "kure-ozsoy"
+      ]
+    },
+    {
+      "id": "bartok-derlemesi",
+      "year": 1936,
+      "text": "Béla Bartók'la birlikte Anadolu'da halk türküsü derledi.",
+      "cause": "Macar besteci Béla Bartók, halk müziğini yerinde kaydedip notaya alan bir araştırmacı olarak tanınıyordu ve 1936'da Türkiye'ye geldi. O sırada İstanbul Belediye Konservatuvarı'nda ders veren Saygun, Bartók'a bu yolculukta eşlik etti.",
+      "consequence": "İkili özellikle Osmaniye yörelerinde türküleri kaydedip notaya aldı; bu çalışma Saygun'un üslubunu derinden etkiledi. Saygun 1942'de, halk şairi Yunus Emre'nin şiirleri üzerine yazdığı [[c:oratoryo|oratoryo]]yu bitirdi; eser 1946'da Ankara'da ilk kez seslendirildi ve 1958'de New York'ta Leopold Stokowski yönetiminde çalındı. Bartók'la yaptığı derlemenin notları 1976'da Budapeşte'de Macar Bilimler Akademisi tarafından İngilizce yayımlandı.",
+      "depth": "Yunus Emre Oratoryosu'nun Ankara'daki ilk seslendirilişi kaynaklarda 1946 ve 1947 olarak iki türlü verilir. New York konseri de bazı kaynaklarda Birleşmiş Milletler'de verilmiş olarak anılır.",
+      "sources": [
+        "wiki-en",
+        "aassm",
+        "oxford"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "izmir",
+        "nameTr": "İzmir",
+        "historicName": "Smyrna",
+        "lat": 38.4237,
+        "lon": 27.1428
+      },
+      "precision": "city",
+      "from": 1907,
+      "to": 1928,
+      "event": "İzmir'de doğdu; 1926'dan itibaren burada bir lisede müzik öğretmenliği yaptı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1928,
+      "to": 1931,
+      "event": "Devlet bursuyla Schola Cantorum'da Vincent d'Indy'den kompozisyon öğrendi."
+    },
+    {
+      "place": {
+        "slug": "ankara",
+        "nameTr": "Ankara",
+        "historicName": "Angora",
+        "lat": 39.9334,
+        "lon": 32.8597
+      },
+      "precision": "city",
+      "from": 1931,
+      "to": 1936,
+      "event": "Musiki Muallim Mektebi'nde ders verdi; 1934'te Özsoy Ankara Halkevi'nde sahnelendi."
+    },
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1936,
+      "to": 1939,
+      "event": "İstanbul Belediye Konservatuvarı'nda ders verdi."
+    },
+    {
+      "place": {
+        "slug": "osmaniye",
+        "nameTr": "Osmaniye",
+        "lat": 37.0746,
+        "lon": 36.2464
+      },
+      "precision": "region",
+      "from": 1936,
+      "to": 1936,
+      "event": "Béla Bartók'la birlikte Osmaniye yörelerinde halk türküleri derledi."
+    },
+    {
+      "place": {
+        "slug": "ankara",
+        "nameTr": "Ankara",
+        "historicName": "Angora",
+        "lat": 39.9334,
+        "lon": 32.8597
+      },
+      "precision": "city",
+      "from": 1939,
+      "to": 1971,
+      "event": "Halkevlerinde müzik müfettişi oldu, Yunus Emre Oratoryosu'nu yazdı ve konservatuvarda ders verdi."
+    },
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1972,
+      "to": 1991,
+      "event": "İstanbul Devlet Konservatuvarı'nda kompozisyon ve müzik bilimi öğretti; 1991'de İstanbul'da öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "ataturk",
+      "type": "served_under",
+      "note": "Atatürk'ün ısmarlamasıyla 1934'te Özsoy operasını besteledi ve aynı yıl Cumhurbaşkanlığı orkestrası Riyaset-i Cumhur Orkestrası'nın şefliğine getirildi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "turk-besleri",
+      "term": "Türk Beşleri",
+      "meaning": "Cumhuriyet'in ilk yıllarında Avrupa'da okuyup Batı'nın çok sesli müzik biçimlerini Türk halk ve saray müziğiyle birleştiren beş besteciye verilen ad: Cemal Reşit Rey, Hasan Ferit Alnar, Ulvi Cemal Erkin, Ahmet Adnan Saygun ve Necil Kazım Akses.",
+      "related": [
+        {
+          "term": "Rus Beşleri",
+          "meaning": "19. yüzyılda Rus halk müziğine dayanan bir ulusal müzik kurmaya çalışan beş Rus bestecisi; Türk Beşleri adının onlara benzetilerek konduğu kabul edilir"
+        },
+        {
+          "term": "çok seslilik",
+          "meaning": "birden fazla ezginin ya da sesin aynı anda uyumla duyulması"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Ahmet Adnan Saygun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ahmet_Adnan_Saygun",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "aassm",
+      "title": "Ahmed Adnan Saygun",
+      "publisher": "Ahmed Adnan Saygun Sanat Merkezi",
+      "url": "https://aassm.org.tr/en/ahmedadnansaygun/50/1"
+    },
+    {
+      "id": "oxford",
+      "title": "Saygun, Ahmed Adnan",
+      "publisher": "The Concise Oxford Dictionary of Music (Encyclopedia.com)",
+      "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/saygun-ahmed-adnan"
+    },
+    {
+      "id": "kure-ozsoy",
+      "title": "Özsoy (opera)",
+      "publisher": "Kure Ansiklopedi",
+      "url": "https://kureansiklopedi.com/detay/ozsoy-opera-4e136"
+    },
+    {
+      "id": "wiki-tr-besler",
+      "title": "Türk Beşleri",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/T%C3%BCrk_Be%C5%9Fleri",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Adnan Ahmet Saygun (young).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adnan_Ahmet_Saygun_(young).jpg",
+    "title": "Ahmet Adnan Saygun'un çocukluk fotoğrafı, İzmir",
+    "author": "Bilinmiyor",
+    "created": "1915",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.48,
+      "y": 0.155,
+      "size": 0.36
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

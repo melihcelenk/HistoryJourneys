@@ -1,0 +1,245 @@
+{
+  "slug": "debussy",
+  "nameTr": "Claude Debussy",
+  "nameEn": "Claude Debussy",
+  "wikiTitleTr": "Claude Debussy",
+  "kind": "artist",
+  "roles": [
+    "Besteci",
+    "Piyanist"
+  ],
+  "birth": {
+    "year": 1862,
+    "place": "Saint-Germain-en-Laye"
+  },
+  "death": {
+    "year": 1918,
+    "place": "Paris"
+  },
+  "summary": [
+    "Claude Debussy, 1862'de Paris yakınındaki Saint-Germain-en-Laye'de doğan ve 19. yüzyılın sonuyla 20. yüzyılın başında yaşayan Fransız bestecidir.",
+    "1894'te ilk kez çalınan Bir Faunun Öğleden Sonrasına Prelüd ile ezgiden çok renge dayanan, sınırları belirsiz yeni bir orkestra sesi yarattı.",
+    "Eleştirmenlerin empresyonizm adını verdiği bu yol, genç Stravinski başta olmak üzere 20. yüzyıl bestecilerine yeni bir ses dünyası açtı."
+  ],
+  "actions": [
+    {
+      "id": "faun-preludu",
+      "year": 1894,
+      "text": "Bir Faunun Öğleden Sonrasına Prelüd'ü besteledi.",
+      "cause": "1880'lerde Fransız müziğinde [[f:wagner|Wagner]] hayranlığı çok güçlüydü; Debussy de 1888 ve 1889'da Bayreuth festivaline gitti, ama Wagner'in yolundan gitmenin bir geleceği olmadığına karar verdi. 1889'da Paris Dünya Fuarı'nda dinlediği Cava gamelan müziği ona Avrupa müziğinden bambaşka bir ses dünyası tanıttı.",
+      "consequence": "Şair Stéphane Mallarmé'nin aynı adlı şiirine dayanan eser Aralık 1894'te Paris'te bir Société Nationale konserinde ilk kez çalındı. Pek çok müzisyen onu Debussy'nin ilk orkestra başyapıtı sayar. Eleştirmenler onun bulanık, renk renk değişen seslerini ressamların akımına benzeterek bu üsluba [[c:empresyonizm|empresyonizm]] dediler.",
+      "depth": "Debussy kendisine empresyonist denmesinden hoşlanmadı; 1908'de bir mektubunda bu terimin özellikle eleştirmenlerce yanlış kullanıldığını yazdı. Terim ona ilk kez övgü olarak değil, Roma'dan gönderdiği Printemps adlı eseri eleştiren konservatuvar hocalarının değerlendirmesinde bir kusur olarak yakıştırılmıştı.",
+      "sources": [
+        "enwiki",
+        "oxford"
+      ]
+    },
+    {
+      "id": "pelleas",
+      "year": 1902,
+      "text": "Pelléas ve Mélisande operasını sahneye taşıdı.",
+      "cause": "Debussy, Belçikalı yazar Maurice Maeterlinck'in Pelléas ve Mélisande oyununun 17 Mayıs 1893'teki ilk gösterimini izledi ve aynı yaz yazardan oyunu opera yapmak için izin istedi. Taslağı 1895'te bitirdi; orkestrasyonu ise Opéra-Comique eseri 1898'de kabul ettikten sonra tamamladı.",
+      "consequence": "Opera 30 Nisan 1902'de Paris'teki Opéra-Comique'te André Messager yönetiminde ilk kez sahnelendi. Seyirci ikiye bölündü, ama gençler arasında bir hayran kitlesi oluştu ve eser 1913'te aynı sahnede 100. gösterimine ulaştı. Debussy'nin tamamladığı tek opera olan Pelléas, aryalar yerine konuşur gibi ilerleyen şarkılarıyla sonraki opera bestecilerine örnek oldu.",
+      "depth": "Maeterlinck, Mélisande rolünü sevgilisi Georgette Leblanc'ın söylemesini istiyordu. Rol Mary Garden'a verilince operayı durdurmak için mahkemeye gitti; kaybedince de prömiyerden yaklaşık iki hafta önce Le Figaro gazetesinde eseri reddettiğini açıkladı. Yıllar sonra tamamen haksız olduğunu kabul etti.",
+      "sources": [
+        "enwiki-pelleas",
+        "oxford"
+      ]
+    },
+    {
+      "id": "stravinski-dostlugu",
+      "year": 1910,
+      "text": "Genç Stravinski ile Paris'te dost oldu.",
+      "cause": "Rus impresaryo Sergey Diaghilev'in Rus Baleleri topluluğu Paris'te büyük ilgi görüyordu. 25 Haziran 1910'da topluluk, 28 yaşındaki [[f:stravinski|İgor Stravinski]]'nin Ateş Kuşu balesini sahneledi.",
+      "consequence": "Gösteriden sonra iki besteci tanıştı; Debussy, Stravinski'yi yemeğe davet etti ve ömür boyu süren bir dostluk başladı. 1913'te Stravinski tifo geçirirken Debussy onu ziyaret etti. Debussy 25 Mart 1918'de öldüğünde Stravinski onun anısına Nefesli Çalgılar İçin Senfoniler'i (1920) yazdı.",
+      "depth": "Bu dostluk her yönüyle bir hayranlık değildi. Debussy bir mektubunda Stravinski'ye ikisinin \"sanatımızın yıkımını planlayanlar\" olduğunu yazdı. Stravinski ise Debussy'nin müziğine karşı kararsızdı ve Pelléas'ı \"korkunç sıkıcı\" bulduğunu söyledi.",
+      "sources": [
+        "enwiki",
+        "enwiki-stravinski"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "saint-germain-en-laye",
+        "nameTr": "Saint-Germain-en-Laye",
+        "lat": 48.8989,
+        "lon": 2.0938
+      },
+      "precision": "city",
+      "from": 1862,
+      "to": 1862,
+      "event": "Paris'in batısındaki Saint-Germain-en-Laye'de doğdu."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1872,
+      "to": 1884,
+      "event": "10 yaşında Paris Konservatuvarı'na girdi; 1884'te L'enfant prodigue kantatıyla Roma Ödülü'nü kazandı."
+    },
+    {
+      "place": {
+        "slug": "moskova",
+        "nameTr": "Moskova",
+        "historicName": "Moskva",
+        "lat": 55.7558,
+        "lon": 37.6173
+      },
+      "precision": "city",
+      "from": 1881,
+      "to": 1881,
+      "event": "Çaykovski'nin hamisi Nadejda von Meck'in ev piyanisti olarak ailenin Moskova'daki evinde kaldı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "building",
+      "from": 1885,
+      "to": 1887,
+      "event": "Roma Ödülü bursuyla Ocak 1885'ten Mart 1887'ye kadar Villa Medici'de kaldı."
+    },
+    {
+      "place": {
+        "slug": "bayreuth",
+        "nameTr": "Bayreuth",
+        "lat": 49.9456,
+        "lon": 11.5713
+      },
+      "precision": "city",
+      "from": 1888,
+      "to": 1889,
+      "event": "İki yaz üst üste Wagner festivaline gitti."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1889,
+      "to": 1918,
+      "event": "Dünya Fuarı'nda gamelan dinledi; Faun Prelüdü (1894), Pelléas ve Mélisande (1902) ve Deniz (1905) Paris'te ilk kez çalındı; 25 Mart 1918'de evinde öldü."
+    },
+    {
+      "place": {
+        "slug": "eastbourne",
+        "nameTr": "Eastbourne",
+        "lat": 50.7684,
+        "lon": 0.2905
+      },
+      "precision": "building",
+      "from": 1905,
+      "to": 1905,
+      "event": "İngiltere'nin güney kıyısındaki Eastbourne'da, Grand Hotel'de kalarak Deniz'in (La mer) baskı provalarını düzeltti."
+    }
+  ],
+  "relations": [
+    {
+      "to": "stravinski",
+      "type": "influenced",
+      "note": "1910'da Paris'te tanışıp dost olduğu Debussy 1918'de ölünce Stravinski, Nefesli Çalgılar İçin Senfoniler'i (1920) onun anısına yazdı."
+    },
+    {
+      "to": "cemal-resit-rey",
+      "type": "influenced",
+      "note": "Cemal Reşit Rey'in 1931 tarihli Enstantaneler'i, Debussy'nin başlattığı izlenimcilik akımının izlerini taşır."
+    },
+    {
+      "to": "ulvi-cemal-erkin",
+      "type": "influenced",
+      "note": "Erkin, Paris yıllarında Debussy'nin izlenimciliğinden etkilendi, zamanla kendine özgü üslubunu geliştirdi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "empresyonizm",
+      "term": "Empresyonizm",
+      "meaning": "İzlenimcilik: bir konuyu ayrıntılarıyla değil, bıraktığı anlık izlenimle, ışık ve renk oyunlarıyla anlatmaya çalışan sanat akımı. Adı ressam Claude Monet'nin \"İzlenim, Gün Doğumu\" tablosundan gelir; müzikte Debussy'nin üslubuna yakıştırıldı. Fransızca impression (izlenim) sözcüğü Latince impressio, \"bastırılarak bırakılan iz\" sözcüğünden türemiştir.",
+      "root": {
+        "letters": "premere",
+        "language": "Latince",
+        "meaning": "bastırmak"
+      },
+      "related": [
+        {
+          "term": "ekspresyonizm",
+          "meaning": "dışavurumculuk (ex-premere: dışarı bastırmak)"
+        },
+        {
+          "term": "depresyon",
+          "meaning": "çöküntü (de-premere: aşağı bastırmak)"
+        },
+        {
+          "term": "pres",
+          "meaning": "bastırarak biçim veren makine"
+        },
+        {
+          "term": "kompresör",
+          "meaning": "havayı sıkıştıran makine"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Claude Debussy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "oxford",
+      "title": "Debussy, Achille-Claude (The Concise Oxford Dictionary of Music)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/debussy-achille-claude"
+    },
+    {
+      "id": "enwiki-pelleas",
+      "title": "Pelléas et Mélisande (opera)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(opera)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "enwiki-stravinski",
+      "title": "Igor Stravinsky",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Igor_Stravinsky",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Claude Debussy by Atelier Nadar.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg",
+    "title": "Nadar atölyesinin çektiği portre fotoğrafı",
+    "author": "Nadar atölyesi",
+    "created": "1890–1910",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.345,
+      "size": 0.68
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

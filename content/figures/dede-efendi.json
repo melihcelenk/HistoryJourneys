@@ -1,0 +1,204 @@
+{
+  "slug": "dede-efendi",
+  "nameTr": "Dede Efendi",
+  "nameEn": "Hammamizade İsmail Dede Efendi",
+  "wikiTitleTr": "Hammâmîzâde İsmâil Dede Efendi",
+  "kind": "artist",
+  "roles": [
+    "Bestekâr",
+    "Hanende",
+    "Mevlevi dedesi",
+    "Müezzinbaşı"
+  ],
+  "birth": {
+    "year": 1778,
+    "place": "İstanbul (Şehzadebaşı)"
+  },
+  "death": {
+    "year": 1846,
+    "place": "Mina (Mekke yakınları)"
+  },
+  "summary": [
+    "Dede Efendi, 1778'de İstanbul'un Şehzadebaşı semtinde bir hamamcının oğlu olarak doğan ve 19. yüzyılın ilk yarısında Osmanlı sarayının en sevilen bestekârı olan Mevlevi dedesidir.",
+    "III. Selim'in himayesini gördü, II. Mahmud döneminde sarayın müezzinbaşısı oldu ve yedi Mevlevi ayini besteledi.",
+    "Notası bugüne ulaşan yaklaşık 300 eseri ve Hacı Arif Bey, Zekai Dede gibi öğrencileriyle klasik Türk musikisinin en büyük ustalarından sayılır."
+  ],
+  "actions": [
+    {
+      "id": "yenikapi-cilesi",
+      "year": 1801,
+      "text": "Yenikapı Mevlevihanesi'nde çile çıkararak \"dede\" oldu.",
+      "cause": "Hamamcı Süleyman Ağa'nın oğlu İsmail, musikiyi önce Uncuzade Mehmed Emin Efendi'den, sonra Yenikapı Mevlevihanesi'nde öğrendi ve şeyh Ali Nutki Dede'ye bağlandı. Mevlevilikte \"dede\" unvanını almak için dergâhın mutfağında ve hizmetinde 1001 gün süren çileyi tamamlamak gerekiyordu. İsmail 3 Haziran 1798'de kâtiplik işini bırakıp çileye girdi.",
+      "consequence": "6 Mart 1801'de çilesini bitirdi ve \"dede\" unvanını aldı; o günden sonra Dede Efendi diye anıldı. Çile yıllarında bestelediği bir bûselik şarkısı İstanbul'da çok sevildi ve kendisi de beste yapan [[f:selim-iii|III. Selim]] onu saraya çağırdı. Padişahın himayesi, genç dervişin saray musikisinin içine girmesini sağladı.",
+      "depth": "Dede Efendi'nin saraya ilk kez hangi yıl çağrıldığı kesin bilinmez; III. Selim 1807'de tahttan indirildiği için bu yakınlık birkaç yıl sürdü. Bazı kaynaklar onu III. Selim döneminde de saray müezzini olarak gösterir, ancak müezzinbaşılık II. Mahmud döneminde gelmiştir.",
+      "sources": [
+        "tdv",
+        "biyografya"
+      ]
+    },
+    {
+      "id": "ferahfeza-ayini",
+      "year": 1839,
+      "text": "Yedi Mevlevi ayini besteledi; sonuncusu Ferahfeza ayinini II. Mahmud'un isteğiyle yazdı.",
+      "cause": "[[f:mahmud-ii|II. Mahmud]], 31 yıllık saltanatı boyunca en çok Dede Efendi'nin eserlerini sevdi; 1812'de Dede Efendi'yi musahipleri arasına aldı, sonra onu sarayın müezzinbaşısı yaptı. Mevlevi semahlarında okunan büyük bestelere, yani [[c:ayin|ayin]]lere, hem dergâhlarda hem sarayda ilgi büyüktü.",
+      "consequence": "Dede Efendi 1824 ile 1839 arasında yedi ayin besteledi; ilk altısı Yenikapı Mevlevihanesi'nde, padişahın isteğiyle yazdığı Ferahfeza ayini ise Beşiktaş Mevlevihanesi'nde ilk kez okundu. Hüzzam ayini türün şaheseri sayılır. II. Mahmud ona murassa İmtiyaz nişanı verdi ve onu sarayın küme denen büyük konserlerinde okuttu.",
+      "depth": "Dede Efendi'nin 500'den fazla eser bestelediği söylenir; ancak eserler ustadan öğrenciye ezberle aktarıldığı için çoğu kayboldu ve Yılmaz Öztuna notası bugüne ulaşan 294 eser sayar. Sultaniyegâh, nevâser, sabâ-bûselik, hicaz-bûselik ve arabankürdî gibi birkaç makamı birleştirerek yeni makamlar oluşturdu.",
+      "sources": [
+        "tdv",
+        "biyografya"
+      ]
+    },
+    {
+      "id": "hac-yolculugu",
+      "year": 1846,
+      "text": "Hacca gitti ve Mina'da kolera salgınında öldü.",
+      "cause": "II. Mahmud 1839'da ölünce yerine geçen [[f:abdulmecid|Abdülmecid]] Dede Efendi'yi müezzinbaşılıkta tuttu ve 1842'de ona Ahırkapı yakınlarında bir konak verdi. Ama yaşlı bestekâr yeni padişahın sarayında eski sıcaklığı bulamadı; \"Artık bu oyunun tadı kaçtı\" dediği anlatılır.",
+      "consequence": "1846'da padişahtan izin alıp öğrencileri Dellalzade İsmail Efendi ve Mutafzade Ahmed Efendi ile hac yoluna çıktı. 29 Kasım 1846'da, Kurban Bayramı'nda Mina'da koleradan öldü ve Mekke'deki Cennetü'l-Mualla mezarlığına gömüldü. Hacı Arif Bey, Zekai Dede ve Dellalzade gibi öğrencileri onun eserlerini ve üslubunu sonraki kuşaklara aktardı.",
+      "sources": [
+        "tdv",
+        "wiki-en"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "istanbul-sehzadebasi",
+        "nameTr": "Şehzadebaşı, İstanbul",
+        "lat": 41.0147,
+        "lon": 28.958
+      },
+      "precision": "district",
+      "from": 1778,
+      "to": 1778,
+      "event": "Hamamcı Süleyman Ağa'nın oğlu olarak Şehzadebaşı'nda doğdu."
+    },
+    {
+      "place": {
+        "slug": "istanbul-yenikapi-mevlevihanesi",
+        "nameTr": "Yenikapı Mevlevihanesi, İstanbul",
+        "lat": 41.0072,
+        "lon": 28.9222
+      },
+      "precision": "building",
+      "from": 1798,
+      "to": 1801,
+      "event": "1001 günlük çilesini tamamlayıp \"dede\" unvanını aldı."
+    },
+    {
+      "place": {
+        "slug": "istanbul-topkapi",
+        "nameTr": "Topkapı Sarayı, İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0115,
+        "lon": 28.9834
+      },
+      "precision": "building",
+      "from": 1812,
+      "to": 1839,
+      "event": "II. Mahmud'un musahibi, sonra sarayın müezzinbaşısı oldu; yedi Mevlevi ayinini bu yıllarda besteledi."
+    },
+    {
+      "place": {
+        "slug": "istanbul-ahirkapi",
+        "nameTr": "Ahırkapı, İstanbul",
+        "lat": 41.0037,
+        "lon": 28.981
+      },
+      "precision": "district",
+      "from": 1842,
+      "to": 1846,
+      "event": "Abdülmecid'in verdiği konakta yaşadı."
+    },
+    {
+      "place": {
+        "slug": "mekke",
+        "nameTr": "Mekke",
+        "historicName": "Mekke",
+        "lat": 21.3891,
+        "lon": 39.8579
+      },
+      "precision": "city",
+      "from": 1846,
+      "to": 1846,
+      "event": "Hac sırasında Mina'da koleradan öldü ve Mekke'de Cennetü'l-Mualla mezarlığına gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "selim-iii",
+      "type": "served_under",
+      "note": "Bestekâr olan III. Selim, Dede Efendi'nin bir bûselik şarkısını beğenip onu saraya çağırdı ve himaye etti."
+    },
+    {
+      "to": "mahmud-ii",
+      "type": "served_under",
+      "note": "II. Mahmud onu 1812'de musahipleri arasına aldı, sonra sarayın müezzinbaşısı yaptı ve Ferahfeza ayinini ona ısmarladı."
+    },
+    {
+      "to": "abdulmecid",
+      "type": "served_under",
+      "note": "Abdülmecid döneminde de müezzinbaşılığı sürdü; padişah 1842'de ona bir konak verdi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "ayin",
+      "term": "Âyin (Mevlevi âyini)",
+      "meaning": "Mevlevi semahı sırasında okunan, dört bölümden (selam) oluşan büyük dinî beste; Türk musikisinin en uzun ve en zor bestelenen türlerinden biridir.",
+      "root": {
+        "letters": "âyîn",
+        "language": "Farsça",
+        "meaning": "gelenek, usul, tören"
+      },
+      "related": [
+        {
+          "term": "âyin-i şerif",
+          "meaning": "\"şerefli tören\": Mevlevi ayininin tam adı"
+        },
+        {
+          "term": "âyinhan",
+          "meaning": "Mevlevi ayinini okuyan kişi"
+        },
+        {
+          "term": "ayin",
+          "meaning": "bugünkü Türkçede dinî tören"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "İsmâil Dede Efendi, Hamâmîzâde",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ismail-dede-efendi-hamamizade"
+    },
+    {
+      "id": "wiki",
+      "title": "Hammâmîzâde İsmâil Dede Efendi",
+      "publisher": "Vikipedi",
+      "url": "https://tr.wikipedia.org/wiki/Hamm%C3%A2m%C3%AEz%C3%A2de_%C4%B0sm%C3%A2il_Dede_Efendi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Hammamizade İsmail Dede Efendi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hammamizade_%C4%B0smail_Dede_Efendi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "biyografya",
+      "title": "Hammamizade İsmail Dede Efendi",
+      "publisher": "Biyografya",
+      "url": "https://www.biyografya.com/biyografi/1351?lang=en"
+    }
+  ],
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}
