@@ -1,0 +1,250 @@
+{
+  "slug": "munch",
+  "nameTr": "Edvard Munch",
+  "nameEn": "Edvard Munch",
+  "wikiTitleTr": "Edvard Munch",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Baskı sanatçısı"
+  ],
+  "birth": {
+    "year": 1863,
+    "place": "Løten"
+  },
+  "death": {
+    "year": 1944,
+    "place": "Oslo"
+  },
+  "summary": [
+    "Edvard Munch, 1863'te Norveç'in Løten ilçesinde doğan ve çocukluğunu Kristiania'da (bugünkü Oslo) geçiren Norveçli ressamdır.",
+    "1893'te ilk versiyonunu yaptığı Çığlık, kıpkırmızı bir gökyüzü altında elleri yüzünde duran bir figürle kaygıyı anlatarak dünyanın en tanınan resimlerinden biri oldu.",
+    "Duyguyu gözün gördüğünden daha önemli sayan resmi, 20. yüzyılın başında Alman ekspresyonistlerine yol gösterdi."
+  ],
+  "actions": [
+    {
+      "id": "munch-olayi",
+      "year": 1892,
+      "text": "Berlin'de açtığı sergi bir hafta içinde kapatıldı.",
+      "cause": "Munch 1889'da kazandığı devlet bursuyla Paris'e gitti. Orada Gauguin, [[f:van-gogh|Van Gogh]] ve Toulouse-Lautrec'in duyguyu renkle anlatan resimlerinden çok şey öğrendi. Henüz pek tanınmayan ressamı Berlin Sanatçılar Derneği (Verein Berliner Künstler) Kasım 1892'de kişisel bir sergi açmaya davet etti.",
+      "consequence": "Wilhelmstrasse'deki Mimarlar Evi'nde 55 eserle açılan sergiyi derneğin yerleşik üyeleri fazla aykırı buldu ve yapılan oylamayla bir hafta içinde kapattırdı. Basın buna \"Munch olayı\" dedi; skandal, Munch'un adını bir anda Almanya'da duyurdu. Munch Berlin'e yerleşti, 1908'e kadar zaman zaman orada yaşadı ve İsveçli yazar August Strindberg ile dost oldu.",
+      "depth": "Munch skandaldan yakınmadı, tersine bu reklamdan memnun kaldı. Berlinische Galerie gibi bazı müzeler bu olayı Berlin'de modern sanatın başlangıcı sayar. Munch 1892-1933 arasında Berlin'de altmış kadar sergi açtı.",
+      "sources": [
+        "berlinische",
+        "artic",
+        "enwiki"
+      ]
+    },
+    {
+      "id": "ciglik",
+      "year": 1893,
+      "text": "Çığlık'ın ilk versiyonunu yaptı.",
+      "cause": "Munch çocukken annesini 1868'de, ablası Sophie'yi 1877'de veremden kaybetmişti; hastalık, ölüm ve kaygı resimlerinin ana konusu oldu. 1892 kışında Nice'te, iki arkadaşıyla gün batımında yaptığı bir yürüyüşü anlatan bir düzyazı şiir yazdı: alev gibi bulutların altında korkuya kapılıp durmuş ve doğanın içinden geçen sonsuz bir çığlık duymuştu.",
+      "consequence": "Munch bu sahneyi 1893'te resmetti; yıllar içinde ikisi resim, ikisi çizim olmak üzere dört versiyonunu ve 1895'te bir taşbaskısını yaptı. Çığlık, aşk, kaygı ve ölüm üzerine kurduğu Hayat Frizi adlı resim dizisinin parçası oldu. Duyguyu gerçek görüntünün önüne koyan bu tür resimleri, sonradan [[c:ekspresyonizm|ekspresyonist]] denecek Alman ressam kuşağına örnek oldu.",
+      "depth": "Munch yürüyüşü anlatan metnin tamamını ancak 1928'de, Hayat Frizi üzerine bir kitapçıkta yayımladı. Metne göre çığlık doğanın içinden geliyordu; bu yüzden bazı yorumcular resimdeki figürün çığlık atmadığını, duyduğu çığlığa karşı kulaklarını kapattığını düşünür. Tablonun bir versiyonu 1994'te Oslo'daki Ulusal Müze'den, bir başkası 2004'te Munch Müzesi'nden çalındı.",
+      "sources": [
+        "munch-scream",
+        "enwiki",
+        "berlinische"
+      ]
+    },
+    {
+      "id": "oslo-vasiyeti",
+      "year": 1940,
+      "text": "Elindeki eserlerinin neredeyse tamamını Oslo şehrine bıraktı.",
+      "cause": "Munch 1908'de Kopenhag'da bir klinikte sekiz ay tedavi gördükten sonra Norveç'e döndü ve 1916'da Oslo'nun kenarındaki Ekely çiftliğini satın aldı. Almanya'da ünlü olan ressamın resimleri Nazi döneminde \"yozlaşmış sanat\" ilan edildi ve Alman müzelerinden 82 eseri kaldırıldı. 1940'ta Almanya Norveç'i işgal etti.",
+      "consequence": "İşgalden sonra Munch vasiyetini değiştirdi ve elindeki eserlerin neredeyse tamamını Oslo belediyesine bıraktı. 23 Ocak 1944'te Ekely'deki evinde öldü; Naziler cenazesini bir propaganda gösterisine çevirdi. Bıraktığı eserler için 1963'te Oslo'da Munch Müzesi açıldı.",
+      "depth": "Müzelerden kaldırılan eser sayısı kaynaklarda 82 ya da 83 olarak geçer. Naziler önce Munch'u \"İskandinav-Germen\" bir sanatçı olarak sahiplenmeye çalışmış, sonra onu yozlaşmış ilan etmişti.",
+      "sources": [
+        "munch-timeline",
+        "enwiki",
+        "berlinische",
+        "artic"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "loten",
+        "nameTr": "Løten",
+        "lat": 60.8167,
+        "lon": 11.3333
+      },
+      "precision": "city",
+      "from": 1863,
+      "to": 1864,
+      "event": "12 Aralık 1863'te Løten'deki Ådalsbruk'ta doğdu."
+    },
+    {
+      "place": {
+        "slug": "oslo",
+        "nameTr": "Oslo",
+        "historicName": "Christiania",
+        "lat": 59.9139,
+        "lon": 10.7522
+      },
+      "precision": "city",
+      "from": 1864,
+      "to": 1889,
+      "event": "Ailesi Kristiania'ya taşındı; annesini ve ablasını veremden kaybetti, Kraliyet Sanat ve Tasarım Okulu'nda okudu, 1886'da Hasta Çocuk'u sergiledi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1889,
+      "to": 1890,
+      "event": "Devlet bursuyla Léon Bonnat'nın yanında çalıştı; babası ölünce Aralık 1889'da Paris'in kenarındaki Saint-Cloud'a taşındı."
+    },
+    {
+      "place": {
+        "slug": "nice",
+        "nameTr": "Nice",
+        "lat": 43.7102,
+        "lon": 7.262
+      },
+      "precision": "city",
+      "from": 1891,
+      "to": 1892,
+      "event": "Nice'te kaldığı kışlardan birinde Çığlık'a dönüşecek yürüyüşü anlatan metni yazdı."
+    },
+    {
+      "place": {
+        "slug": "berlin",
+        "nameTr": "Berlin",
+        "lat": 52.52,
+        "lon": 13.405
+      },
+      "precision": "city",
+      "from": 1892,
+      "to": 1894,
+      "event": "Kasım 1892'deki sergisi bir haftada kapatıldı; Berlin'de kalıp Strindberg'le dost oldu ve 1893'te Hayat Frizi'nin ilk resimlerini burada sergiledi."
+    },
+    {
+      "place": {
+        "slug": "kopenhag",
+        "nameTr": "Kopenhag",
+        "historicName": "København",
+        "lat": 55.6761,
+        "lon": 12.5683
+      },
+      "precision": "building",
+      "from": 1908,
+      "to": 1909,
+      "event": "Sinir krizinden sonra Dr. Daniel Jacobson'un kliniğinde sekiz ay tedavi gördü."
+    },
+    {
+      "place": {
+        "slug": "kragero",
+        "nameTr": "Kragerø",
+        "lat": 58.8693,
+        "lon": 9.4149
+      },
+      "precision": "city",
+      "from": 1909,
+      "to": 1911,
+      "event": "Mayıs 1909'da Norveç'e kesin olarak döndü ve güney kıyısındaki balıkçı kasabası Kragerø'ye yerleşti."
+    },
+    {
+      "place": {
+        "slug": "ekely",
+        "nameTr": "Ekely, Oslo",
+        "lat": 59.9289,
+        "lon": 10.6767
+      },
+      "precision": "building",
+      "from": 1916,
+      "to": 1944,
+      "event": "1916'da satın aldığı Ekely çiftliğinde yaşadı ve 23 Ocak 1944'te burada öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "ekspresyonizm",
+      "term": "Ekspresyonizm",
+      "meaning": "Dışavurumculuk: dünyayı göründüğü gibi değil, sanatçının içinde uyandırdığı duyguyla, çarpıtılmış biçimler ve güçlü renklerle anlatmaya çalışan sanat akımı. 20. yüzyılın başında özellikle Almanya'da gelişti. Adı, \"dışarı bastırmak, sıkıp çıkarmak\" anlamındaki Latince exprimere fiilinden gelir; izlenimcilik dışarıdan alınan izi, dışavurumculuk içeriden dışarı çıkanı anlatır.",
+      "root": {
+        "letters": "exprimere",
+        "language": "Latince",
+        "meaning": "dışarı bastırmak, sıkıp çıkarmak"
+      },
+      "related": [
+        {
+          "term": "ekspresyon",
+          "meaning": "ifade, anlatım"
+        },
+        {
+          "term": "empresyonizm",
+          "meaning": "izlenimcilik (im-premere: içine bastırmak, iz bırakmak)"
+        },
+        {
+          "term": "depresyon",
+          "meaning": "çöküntü (de-premere: aşağı bastırmak)"
+        },
+        {
+          "term": "ekspres",
+          "meaning": "özel olarak gönderilen, hızlı (tren, posta)"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Edvard Munch",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Edvard_Munch",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "munch-timeline",
+      "title": "Edvard Munch timeline",
+      "publisher": "MUNCH (Munch Müzesi)",
+      "url": "https://www.munch.no/en/edvard-munch/edvard-munch-timeline/"
+    },
+    {
+      "id": "munch-scream",
+      "title": "5 things you should know about The Scream",
+      "publisher": "MUNCH (Munch Müzesi)",
+      "url": "https://www.munch.no/en/our-collection/5-things-you-should-know-about-the-scream"
+    },
+    {
+      "id": "artic",
+      "title": "Becoming Edvard Munch: Chronology",
+      "publisher": "Art Institute of Chicago",
+      "url": "https://archive.artic.edu/munch/chronology/"
+    },
+    {
+      "id": "berlinische",
+      "title": "Edvard Munch. Magic of the North",
+      "publisher": "Berlinische Galerie",
+      "url": "https://berlinischegalerie.de/en/exhibitions/preview/edvard-munch/"
+    }
+  ],
+  "portrait": {
+    "file": "Edvard Munch - Self-Portrait with Cigarette - NG.M.00470 - National Museum of Art, Architecture and Design.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Self-Portrait_with_Cigarette_-_NG.M.00470_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "title": "Edvard Munch'un yağlı boya otoportresi: Sigaralı Otoportre (Norveç Ulusal Müzesi)",
+    "author": "Edvard Munch",
+    "created": "1895",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.48,
+      "y": 0.2,
+      "size": 0.38
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

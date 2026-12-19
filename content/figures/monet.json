@@ -1,0 +1,222 @@
+{
+  "slug": "monet",
+  "nameTr": "Claude Monet",
+  "nameEn": "Claude Monet",
+  "wikiTitleTr": "Claude Monet",
+  "kind": "artist",
+  "roles": [
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1840,
+    "place": "Paris"
+  },
+  "death": {
+    "year": 1926,
+    "place": "Giverny"
+  },
+  "summary": [
+    "Claude Monet, 1840'ta Paris'te doğan ve çocukluğunu Normandiya kıyısındaki liman şehri Le Havre'da geçiren Fransız ressamdır.",
+    "1874'te Paris'te gösterdiği İzlenim, Gün Doğumu tablosu, onunla alay eden bir eleştirmenin eliyle bütün bir sanat akımına adını verdi.",
+    "Hayatının son 43 yılını geçirdiği Giverny'de ışığın ve rengin peşinden yaptığı resimler, [[f:van-gogh|Van Gogh]] gibi kendisinden sonra gelen ressamlara yol gösterdi."
+  ],
+  "actions": [
+    {
+      "id": "izlenim-gun-dogumu",
+      "year": 1874,
+      "text": "İzlenim, Gün Doğumu tablosunu ilk bağımsız sergide gösterdi.",
+      "cause": "Paris'te bir ressamın tanınmasının yolu, jürinin seçtiği eserlerin gösterildiği resmî Salon'dan geçiyordu. Salon jürisi Monet'nin 1860'ların sonunda gönderdiği resimlerin çoğunu geri çevirdi. Monet; Renoir, Pissarro, Sisley, Cézanne, Degas ve Morisot gibi arkadaşlarıyla birlikte jürisiz sergiler açacak bağımsız bir sanatçılar derneğinin kurulmasına öncülük etti.",
+      "consequence": "Nisan 1874'te Paris'te açılan ilk sergide Monet'nin 1872'de Le Havre limanını sisli bir sabahta resmettiği İzlenim, Gün Doğumu da vardı; Monet tabloya 1.000 frank fiyat koydu ama satamadı. Eleştirmen Louis Leroy sergiyle alay eden yazısında tablonun adından yola çıkarak grubu \"izlenimciler\" diye adlandırdı. Alay için takılan bu ad benimsendi ve akım [[c:empresyonizm|izlenimcilik]] (empresyonizm) olarak tarihe geçti. 1886'da Paris'e gelen [[f:van-gogh|Vincent van Gogh]] de bu açık renkli yeni resimle orada tanıştı.",
+      "depth": "İzlenimcilik tek bir tablo ya da tek bir sergiyle doğmadı. Monet açık havada resim yapmayı 1858 dolaylarında Le Havre'da ressam Eugène Boudin'den öğrenmiş, 1870-71'de Londra'da Turner ve Constable'ın manzaralarını incelemişti. 1874 sergisini yaklaşık 3.500 kişi gezdi; grup bu sergiyi sonraki yıllarda başka sergilerle sürdürdü.",
+      "sources": [
+        "enwiki",
+        "whe",
+        "vgm-paris"
+      ]
+    },
+    {
+      "id": "seri-resimler",
+      "year": 1891,
+      "text": "Aynı konuyu farklı ışıklarda gösteren seri resimler yaptı.",
+      "cause": "Monet 1883'te Paris'in kuzeybatısındaki Giverny köyüne yerleşti ve 1890'da oradaki evi satın aldı. Aynı nesnenin gün boyunca ve mevsimden mevsime değişen ışık altında bambaşka göründüğünü fark etti. 1890-1891'de tarlalardaki saman yığınlarını farklı saatlerde ve mevsimlerde defalarca resmetti.",
+      "consequence": "1891'de Paris'teki Durand-Ruel galerisinde gösterilen 15 Saman Yığını resmi, hem eleştirmenlerden hem de alıcılardan büyük ilgi gördü. Monet aynı yolu 1892'de Rouen Katedrali'nin cephesinde denedi; katedrali günün farklı saatlerinde gösteren yirmi altı resim yaptı ve 1895'te bunların yirmisini sergiledi. Böylece resmin asıl konusu nesnenin kendisi değil, üstüne düşen ışık oldu.",
+      "depth": "Rouen Katedrali dizisindeki resimlerin sayısı kaynaklarda farklı verilir: bazıları 1892'de yapılmış yirmi altı resimden, bazıları 1892-1894 arasında yapılmış otuz resimden söz eder. Monet resimlerin bir bölümünü sonradan atölyesinde yeniden ele aldığı için hangi resmin hangi yıla ait olduğu her zaman kesin değildir.",
+      "sources": [
+        "enwiki",
+        "whe"
+      ]
+    },
+    {
+      "id": "niluferler",
+      "year": 1899,
+      "text": "Giverny'deki bahçesinin nilüfer havuzunu resmetmeye başladı.",
+      "cause": "Monet Giverny'deki evinin karşısına bir su bahçesi yaptırmış, havuzun üstüne Japon tarzı bir köprü kurdurmuştu. 1899-1900'de bu havuzu resmetmeye başladı ve bahçeyi 1901, 1902 ve 1910'da genişletti. 1914'te, 74 yaşındayken, bütün gücünü havuzu anlatan büyük bir duvar resmi dizisine vermeye karar verdi.",
+      "consequence": "Hayatının son yirmi yılında 250'den fazla nilüfer resmi yaptı. 11 Kasım 1918'deki ateşkesin ertesi günü dostu, Fransa Başbakanı Georges Clemenceau'ya yazarak devlete iki büyük pano bağışlamayı önerdi; Clemenceau onu bütün diziyi bağışlamaya ikna etti. Monet 5 Aralık 1926'da Giverny'de öldü; panolar birkaç ay sonra, 1927'de Paris'teki Orangerie Müzesi'nin iki oval salonuna yerleştirildi.",
+      "depth": "Monet bu yıllarda katarakt yüzünden renkleri doğru göremiyordu. Boya tüplerini etiketleyip paletini hep aynı sırayla düzenledi; fırça darbeleri genişledi, resimleri koyulaştı. 1923'teki katarakt ameliyatından sonra resimlerinde mavi renk yeniden ağır bastı.",
+      "sources": [
+        "enwiki",
+        "orangerie"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1840,
+      "to": 1845,
+      "event": "14 Kasım 1840'ta Paris'in 9. bölgesindeki Laffitte Sokağı'nda doğdu."
+    },
+    {
+      "place": {
+        "slug": "le-havre",
+        "nameTr": "Le Havre",
+        "lat": 49.4944,
+        "lon": 0.1079
+      },
+      "precision": "city",
+      "from": 1845,
+      "to": 1859,
+      "event": "Ailesi Normandiya kıyısındaki Le Havre'a taşındı; burada ressam Eugène Boudin'le tanışıp açık havada resim yapmayı öğrendi."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1859,
+      "to": 1861,
+      "event": "Nisan 1859'da resim öğrenmek için Paris'e geldi; Académie Suisse'te Camille Pissarro ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "cezayir",
+        "nameTr": "Cezayir",
+        "historicName": "El-Cezayir",
+        "lat": 36.7538,
+        "lon": 3.0588
+      },
+      "precision": "region",
+      "from": 1861,
+      "to": 1862,
+      "event": "Askere alınıp 1. Afrika Avcıları Alayı'yla Cezayir'e gitti; tifoya yakalanınca 1862'de Fransa'ya döndü."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1862,
+      "to": 1863,
+      "event": "Aralık 1862'de Paris'e dönüp Charles Gleyre'in atölyesine girdi; burada Renoir ve en yakın dostu olacak Frédéric Bazille ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1870,
+      "to": 1871,
+      "event": "Fransa-Prusya Savaşı sırasında Londra'da yaşadı; resim satıcısı Paul Durand-Ruel ile tanıştı, Turner ve Constable'ın manzaralarını inceledi."
+    },
+    {
+      "place": {
+        "slug": "argenteuil",
+        "nameTr": "Argenteuil",
+        "lat": 48.9472,
+        "lon": 2.2467
+      },
+      "precision": "city",
+      "from": 1871,
+      "to": 1878,
+      "event": "Seine kıyısındaki Argenteuil'e yerleşti; ilk izlenimci serginin açıldığı yıllarda burada nehri ve bahçesini resmetti."
+    },
+    {
+      "place": {
+        "slug": "giverny",
+        "nameTr": "Giverny",
+        "lat": 49.0758,
+        "lon": 1.5339
+      },
+      "precision": "city",
+      "from": 1883,
+      "to": 1926,
+      "event": "Nisan 1883'te yerleştiği Giverny'de saman yığınlarını ve nilüfer havuzunu resmetti; 5 Aralık 1926'da burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "van-gogh",
+      "type": "influenced",
+      "note": "Van Gogh 1886-88'de Paris'te Monet'nin öncülerinden olduğu izlenimci resimle tanıştı ve 1888'de Arles'tan kardeşine, Monet'nin manzarada yaptığını figür resminde yapacak bir ressamı beklediğini yazdı."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Claude Monet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_Monet",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Claude Monet (Mark Cartwright)",
+      "publisher": "World History Encyclopedia",
+      "url": "https://worldhistory.org/Claude_Monet"
+    },
+    {
+      "id": "orangerie",
+      "title": "History of the Water Lilies cycle",
+      "publisher": "Musée de l'Orangerie",
+      "url": "https://www.musee-orangerie.fr/en/node/33"
+    },
+    {
+      "id": "vgm-paris",
+      "title": "Artist in Paris",
+      "publisher": "Van Gogh Museum",
+      "url": "https://vangoghmuseum.nl/en/stories/artist-in-paris"
+    },
+    {
+      "id": "frick",
+      "title": "Letters from Arles",
+      "publisher": "The Frick Collection",
+      "url": "https://www.frick.org/exhibitions/van_gogh/letters_arles"
+    }
+  ],
+  "portrait": {
+    "file": "Claude Monet 1899 Nadar crop.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg",
+    "title": "Nadar'ın portre fotoğrafı",
+    "author": "Nadar",
+    "created": "1899",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.35,
+      "size": 0.66
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

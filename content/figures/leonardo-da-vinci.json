@@ -1,0 +1,265 @@
+{
+  "slug": "leonardo-da-vinci",
+  "nameTr": "Leonardo da Vinci",
+  "nameEn": "Leonardo da Vinci",
+  "wikiTitleTr": "Leonardo da Vinci",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Mühendis",
+    "Mucit"
+  ],
+  "birth": {
+    "year": 1452,
+    "place": "Vinci (Toskana)"
+  },
+  "death": {
+    "year": 1519,
+    "place": "Amboise (Fransa)"
+  },
+  "summary": [
+    "Leonardo da Vinci, 1452'de Floransa yakınlarındaki Vinci kasabasında doğan ve Rönesans'ın en çok yönlü dehası sayılan İtalyan ressam, mühendis ve mucittir.",
+    "Dünyanın en ünlü tablosu Mona Lisa'yı 1503'te Floransa'da yapmaya başladı ve yıllarca üzerinde çalıştı.",
+    "Defterlerine insan anatomisinden uçan makinelere kadar gördüğü ve düşündüğü her şeyi çizmesi, sanatı gözleme ve bilime dayandıran yeni bir ressam tipinin örneği oldu."
+  ],
+  "actions": [
+    {
+      "id": "son-aksam-yemegi",
+      "year": 1495,
+      "text": "Milano'da Son Akşam Yemeği'ni yaptı.",
+      "cause": "Leonardo 1482'de Floransa'dan Milano'ya geçti ve şehrin yöneticisi Ludovico Sforza'ya yazdığı mektupta kendini önce bir savaş mühendisi, sonra bir ressam olarak tanıttı. Sforza onu yıllarca sarayında tuttu; dev bir at heykeli için çalıştırdı. Sforza ondan Santa Maria delle Grazie Manastırı'nın yemekhanesi için bir duvar resmi de istedi.",
+      "consequence": "Leonardo yaklaşık 1495–1498 arasında, İsa'nın havarilerine \"İçinizden biri bana ihanet edecek\" dediği anı resmetti; her havari bu söze başka bir hareketle tepki verir. 1499'da Fransızlar Milano'yu alıp Sforza'yı devirince Leonardo şehirden ayrıldı.",
+      "depth": "Leonardo resmi, sıva yaşken hızla boyamayı gerektiren geleneksel duvar resmi tekniğiyle değil, kuru duvar üzerine tempera boyayla yaptı; böylece yavaş yavaş çalışıp üzerinde düzeltme yapabiliyordu. Ama boya duvara iyi tutunmadı ve resim daha Leonardo yaşarken dökülmeye başladı. Bugün görülen eser, yüzyıllar boyunca yapılan pek çok onarımın ardından kalandır.",
+      "sources": [
+        "wiki-en"
+      ]
+    },
+    {
+      "id": "halic-koprusu",
+      "year": 1502,
+      "text": "Osmanlı padişahı II. Bayezid'e Haliç üzerine bir köprü önerdi.",
+      "cause": "Milano'daki koruyucusunu kaybeden Leonardo yeni işler arıyordu; 1502 yazında Papa VI. Aleksander'in oğlu Cesare Borgia'nın baş askerî mühendisi oldu. Aynı yıllarda [[f:bayezid-ii|II. Bayezid]], İstanbul ile karşısındaki Galata'yı birbirine bağlayacak bir köprü için tasarım arıyordu.",
+      "consequence": "Leonardo padişaha yazdığı mektupta, Haliç'i tek bir büyük kemerle geçen ve altından gemilerin geçebileceği bir köprü önerdi; yel değirmeni gibi başka buluşlarını da anlattı. O dönemin köprülerinden kat kat uzun olacak bu tasarım kabul edilmedi ve yapılmadı. Mektup İstanbul'daki Topkapı Sarayı arşivinde kaldı ve 1952'de Leonardo'nun defterindeki bir köprü çizimiyle eşleştirildi; 2001'de Norveç'in Ås kasabasında tasarımın küçültülmüş bir örneği yaya köprüsü olarak açıldı.",
+      "depth": "Arşivdeki mektup İtalyanca değil Türkçedir ve tarihinde yalnızca \"Temmuz'un üçü\" yazar. Çoğu araştırmacı 1502–1503'ü kabul eder; arşiv kaydının 1512'yi gösterdiğini söyleyenler de vardır. 2019'da MIT'de yapılan bir çalışma, tasarımın yapılsaydı ayakta kalabileceğini gösterdi. Condivi'nin anlattığına göre birkaç yıl sonra [[f:michelangelo|Michelangelo]]'ya da aynı köprü için İstanbul'dan teklif geldi.",
+      "sources": [
+        "wiki-vebjorn",
+        "mit",
+        "turkiyetoday",
+        "condivi"
+      ]
+    },
+    {
+      "id": "mona-lisa",
+      "year": 1503,
+      "text": "Floransa'da Mona Lisa'yı yapmaya başladı.",
+      "cause": "Leonardo 1502 sonbaharında Cesare Borgia'nın yanında Imola'daydı ve şehrin bugün hâlâ şaşırtıcı derecede doğru sayılan bir haritasını çizdi. Floransa Cumhuriyeti'nin elçisi olarak [[f:machiavelli|Machiavelli]] de aynı günlerde Imola'da Borgia'nın sarayındaydı. Leonardo 1503 başında Borgia'nın hizmetinden ayrılıp Floransa'ya döndü.",
+      "consequence": "1503'te Floransalı tüccar Francesco del Giocondo'nun eşi Lisa'nın portresine başladı; yüzün ve manzaranın kenarlarını duman gibi yumuşak geçişlerle boyadığı bu tekniğe [[c:sfumato|sfumato]] denir. Aynı yıllarda Palazzo Vecchio'nun büyük salonunda Anghiari Savaşı'nı yapmaya başladı; karşı duvar genç [[f:michelangelo|Michelangelo]]'ya verildi. [[f:machiavelli|Machiavelli]]'nin desteklediği, Arno Nehri'nin yönünü değiştirip savaştıkları Pisa'yı denizden koparma planı da 1503–1504'te onun çizimleriyle hazırlandı.",
+      "depth": "Leonardo portreyi Giocondo ailesine hiç teslim etmedi; yıllarca üzerinde çalıştı ve Fransa'ya giderken yanında götürdü. Tablo bugün Paris'teki Louvre Müzesi'ndedir. Arno planında kazı 1504 Ağustos'unda başladı ama Ekim'de yarıda bırakıldı; bazı tarihçilere göre Leonardo'nun kazıdaki doğrudan rolü belgelerle desteklenmez. Leonardo ile Machiavelli'nin Imola'da tanıştığı da çok muhtemel olsa da kesin olarak belgelenmemiştir.",
+      "sources": [
+        "wiki-en",
+        "rct-imola",
+        "rct-arno",
+        "history-arno"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "vinci",
+        "nameTr": "Vinci",
+        "lat": 43.7868,
+        "lon": 10.9273
+      },
+      "precision": "city",
+      "from": 1452,
+      "to": 1452,
+      "event": "15 Nisan'da Vinci'de ya da yakınındaki Anchiano köyünde, bir noterin evlilik dışı oğlu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1466,
+      "to": 1482,
+      "event": "Verrocchio'nun atölyesinde yetişti ve 1472'de ressamlar loncasına usta olarak kaydoldu."
+    },
+    {
+      "place": {
+        "slug": "milano",
+        "nameTr": "Milano",
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "precision": "city",
+      "from": 1482,
+      "to": 1499,
+      "event": "Ludovico Sforza'nın hizmetinde Son Akşam Yemeği'ni yaptı; 1499'da Fransızlar şehri alınca Venedik üzerinden Floransa'ya döndü."
+    },
+    {
+      "place": {
+        "slug": "imola",
+        "nameTr": "Imola",
+        "lat": 44.3533,
+        "lon": 11.7141
+      },
+      "precision": "city",
+      "from": 1502,
+      "to": 1502,
+      "event": "Cesare Borgia'nın baş askerî mühendisi olarak sonbaharı burada geçirdi ve şehrin haritasını çizdi."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1503,
+      "to": 1506,
+      "event": "Mona Lisa'ya ve Anghiari Savaşı'na başladı; Arno'nun yönünü değiştirme planı için çizimler yaptı."
+    },
+    {
+      "place": {
+        "slug": "milano",
+        "nameTr": "Milano",
+        "lat": 45.4642,
+        "lon": 9.19
+      },
+      "precision": "city",
+      "from": 1506,
+      "to": 1513,
+      "event": "Fransız valinin çağrısıyla döndü; en sevdiği öğrencisi Francesco Melzi bu yıllarda yanına katıldı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1513,
+      "to": 1516,
+      "event": "Papa X. Leo'nun kardeşi Giuliano de' Medici'nin koruyuculuğunda Vatikan'da yaşadı."
+    },
+    {
+      "place": {
+        "slug": "amboise-clos-luce",
+        "nameTr": "Clos Lucé, Amboise",
+        "lat": 47.4097,
+        "lon": 0.9919
+      },
+      "precision": "building",
+      "from": 1516,
+      "to": 1519,
+      "event": "Fransa kralı I. François'nın verdiği konakta yaşadı ve 2 Mayıs 1519'da burada öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "sfumato",
+      "term": "Sfumato",
+      "meaning": "Resimde renklerin ve ışığın keskin çizgiler olmadan, duman gibi yumuşakça birbirine geçmesi; Leonardo'nun Mona Lisa'daki tekniği.",
+      "root": {
+        "letters": "fumo",
+        "language": "İtalyanca",
+        "meaning": "duman"
+      },
+      "related": [
+        {
+          "term": "parfüm",
+          "meaning": "Latince per fumum, \"duman yoluyla\"; ilk kokular tütsü olarak yakılırdı"
+        },
+        {
+          "term": "fümigasyon",
+          "meaning": "dumanla ya da gazla ilaçlama"
+        },
+        {
+          "term": "fumarol",
+          "meaning": "volkanik bölgelerde duman ve gaz çıkan delik"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Leonardo da Vinci",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "rct-imola",
+      "title": "Leonardo da Vinci, A map of Imola (1502)",
+      "publisher": "Royal Collection Trust",
+      "url": "https://rct.uk/collection/912284"
+    },
+    {
+      "id": "rct-arno",
+      "title": "Leonardo da Vinci, The Arno valley with the route of a proposed canal (c.1503–4)",
+      "publisher": "Royal Collection Trust",
+      "url": "https://rct.uk/collection/912279"
+    },
+    {
+      "id": "history-arno",
+      "title": "When Leonardo da Vinci and Machiavelli Plotted to Divert a River",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/da-vinci-machiavelli-plot-arno-river-pisa"
+    },
+    {
+      "id": "wiki-vebjorn",
+      "title": "Vebjørn Sand Da Vinci Project",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vebj%C3%B8rn_Sand_Da_Vinci_Project",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mit",
+      "title": "Feasibility study of Leonardo da Vinci's bridge proposal over the Golden Horn in Istanbul (Karly Bast, 2019)",
+      "publisher": "MIT DSpace",
+      "url": "https://dspace.mit.edu/handle/1721.1/123216"
+    },
+    {
+      "id": "turkiyetoday",
+      "title": "Leonardo da Vinci meets Ottoman Sultan Bayezid II: Istanbul's unrealized Golden Horn bridge",
+      "publisher": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/culture/leonardo-da-vinci-meets-ottoman-sultan-bayezid-ii-istanbuls-unrealized-golden-horn-bridge-65794"
+    },
+    {
+      "id": "condivi",
+      "title": "Michael Angelo Buonarroti (Charles Holroyd, Condivi'nin Michelangelo biyografisinin çevirisiyle, 1903)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/19332/19332-h/19332-h.html"
+    }
+  ],
+  "portrait": {
+    "file": "Francesco Melzi - Portrait of Leonardo (colour correction).png",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+    "title": "Francesco Melzi'ye atfedilen kırmızı tebeşir portre",
+    "author": "Francesco Melzi (atfedilir)",
+    "created": "1515-1517 civarı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.32,
+      "y": 0.32,
+      "size": 0.6
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

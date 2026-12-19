@@ -1,0 +1,242 @@
+{
+  "slug": "rembrandt",
+  "nameTr": "Rembrandt",
+  "nameEn": "Rembrandt van Rijn",
+  "wikiTitleTr": "Rembrandt",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Gravürcü"
+  ],
+  "birth": {
+    "year": 1606,
+    "place": "Leiden"
+  },
+  "death": {
+    "year": 1669,
+    "place": "Amsterdam"
+  },
+  "summary": [
+    "Rembrandt van Rijn, 1606'da Hollanda'nın Leiden şehrinde bir değirmencinin oğlu olarak doğan ve Hollanda Altın Çağı'nın en büyük ressamı sayılan sanatçıdır.",
+    "1642'de bitirdiği Gece Devriyesi'nde, bir bekçi bölüğünün sıradan grup portresini ışık ve gölgeyle canlanan bir sahneye çevirdi.",
+    "Hayatı boyunca yaptığı yaklaşık yüz otoportre ve ışık-gölge ustalığı, iki yüzyıl sonra Van Gogh gibi ressamlara yol gösterdi."
+  ],
+  "actions": [
+    {
+      "id": "amsterdam",
+      "year": 1631,
+      "text": "Leiden'den Amsterdam'a taşındı ve şehrin aranan portre ressamı oldu.",
+      "cause": "Rembrandt 1620'de Leiden Üniversitesi'ne yazdırıldı ama resim yapmak istiyordu; önce Leiden'de bir ressamın yanında, sonra 1624'te Amsterdam'da Pieter Lastman'ın yanında altı ay çalıştı. Leiden'e dönüp arkadaşı Jan Lievens'le birlikte atölye açtı ve öğrenci almaya başladı. Hollanda Altın Çağı'nı yaşıyordu ve ülkenin en zengin şehri Amsterdam, portre ısmarlayan varlıklı tüccarlarla doluydu.",
+      "consequence": "Rembrandt 1631'de Amsterdam'a taşınıp sanat tüccarı Hendrick van Uylenburgh'un evine yerleşti ve onunla ortak çalıştı. 1632'de yaptığı, bir cerrahın kadavra üzerinde ders verişini gösteren Dr. Tulp'un Anatomi Dersi ile adını duyurdu ve aranan bir portre ressamı oldu. 1634'te Uylenburgh'un kuzeni Saskia ile evlendi ve 1639'da şehrin merkezinde büyük bir ev satın aldı.",
+      "depth": "Evin parası bir borçla ödendi ve bu borç ileride Rembrandt'ın iflasının başlıca nedenlerinden biri oldu. Bugün Rembrandt Evi adıyla müze olan bu binada yaklaşık 20 yıl yaşayıp çalıştı.",
+      "sources": [
+        "wiki-en",
+        "rijks-life",
+        "nga",
+        "rembrandthuis"
+      ]
+    },
+    {
+      "id": "gece-devriyesi",
+      "year": 1642,
+      "text": "Gece Devriyesi'ni bitirdi.",
+      "cause": "Amsterdam'ın silahlı yurttaşlardan oluşan bekçi bölükleri, yeni yaptırdıkları toplantı salonlarını süslemek için grup portreleri ısmarlıyordu. Kaptan Frans Banninck Cocq'un bölüğü de 1640'tan önce, Kloveniersdoelen denen salonlarının büyük ziyafet odası için Rembrandt'a bir resim ısmarladı.",
+      "consequence": "Rembrandt bölüğü sıra sıra dizilmiş durgun kişiler olarak değil, yürüyüşe geçmek üzere olan bir kalabalık olarak resmetti; yüzleri ve ayrıntıları güçlü ışık ile koyu gölgelerin karşıtlığıyla, yani [[c:chiaroscuro|chiaroscuro]] ile öne çıkardı. Resim bugün Amsterdam'daki Rijksmuseum'un en ünlü eseri sayılır. Aynı yıl, 1642'de, karısı Saskia öldü; çocuklarından yalnızca 1641'de doğan oğlu Titus bebeklik çağını atlatabilmişti.",
+      "depth": "Resmin bir adı yoktu; \"Gece Devriyesi\" adı ilk kez 1797'deki bir belgede geçer. Üzerine sürülen vernik zamanla koyulaştığı için sahne gece gibi göründü, oysa resimdeki olay gündüz geçer. 1715'te resim Amsterdam Belediye Sarayı'na taşınırken iki kapının arasına sığsın diye kenarlarından dört parça kesildi; bu parçalar hiç bulunamadı.",
+      "sources": [
+        "rijks-nightwatch",
+        "wiki-nightwatch",
+        "rijks-life",
+        "wiki-en"
+      ]
+    },
+    {
+      "id": "iflas",
+      "year": 1656,
+      "text": "Borçlarını ödeyemeyerek iflas etti.",
+      "cause": "Rembrandt ev için aldığı borcun yanında, sanat eserleri ve ilginç nesneler toplamak için de çok para harcıyordu. Saskia'nın ölümünden sonra oğlunun dadısıyla mahkemelik oldu; yeni hayat arkadaşı Hendrickje Stoffels ise 1654'te evlenmeden onunla yaşadığı için kilise tarafından suçlandı ve ayinlere katılması yasaklandı.",
+      "consequence": "Temmuz 1656'da iflasını açıkladı; koleksiyonu 1657–1658'de açık artırmada satıldı ve 1658'de evini kaybedip ailesiyle Amsterdam'ın Jordaan semtine taşındı. Son yıllarında daha kalın ve serbest fırça darbeleriyle Yahudi Gelin gibi derin duygulu resimler yaptı. 1668'de Titus öldü; Rembrandt da 4 Ekim 1669'da öldü ve Westerkerk'te kiralık bir mezara gömüldü.",
+      "depth": "Gece Devriyesi beğenilmediği için Rembrandt'ın gözden düşüp yoksullaştığı hikâyesi, örneğin 1936 tarihli Rembrandt filminde işlenmiştir; ama kaynaklar zorluklarının başlıca nedeni olarak pahalı evinden ve sanat alımlarından doğan borçları gösterir. İki yüzyıl sonra, Ekim 1885'te Amsterdam'daki müzede Yahudi Gelin'i gören [[f:van-gogh|Van Gogh]], kardeşi Theo'ya yazdığı mektupta bu tablonun ne kadar içten ve sıcak olduğunu hayranlıkla anlattı.",
+      "sources": [
+        "wiki-en",
+        "nga",
+        "rijks-life",
+        "wiki-nightwatch",
+        "vg-letter"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "leiden",
+        "nameTr": "Leiden",
+        "lat": 52.1601,
+        "lon": 4.497
+      },
+      "precision": "city",
+      "from": 1606,
+      "to": 1624,
+      "event": "15 Temmuz'da babasının değirmeninin karşısındaki evde doğdu; 1620'de Leiden Üniversitesi'ne yazdırıldı."
+    },
+    {
+      "place": {
+        "slug": "amsterdam",
+        "nameTr": "Amsterdam",
+        "lat": 52.3676,
+        "lon": 4.9041
+      },
+      "precision": "city",
+      "from": 1624,
+      "to": 1624,
+      "event": "Ressam Pieter Lastman'ın yanında altı ay çalıştı."
+    },
+    {
+      "place": {
+        "slug": "leiden",
+        "nameTr": "Leiden",
+        "lat": 52.1601,
+        "lon": 4.497
+      },
+      "precision": "city",
+      "from": 1625,
+      "to": 1631,
+      "event": "Jan Lievens'le birlikte atölye açtı, ilk gravürlerini yaptı ve öğrenci almaya başladı."
+    },
+    {
+      "place": {
+        "slug": "amsterdam",
+        "nameTr": "Amsterdam",
+        "lat": 52.3676,
+        "lon": 4.9041
+      },
+      "precision": "city",
+      "from": 1631,
+      "to": 1639,
+      "event": "Uylenburgh'un yanına yerleşti, Dr. Tulp'un Anatomi Dersi ile ünlendi ve 1634'te Saskia ile evlendi."
+    },
+    {
+      "place": {
+        "slug": "amsterdam-rembrandthuis",
+        "nameTr": "Rembrandt Evi, Amsterdam",
+        "lat": 52.3693,
+        "lon": 4.9012
+      },
+      "precision": "building",
+      "from": 1639,
+      "to": 1658,
+      "event": "Borçla aldığı bu evde Gece Devriyesi'ni yaptı; 1656'daki iflastan sonra evi satıldı."
+    },
+    {
+      "place": {
+        "slug": "amsterdam",
+        "nameTr": "Amsterdam",
+        "lat": 52.3676,
+        "lon": 4.9041
+      },
+      "precision": "city",
+      "from": 1658,
+      "to": 1669,
+      "event": "Jordaan semtinde kiralık bir evde yaşadı; 4 Ekim 1669'da öldü ve Westerkerk'e gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "van-gogh",
+      "type": "influenced",
+      "note": "Van Gogh, Ekim 1885'te Amsterdam'daki müzede Rembrandt'ın Yahudi Gelin'ini görüp kardeşi Theo'ya ondan hayranlıkla söz etti; mektuplarında Rembrandt'ı sık sık örnek gösterdi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "chiaroscuro",
+      "term": "Chiaroscuro",
+      "meaning": "Resimde güçlü ışıkla koyu gölgeyi yan yana koyarak biçimlere hacim ve sahneye dram katma tekniği; Türkçede \"ışık-gölge\" de denir.",
+      "root": {
+        "letters": "chiaro + scuro",
+        "language": "İtalyanca",
+        "meaning": "açık, aydınlık + koyu, karanlık"
+      },
+      "related": [
+        {
+          "term": "klarnet",
+          "meaning": "Latince clarus \"parlak, açık\" kökünden gelen İtalyanca clarino'dan; parlak sesli çalgı"
+        },
+        {
+          "term": "camera obscura",
+          "meaning": "Latince \"karanlık oda\"; fotoğraf makinesinin atası"
+        },
+        {
+          "term": "obskürantizm",
+          "meaning": "bilgiyi ve aydınlanmayı engelleme; bilgi düşmanlığı"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rijks-life",
+      "title": "10 things about the life of Rembrandt",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-life-rembrandt"
+    },
+    {
+      "id": "rijks-nightwatch",
+      "title": "10 things about Rembrandt's Night Watch",
+      "publisher": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/stories/10-things/story/10-things-about-rembrandt-s-night-watch"
+    },
+    {
+      "id": "nga",
+      "title": "Rembrandt van Rijn",
+      "publisher": "National Gallery of Art",
+      "url": "https://www.nga.gov/artists/1822-rembrandt-van-rijn.html"
+    },
+    {
+      "id": "rembrandthuis",
+      "title": "Houses where Rembrandt lived",
+      "publisher": "Museum Het Rembrandthuis",
+      "url": "https://archief.rembrandthuis.nl/en/?p=8316"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Rembrandt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rembrandt",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-nightwatch",
+      "title": "The Night Watch",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Night_Watch",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "vg-letter",
+      "title": "Vincent van Gogh'un Theo van Gogh'a mektubu, Nuenen, 10 ya da 11 Ekim 1885 (Van Gogh Letters no. 534)",
+      "publisher": "WebExhibits, Van Gogh's Letters",
+      "url": "https://www.webexhibits.org/vangogh/letter/15/426.htm"
+    }
+  ],
+  "portrait": {
+    "file": "Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "title": "Rembrandt'ın yağlı boya otoportresi (Ulusal Sanat Galerisi, Washington)",
+    "author": "Rembrandt van Rijn",
+    "created": "1659",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.54,
+      "y": 0.28,
+      "size": 0.55
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

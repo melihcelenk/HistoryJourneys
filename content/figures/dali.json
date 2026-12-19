@@ -1,0 +1,245 @@
+{
+  "slug": "dali",
+  "nameTr": "Salvador Dalí",
+  "nameEn": "Salvador Dalí",
+  "wikiTitleTr": "Salvador Dalí",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Heykeltıraş"
+  ],
+  "birth": {
+    "year": 1904,
+    "place": "Figueres (İspanya)"
+  },
+  "death": {
+    "year": 1989,
+    "place": "Figueres (İspanya)"
+  },
+  "summary": [
+    "Salvador Dalí, 1904'te İspanya'nın Katalonya bölgesindeki Figueres kasabasında doğan ve 1989'da yine orada ölen İspanyol ressamdır.",
+    "1931'de yaptığı, peynir gibi eriyen saatleriyle ünlü Belleğin Azmi, yalnızca 24 × 33 santimetre olmasına rağmen gerçeküstücülüğün en tanınan imgelerinden biri oldu.",
+    "Kendi tasarladığı Figueres'teki Tiyatro-Müze'nin sahnesinin altına gömülen Dalí, düşlerden çıkmış gibi görünen resimleriyle gerçeküstücülüğü sanat çevrelerinin dışında da herkesin tanıdığı bir akım yaptı."
+  ],
+  "actions": [
+    {
+      "id": "picasso-ziyareti",
+      "year": 1926,
+      "text": "İlk Paris yolculuğunda Picasso ile tanıştı.",
+      "cause": "Dalí 1922'de Madrid'e gidip San Fernando Güzel Sanatlar Akademisi'nde okumaya başladı; kaldığı öğrenci yurdu Residencia de Estudiantes'te şair Federico García Lorca ve sinemacı Luis Buñuel ile dost oldu. Daha öğrenciyken [[f:picasso|Pablo Picasso]]'nun 1924–1925'te yaptığı kübist natürmortları örnek alıyordu.",
+      "consequence": "Nisan 1926'da ilk kez Paris'e gitti ve ressam Manuel Ángeles Ortiz aracılığıyla çok hayran olduğu Picasso ile tanıştı; bugün Madrid'deki Reina Sofía Müzesi'nde bulunan İki Figür adlı natürmortu bu karşılaşmanın izlerini taşır. Aynı yıl akademiden ayrıldı. 1929'da Buñuel ile birlikte Endülüs Köpeği filminin senaryosunu yazdı ve Paris'teki [[c:gercekustuculuk|gerçeküstücü]] gruba katıldı.",
+      "depth": "Kaynaklar bazı tarihlerde ayrışır: Guggenheim Venedik Müzesi Dalí'nin akademiye 1921'de girdiğini ve Picasso ile 1927'de tanıştığını yazar; Reina Sofía Müzesi ve Thyssen Müzesi ise 1922 ile Nisan 1926'yı verir. Thyssen Müzesi'ne göre Dalí 1926'da akademiden atıldı; İngilizce Vikipedi ise final sınavlarından hemen önce ayrıldığını yazar. İki ressamın ilişkisi sonradan bozuldu: Picasso hayatının geri kalanında Dalí'nin adını anmayı ve varlığını kabul etmeyi reddetti.",
+      "sources": [
+        "wiki",
+        "reina",
+        "thyssen",
+        "guggenheim"
+      ]
+    },
+    {
+      "id": "bellegin-azmi",
+      "year": 1931,
+      "text": "Belleğin Azmi'ni yaptı.",
+      "cause": "Ağustos 1929'da Dalí'nin davetiyle Cadaqués'e Belçikalı ressam [[f:magritte|René Magritte]] geldi, şair Paul Éluard da uğradı; Dalí o ay Éluard'ın eşi Gala ile tanıştı ve Gala ömür boyu onun eşi ve ilham kaynağı oldu. 28 Aralık 1929'da babası onu evden kovdu. Dalí 1930 yazında Gala ile birlikte Cadaqués yakınlarındaki Portlligat koyunda bir balıkçı kulübesi kiraladı; sonra burayı satın alıp yıllar içinde büyüttü.",
+      "consequence": "Ağustos 1931'de bitirdiği Belleğin Azmi'nde, uzakta Katalonya kıyısının altın rengi kayalıkları önünde aşırı olgunlaşmış peynir gibi yumuşayıp sarkan cep saatleri resmetti; Dalí bunlara \"zamanın camembert'i\" dedi. Yalnızca 24 × 33 santimetrelik tablo 1934'te New York'taki Modern Sanat Müzesi'nin koleksiyonuna girdi. Dalí aynı yıl, 30 Ocak 1934'te Gala ile Paris'te evlendi.",
+      "depth": "Dalí'nin gerçeküstücülerle birlikteliği uzun sürmedi. Thyssen Müzesi grubun onu 1934'te dışladığını yazar; İngilizce Vikipedi'ye göre ise grubun lideri André Breton, Dalí'nin Franco'nun zaferinden sonra Katolikliği ve Falanj'ı övmesi üzerine onun gruptan atıldığını Mayıs 1939'da Minotaure dergisinde duyurdu. Bir müze kataloğundaki makaleye göre Dalí, kendi üslubunu ararken Magritte'in resimlerinden de etkilenmiş ve Endülüs Köpeği'nde onun imgelerini kullanmıştı.",
+      "sources": [
+        "wiki",
+        "moma",
+        "fabb",
+        "thyssen",
+        "johnson"
+      ]
+    },
+    {
+      "id": "tiyatro-muze",
+      "year": 1974,
+      "text": "Figueres'te Dalí Tiyatro-Müzesi'ni açtı.",
+      "cause": "İkinci Dünya Savaşı sırasında Dalí ve Gala, Ağustos 1940'ta Lizbon'dan New York'a gitti ve sekiz yıl ABD'de, New York ile Kaliforniya'daki Monterey Yarımadası arasında yaşadı. 1948'de İspanya'ya, Portlligat'taki evine döndü. Dalí ilk kez 1918'de Figueres'teki Belediye Tiyatrosu'nda sergi açmıştı.",
+      "consequence": "Dalí 1960'tan başlayarak bu tiyatronun yerinde kendi müzesini kurdu; Dalí Tiyatro-Müzesi 1974'te açıldı ve Dalí 1980'lerin ortasına kadar ona eklemeler yaptı. 10 Haziran 1982'de Gala ölünce, onun için satın aldığı Púbol Şatosu'na taşındı; 1984'te yatak odasında çıkan yangında ağır yanınca müzenin yanındaki Galatea Kulesi'ne yerleşti. 23 Ocak 1989'da Figueres'te öldü ve müzenin sahnesinin altındaki mahzene gömüldü.",
+      "depth": "Púbol Şatosu'nun satın alındığı yıl kaynaklarda 1968 ya da 1969 olarak geçer; Gala şatoda 1971'den sonra yazları kalıyordu ve öldükten sonra şatonun mahzenine gömüldü. 1984'teki yangının nedeni de tartışmalıdır: iki soruşturma bir elektrik arızası bulup ihmal olmadığına karar verdi, ama bazı yazarlar bir intihar girişiminden ya da bakıcıların ihmalinden söz eder.",
+      "sources": [
+        "wiki",
+        "thyssen",
+        "guggenheim",
+        "wiki-pubol"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "figueres",
+        "nameTr": "Figueres",
+        "lat": 42.2672,
+        "lon": 2.9612
+      },
+      "precision": "city",
+      "from": 1904,
+      "to": 1922,
+      "event": "11 Mayıs 1904'te Figueres'te doğdu; 1918'de ilk sergisini şehrin Belediye Tiyatrosu'nda açtı."
+    },
+    {
+      "place": {
+        "slug": "madrid",
+        "nameTr": "Madrid",
+        "lat": 40.4168,
+        "lon": -3.7038
+      },
+      "precision": "city",
+      "from": 1922,
+      "to": 1926,
+      "event": "San Fernando Güzel Sanatlar Akademisi'nde okudu, Lorca ve Buñuel ile dost oldu; 1926'da akademiden ayrıldı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1926,
+      "to": 1926,
+      "event": "Nisan 1926'daki ilk Paris yolculuğunda Picasso ile tanıştı."
+    },
+    {
+      "place": {
+        "slug": "cadaques",
+        "nameTr": "Cadaqués",
+        "lat": 42.2888,
+        "lon": 3.277
+      },
+      "precision": "city",
+      "from": 1929,
+      "to": 1940,
+      "event": "Ağustos 1929'da Magritte'i ve Éluard'ı ağırladı, Gala ile tanıştı; 1930'da yakındaki Portlligat koyunda bir balıkçı kulübesi kiraladı ve Paris ile burası arasında yaşadı."
+    },
+    {
+      "place": {
+        "slug": "new-york",
+        "nameTr": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "precision": "city",
+      "from": 1940,
+      "to": 1948,
+      "event": "Gala ile sekiz yıl ABD'de, New York ile Kaliforniya'daki Monterey arasında yaşadı."
+    },
+    {
+      "place": {
+        "slug": "portlligat",
+        "nameTr": "Portlligat (Cadaqués)",
+        "lat": 42.293,
+        "lon": 3.285
+      },
+      "precision": "building",
+      "from": 1948,
+      "to": 1982,
+      "event": "Savaştan sonra döndüğü Portlligat'taki evinde yaşadı; 1974'te Figueres'teki Tiyatro-Müzesi'ni açtı."
+    },
+    {
+      "place": {
+        "slug": "pubol",
+        "nameTr": "Púbol Şatosu",
+        "lat": 42.0146,
+        "lon": 2.9833
+      },
+      "precision": "building",
+      "from": 1982,
+      "to": 1984,
+      "event": "Gala ölünce, onun için aldığı şatoya taşındı; 1984'te yatak odasında çıkan yangında ağır yandı."
+    },
+    {
+      "place": {
+        "slug": "figueres",
+        "nameTr": "Figueres",
+        "lat": 42.2672,
+        "lon": 2.9612
+      },
+      "precision": "building",
+      "from": 1984,
+      "to": 1989,
+      "event": "Tiyatro-Müze'nin yanındaki Galatea Kulesi'ne yerleşti; 23 Ocak 1989'da öldü ve müzenin sahnesinin altına gömüldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Salvador Dalí",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "thyssen",
+      "title": "Salvador Dalí",
+      "publisher": "Museo Nacional Thyssen-Bornemisza",
+      "url": "https://www.museothyssen.org/en/node/14486"
+    },
+    {
+      "id": "guggenheim",
+      "title": "Salvador Dalí",
+      "publisher": "Peggy Guggenheim Collection",
+      "url": "https://www.guggenheim-venice.it/en/art/artists/salvador-dali/"
+    },
+    {
+      "id": "reina",
+      "title": "Salvador Dalí, Dues figures (Two Figures)",
+      "publisher": "Museo Nacional Centro de Arte Reina Sofía",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/dues-figures-two-figures"
+    },
+    {
+      "id": "moma",
+      "title": "Salvador Dalí, The Persistence of Memory (1931)",
+      "publisher": "The Museum of Modern Art",
+      "url": "https://www.moma.org/collection/works/79018"
+    },
+    {
+      "id": "fabb",
+      "title": "Dalí & Magritte: Two surrealist icons in dialogue",
+      "publisher": "Musées royaux des Beaux-Arts de Belgique",
+      "url": "https://fine-arts-museum.be/en/exhibitions/dali-magritte"
+    },
+    {
+      "id": "johnson",
+      "title": "Influence, Dialog, Rivalry (Danielle M. Johnson, Dalí & Magritte kataloğu, 2019)",
+      "publisher": "Academia.edu",
+      "url": "https://www.academia.edu/41523366/Influence_Dialog_Rivalry"
+    },
+    {
+      "id": "wiki-pubol",
+      "title": "Castle of Púbol",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Castle_of_P%C3%BAbol",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Salvador Dalí 1939.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salvador_Dalí_1939.jpg",
+    "title": "Carl Van Vechten'in portre fotoğrafı (Kongre Kütüphanesi)",
+    "author": "Carl Van Vechten",
+    "created": "1939",
+    "license": "Public domain",
+    "representative": false,
+    "licenseDoubt": {
+      "reason": "Commons fotoğrafı Kongre Kütüphanesi'nin Van Vechten koleksiyonundan kamu malı işaretliyor (PD Van Vechten). Bu işaret ABD hukukuna dayanıyor; Van Vechten 1964'te öldüğü için ABD dışında, örneğin Türkiye'de ve AB'de süre 2034'e kadar sürebilir.",
+      "noted": "2026-12-19"
+    },
+    "crop": {
+      "x": 0.6,
+      "y": 0.43,
+      "size": 0.68
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

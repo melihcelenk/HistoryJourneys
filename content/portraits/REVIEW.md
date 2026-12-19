@@ -21,6 +21,9 @@ Which pictures of the figures are used, which are not, and why. The rule is in
 - **Added 2026-12-19 (later):** Ibn Sina, al-Ghazali, Ibn Rushd, Erasmus, Machiavelli, Copernicus and Galileo. Six
   have a portrait; for the medieval thinkers they are later European likenesses, marked representative. Al-Ghazali has
   none: every picture of him on Commons is a modern imagining.
+- **Added 2026-12-19 (painters):** Botticelli, Leonardo, Michelangelo, Rembrandt, Monet, Van Gogh, Munch, Osman Hamdi Bey,
+  Abdülmecid Efendi, Picasso, Magritte, Dalí and Kahlo all have a portrait. Those of Picasso, Magritte and Dalí carry a
+  licence doubt (R27): their marks rest on an anonymous-author term, a museum's CC0 and US law.
 - **Second look:** The first review asked that the date or the author of every work be documented on its file page,
   and accepted 28. That left out Atatürk and nine sultans whose pictures are plainly old works. The rule was widened
   (R21) and 13 more pictures were accepted; for Mehmed II the picture was replaced by the one the owner pointed at.
@@ -129,6 +132,19 @@ None of these names both a date and an author on its file page; each was looked 
 | machiavelli | Portrait by Santi di Tito, second half of the 16th century (Palazzo Vecchio) | Painter died in 1603 | Public domain | yes |
 | kopernik | Portrait, about 1580, author unknown (Toruń Town Hall) | Painting of an earlier age | Public domain | yes |
 | galileo | Portrait by Justus Sustermans, 1636–1640 (National Maritime Museum) | Painter died in 1681 | Public domain | no |
+| botticelli | Presumed self-portrait, detail of the Adoration of the Magi (Uffizi), about 1475 | Painting of his own lifetime | Public domain | no |
+| leonardo-da-vinci | Red chalk portrait attributed to Francesco Melzi, about 1515–1517 | Drawing of his own lifetime | Public domain | no |
+| michelangelo | Portrait attributed to Daniele da Volterra, 1545, detail (Metropolitan Museum of Art) | Dated 1545 | Public domain | no |
+| rembrandt | Self-portrait, 1659 (National Gallery of Art, Washington) | Dated 1659 | Public domain | no |
+| monet | Photograph by Nadar, 1899 | Dated 1899 | Public domain | no |
+| van-gogh | Self-portrait, 1887 (Art Institute of Chicago) | Dated 1887 | Public domain | no |
+| munch | Self-Portrait with Cigarette, 1895 (Nasjonalmuseet, Oslo) | Dated 1895; painter died in 1944 | Public domain | no |
+| osman-hamdi-bey | Photograph, 1909, author unknown (SALT Research) | Photograph dated more than 70 years ago | Public domain | no |
+| abdulmecid-efendi | Photograph by Jean Pascal Sébah, 1923 (Library of Congress) | Photographer died in 1947 | Public domain | no |
+| kahlo | Photograph by Toni Frissell, 1937 (Library of Congress; dedicated to the public by the photographer) | Figure died more than 70 years ago; photograph from life | Public domain | no |
+| picasso | Photograph, 1908, author unknown (Musée Picasso archive via RMN); marked with a licence doubt | Photograph dated more than 70 years ago | Public domain | no |
+| magritte | Photograph, 1961, author unknown (Paris Musées); marked with a licence doubt | Fails R21; accepted under R27 | CC0 | no |
+| dali | Photograph by Carl Van Vechten, 1939 (Library of Congress); marked with a licence doubt | Public domain in the US only; accepted under R27 | Public domain | no |
 
 ## Not accepted
 

@@ -1,0 +1,280 @@
+{
+  "slug": "picasso",
+  "nameTr": "Pablo Picasso",
+  "nameEn": "Pablo Picasso",
+  "wikiTitleTr": "Pablo Picasso",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Heykeltıraş",
+    "Seramik sanatçısı"
+  ],
+  "birth": {
+    "year": 1881,
+    "place": "Málaga (İspanya)"
+  },
+  "death": {
+    "year": 1973,
+    "place": "Mougins (Fransa)"
+  },
+  "summary": [
+    "Pablo Picasso, 1881'de İspanya'nın Málaga şehrinde doğan, hayatının büyük kısmını Fransa'da geçiren ve 20. yüzyılın en etkili sanatçılarından sayılan ressam ve heykeltıraştır.",
+    "1937'de bir Bask kasabasının bombalanmasına tepki olarak yaptığı 7,8 metre genişliğindeki Guernica, savaşın yıkımını anlatan en ünlü resimlerden biri oldu.",
+    "Georges Braque ile birlikte geliştirdiği kübizm, nesneleri tek bir bakış açısından değil parçalara ayırarak gösteren yeni bir resim dili kurdu ve modern sanatın yolunu açtı."
+  ],
+  "actions": [
+    {
+      "id": "avignonlu-kizlar",
+      "year": 1907,
+      "text": "Avignonlu Kızlar'ı yaptı ve Braque ile birlikte kübizmi geliştirdi.",
+      "cause": "Picasso'nun ailesi 1891'de A Coruña'ya, 1895'te Barselona'ya taşınmıştı; resim öğretmeni olan babası onu 13 yaşında Barselona'daki güzel sanatlar okulunun ileri sınıfına soktu. Picasso 1904'te Paris'e yerleşip Montmartre'daki Bateau-Lavoir atölye binasına taşındı; önce Mavi, sonra Pembe Dönem denen resimlerini yaptı. 1907'de İber heykellerinden ve Paris'teki Trocadéro Sarayı'nda gördüğü Afrika eserlerinden etkilendi.",
+      "consequence": "1907'de yaptığı Avignonlu Kızlar'daki köşeli, maskeye benzeyen yüzler, tabloyu görenlerin neredeyse hepsini şaşırttı ve tiksindirdi; Picasso onu ancak 1916'da sergiledi. 1908'den sonra Fransız ressam Georges Braque ile birlikte, nesneleri geometrik parçalara ayırıp aynı anda birkaç yönden gösteren [[c:kubizm|kübizmi]] geliştirdi; ilk kübist kolajı da Mayıs 1912'de o yaptı. Nisan 1926'da Paris'e gelip onunla tanışan genç [[f:dali|Salvador Dalí]]'nin o yıllardaki resimleri de bu yeni dilin izlerini taşıyordu.",
+      "depth": "Avignonlu Kızlar çoğu zaman kübizmin başlangıcı sayılır, ama sanat tarihçisi Douglas Cooper onu kübizme doğru atılmış büyük bir ilk adım, ama henüz kübist olmayan bir resim olarak görür; bazı tarihçiler bu başlangıç anlatısını fazla basit bulur. Kübizm tek bir kişinin buluşu da değildir: kâğıt yapıştırma tekniğini ve karton heykelleri Braque, Picasso'dan önce denemişti.",
+      "sources": [
+        "wiki",
+        "wiki-cubism",
+        "mnpp",
+        "frist",
+        "reina-dali"
+      ]
+    },
+    {
+      "id": "guernica",
+      "year": 1937,
+      "text": "Guernica'yı yaptı.",
+      "cause": "İspanya'da 1936'da iç savaş başlamıştı. Cumhuriyetçi İspanya hükûmeti Ocak 1937'de Picasso'dan, o yıl Paris'te açılacak Uluslararası Sergi'deki İspanya Pavyonu için bir eser istedi. 26 Nisan 1937'de Alman ve İtalyan savaş uçakları Bask bölgesindeki Guernica kasabasını bombaladı; yıkımın fotoğrafları Paris gazetelerinde yayımlandı.",
+      "consequence": "Picasso, Paris'te Grands-Augustins Sokağı'ndaki yeni atölyesinde yaklaşık 35 günde, 4 Haziran 1937'de bitirdiği 3,5 × 7,8 metrelik tabloyu siyah, beyaz ve gri tonlarla boyadı. Tablo Temmuz 1937'de İspanya Pavyonu'nda sergilendi, ardından savaş mağdurlarına para toplamak için İskandinavya, İngiltere ve ABD'yi dolaştı. Picasso, İspanya'da demokrasi kurulmadan oraya gönderilmemesini istedi; tablo 1981'e kadar New York'taki Modern Sanat Müzesi'nin korumasında kaldı ve 1992'den beri Madrid'deki Reina Sofía Müzesi'nde.",
+      "depth": "Picasso tablodaki simgelerin ne anlama geldiğini açıklamadı; simgeleri tanımlamanın ressamın işi olmadığını söyledi. O dönemki sevgilisi fotoğrafçı Dora Maar resmin yapılışını adım adım fotoğrafladı; bu siyah-beyaz fotoğrafların tablonun renksizliğini etkilemiş olabileceği düşünülür. Alman işgali sırasında Paris'te kalan Picasso'ya, anlatılana göre bir Alman subayı Guernica'nın fotoğrafını gösterip \"Bunu siz mi yaptınız?\" diye sorunca \"Hayır, siz yaptınız\" diye cevap verdi.",
+      "sources": [
+        "wiki",
+        "wiki-guernica",
+        "reina-guernica",
+        "mnpp"
+      ]
+    },
+    {
+      "id": "baris-guvercini",
+      "year": 1949,
+      "text": "Paris Barış Kongresi'nin afişine seçilen güvercin resmini yaptı.",
+      "cause": "Picasso İkinci Dünya Savaşı boyunca Alman işgali altındaki Paris'te kaldı ve Gestapo'nun sık sık tacizine uğradı; 1944'te Fransız Komünist Partisi'ne girdi. Savaştan sonra Akdeniz kıyısına yöneldi: 1946'da Antibes'taki Grimaldi Şatosu'nda geçici bir atölye kurdu, 1948'de çömlekçiliğiyle tanınan Vallauris kasabasına yerleşti ve oradaki Madoura atölyesinde seramik yapmaya başladı.",
+      "consequence": "Picasso 9 Ocak 1949'da Paris'te, dostu ressam Henri Matisse'in ona hediye ettiği bir güvercini taş baskı (litografi) olarak çizdi. Şair Louis Aragon bu resmi, 20 Nisan 1949'da açılan Paris Barış Kongresi'nin afişi için seçti. Kongreden bir gün önce doğan kızına da İspanyolcada güvercin anlamına gelen Paloma adını verdi.",
+      "depth": "Picasso 1955'te Cannes'daki La Californie villasına, 1961'de Mougins'teki Notre-Dame-de-Vie çiftlik evine taşındı ve 8 Nisan 1973'te orada öldü. 1958'de satın aldığı, Aix-en-Provence yakınlarındaki Vauvenargues Şatosu'nun bahçesine gömüldü. Ölümünde elinde 1.885 tablo, 1.228 heykel ve 3.222 seramik dâhil 45.000'den fazla satılmamış eser vardı.",
+      "sources": [
+        "wiki",
+        "wiki-dove",
+        "mnpp",
+        "frist"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "malaga",
+        "nameTr": "Málaga",
+        "lat": 36.7213,
+        "lon": -4.4214
+      },
+      "precision": "city",
+      "from": 1881,
+      "to": 1891,
+      "event": "25 Ekim 1881'de Málaga'da, resim öğretmeni bir babanın oğlu olarak doğdu."
+    },
+    {
+      "place": {
+        "slug": "a-coruna",
+        "nameTr": "A Coruña",
+        "lat": 43.3623,
+        "lon": -8.4115
+      },
+      "precision": "city",
+      "from": 1891,
+      "to": 1895,
+      "event": "Babası buradaki güzel sanatlar okulunda öğretmen olunca ailesiyle birlikte yaklaşık dört yıl burada yaşadı."
+    },
+    {
+      "place": {
+        "slug": "barselona",
+        "nameTr": "Barselona",
+        "historicName": "Barcelona",
+        "lat": 41.3874,
+        "lon": 2.1686
+      },
+      "precision": "city",
+      "from": 1895,
+      "to": 1904,
+      "event": "Güzel sanatlar okulunda okudu; 1897'de bir süre Madrid'deki San Fernando Akademisi'ne gitti, 1900'den sonra Paris'e gidip geldi ve Mavi Dönem resimlerini yaptı."
+    },
+    {
+      "place": {
+        "slug": "paris-montmartre",
+        "nameTr": "Montmartre, Paris",
+        "lat": 48.8867,
+        "lon": 2.3431
+      },
+      "precision": "district",
+      "from": 1904,
+      "to": 1909,
+      "event": "Bateau-Lavoir atölye binasına yerleşti; Avignonlu Kızlar'ı yaptı ve Braque ile kübizmi geliştirmeye başladı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1909,
+      "to": 1946,
+      "event": "1937'de Grands-Augustins Sokağı'ndaki atölyesinde Guernica'yı yaptı; Alman işgali boyunca şehirde kaldı."
+    },
+    {
+      "place": {
+        "slug": "antibes",
+        "nameTr": "Antibes",
+        "lat": 43.5804,
+        "lon": 7.1251
+      },
+      "precision": "city",
+      "from": 1946,
+      "to": 1946,
+      "event": "Françoise Gilot ile Akdeniz kıyısına yerleşti ve Grimaldi Şatosu'nda geçici bir atölye kurdu."
+    },
+    {
+      "place": {
+        "slug": "vallauris",
+        "nameTr": "Vallauris",
+        "lat": 43.578,
+        "lon": 7.054
+      },
+      "precision": "city",
+      "from": 1948,
+      "to": 1955,
+      "event": "La Galloise villasına yerleşti, Madoura atölyesinde seramik yaptı; 1952'de Jacqueline Roque ile burada tanıştı."
+    },
+    {
+      "place": {
+        "slug": "mougins",
+        "nameTr": "Mougins",
+        "lat": 43.6,
+        "lon": 6.995
+      },
+      "precision": "city",
+      "from": 1961,
+      "to": 1973,
+      "event": "Eşi Jacqueline ile Notre-Dame-de-Vie çiftlik evinde yaşadı ve 8 Nisan 1973'te burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "dali",
+      "type": "influenced",
+      "note": "Dalí, Nisan 1926'daki ilk Paris yolculuğunda çok hayran olduğu Picasso ile tanıştı; Reina Sofía Müzesi'ne göre Picasso'nun 1924–1925 tarihli kübist natürmortları, Dalí'nin o yıllardaki resimlerinin açık bir örneğiydi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "kubizm",
+      "term": "Kübizm",
+      "meaning": "20. yüzyılın başında Picasso ve Georges Braque'ın geliştirdiği, nesneleri geometrik parçalara bölüp aynı anda birkaç açıdan gösteren resim akımı. Adı, Fransız eleştirmen Louis Vauxcelles'in 1908'de Braque'ın biçimleri \"küplere\" indirgediğini yazmasından gelir; terim 1911'den sonra yaygınlaştı.",
+      "root": {
+        "letters": "kybos",
+        "language": "Yunanca",
+        "meaning": "zar, küp"
+      },
+      "related": [
+        {
+          "term": "küp",
+          "meaning": "altı kare yüzlü cisim (Latince cubus, Yunanca kybos)"
+        },
+        {
+          "term": "kübik",
+          "meaning": "küp biçiminde; kübik metre: bir metre küplük hacim"
+        },
+        {
+          "term": "kübist",
+          "meaning": "kübizm akımıyla resim yapan sanatçı"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Pablo Picasso",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mnpp",
+      "title": "Pablo Picasso: biographical timeline",
+      "publisher": "Musée national Picasso-Paris",
+      "url": "https://museepicassoparis.fr/en/node/160"
+    },
+    {
+      "id": "frist",
+      "title": "Picasso Chronology",
+      "publisher": "Frist Art Museum",
+      "url": "https://fristartmuseum.org/picasso-chronology/"
+    },
+    {
+      "id": "wiki-cubism",
+      "title": "Cubism",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cubism",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-guernica",
+      "title": "Guernica (Picasso)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "reina-guernica",
+      "title": "Guernica",
+      "publisher": "Museo Nacional Centro de Arte Reina Sofía",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/guernica-0"
+    },
+    {
+      "id": "wiki-dove",
+      "title": "Dove (Picasso)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dove_(Picasso)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "reina-dali",
+      "title": "Salvador Dalí, Dues figures (Two Figures)",
+      "publisher": "Museo Nacional Centro de Arte Reina Sofía",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/dues-figures-two-figures"
+    }
+  ],
+  "portrait": {
+    "file": "Portrait de Picasso, 1908.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Picasso,_1908.jpg",
+    "title": "Pablo Picasso'nun portre fotoğrafı",
+    "author": "Bilinmiyor",
+    "created": "1908",
+    "license": "Public domain",
+    "representative": false,
+    "licenseDoubt": {
+      "reason": "Commons fotoğrafı fotoğrafçısı bilinmeyen 1908 tarihli bir eser olarak kamu malı işaretliyor (PD-anon-70-EU). Fotoğraf Picasso Müzesi arşivinden geliyor ve RMN-Grand Palais reprodüksiyon üzerinde hak iddia ediyor; fotoğraf ilk kez çok sonra yayımlandıysa ya da fotoğrafçısı sonradan belirlendiyse süre farklı hesaplanabilir.",
+      "noted": "2026-12-19"
+    },
+    "crop": {
+      "x": 0.52,
+      "y": 0.31,
+      "size": 0.5
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

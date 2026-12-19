@@ -45,6 +45,7 @@
 | 17 | Antik filozoflar ve milattan önceki yıllar | 🟢 Tamamlandı | 100% | `PHASE17.md` |
 | 18 | Besteciler: dönemlerine göre 22 besteci | 🟢 Tamamlandı | 100% | `PHASE18.md` |
 | 19 | İslam düşünürleri, Rönesans ve Bilim Devrimi | 🟢 Tamamlandı | 100% | `PHASE19.md` |
+| 20 | Ressamlar: Botticelli'den Kahlo'ya 13 ressam | 🟢 Tamamlandı | 100% | `PHASE20.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -321,3 +322,10 @@ eklenir. Aralarındaki hoca, etki ve hizmet bağları onları birbirine ve Osman
 
 İbn Sînâ, Gazzâlî, İbn Rüşd, Erasmus, Machiavelli, Kopernik ve Galileo iki yeni hatta eklenir; Aristoteles, Seneca,
 Pisagor, Fatih ve İbrahim Müteferrika'ya bağlanırlar.
+
+### 🟢 Faz 20 — Ressamlar
+
+**Durum:** 🟢 Tamamlandı · **Tamamlanma:** 100% · **Ayrıntı:** [`PHASE20.md`](PHASE20.md)
+
+Botticelli, Leonardo, Michelangelo, Rembrandt, Monet, Van Gogh, Munch, Osman Hamdi Bey, Abdülmecid Efendi, Picasso,
+Magritte, Dalí ve Kahlo beş yeni hatta eklenir.

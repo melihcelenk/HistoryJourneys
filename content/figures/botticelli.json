@@ -1,0 +1,203 @@
+{
+  "slug": "botticelli",
+  "nameTr": "Sandro Botticelli",
+  "nameEn": "Sandro Botticelli",
+  "wikiTitleTr": "Sandro Botticelli",
+  "kind": "artist",
+  "roles": [
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1445,
+    "place": "Floransa"
+  },
+  "death": {
+    "year": 1510,
+    "place": "Floransa"
+  },
+  "summary": [
+    "Sandro Botticelli, 1445 dolaylarında Floransa'da doğan ve 1510'da yine orada ölen, Erken Rönesans'ın en tanınmış İtalyan ressamlarından biridir.",
+    "1481–1482'de Papa IV. Sixtus'un çağrısıyla Roma'ya gidip Vatikan'daki Sistina Şapeli'nin duvarlarına üç büyük sahne boyadı.",
+    "1485 dolaylarında yaptığı Venüs'ün Doğuşu, Antik Yunan tanrıçasını dev bir tuvalde canlandırarak Rönesans'ın antik mitolojiye dönüşünün simgesi oldu."
+  ],
+  "actions": [
+    {
+      "id": "sistina-duvarlari",
+      "year": 1481,
+      "text": "Roma'da Sistina Şapeli'nin duvarlarına üç büyük sahne boyadı.",
+      "cause": "1478'de Floransa'yı yöneten Medici ailesine karşı düzenlenen Pazzi komplosuna Papa IV. Sixtus'un da karıştığı ortaya çıkmış, Floransa ile papalık arasında Pazzi Savaşı denen bir çatışma çıkmıştı. Savaş bitince papa, Vatikan'da yeni yaptırdığı şapeli süslemek için Floransalı ve Umbriyalı ressamları Roma'ya çağırdı. Floransalı ressamların gönderilmesinin, Lorenzo de' Medici ile papalık arasındaki barışın bir parçası olduğu düşünülür.",
+      "consequence": "Botticelli yaklaşık Temmuz 1481'den en geç Mayıs 1482'ye kadar Roma'da kaldı. Şapelin duvarlarındaki 14 büyük sahneden üçünü, İsa'nın Sınanması'nı, Musa'nın Gençliği'ni ve Korah'ın Oğullarının Cezalandırılması'nı, ayrıca birkaç papa portresini [[c:fresk|fresk]] tekniğiyle boyadı. Botticelli'nin şapelin üst kısmına yaptığı resimlerin yerinde bugün, 1508'de işe başlayan [[f:michelangelo|Michelangelo]]'nun tavan resimleri bulunuyor.",
+      "depth": "Sistina duvarları tek bir ressamın değil, bir ekibin işidir: papanın ilk görevlendirdiği ressam Perugino'ydu ve işin başında da o olabilir. Botticelli'nin doğum yılı da kesin değildir: babasının vergi beyannameleri 1444–1446 arasını gösterir, kaynaklarda 1444'ten 1447'ye kadar farklı yıllar geçer.",
+      "sources": [
+        "wiki",
+        "whe"
+      ]
+    },
+    {
+      "id": "venusun-dogusu",
+      "year": 1485,
+      "text": "Venüs'ün Doğuşu'nu yaptı.",
+      "cause": "Floransa'da Medici ailesinin çevresindeki şair ve düşünürler, Antik Yunan ve Roma'nın edebiyatını ve mitolojisini yeniden canlandırıyordu. Botticelli 1482 dolaylarında Medici ailesinden Lorenzo di Pierfrancesco'nun Floransa'daki evi için Bahar (Primavera) tablosunu yapmıştı. Medici çevresinin şairi Agnolo Poliziano'nun dizeleri, tanrıça Venüs'ün denizden doğuşu konusuna ilham vermiş olabilir.",
+      "consequence": "Botticelli 1485 dolaylarında, deniz köpüğünden doğan Venüs'ün rüzgârlarla Kıbrıs kıyısına sürüklendiği anı yaklaşık 1,7 × 2,8 metrelik bir tuvale [[c:tempera|tempera]] boyayla resmetti. Tabloyu 1550'de Vasari, Medici ailesinin Castello'daki villasında gördü; 1815'ten beri Floransa'daki Uffizi Galerisi'nde sergileniyor. 19. yüzyılın sonunda İngiliz Prerafaelit ressamlar Botticelli'yi yeniden keşfetti; 1926'da genç [[f:kahlo|Frida Kahlo]] bile ilk büyük otoportresini sevgilisine \"senin Botticelli'n\" diye armağan edecekti.",
+      "depth": "Tabloyu kimin ısmarladığı bilinmez: Uffizi'ye göre bir Medici olması çok muhtemeldir, ama 1550'den önce tablodan söz eden yazılı bir kayıt yoktur. Venüs'ün modelinin, Floransa'nın güzelliğiyle ünlü Simonetta Vespucci olduğu da sık anlatılır; tarihçiler bu bağlantıyı pek olası bulmaz.",
+      "sources": [
+        "wiki",
+        "uffizi",
+        "whe",
+        "wiki-kahlo"
+      ]
+    },
+    {
+      "id": "davut-kurulu",
+      "year": 1504,
+      "text": "Michelangelo'nun Davut heykelinin yerini seçen kurulda yer aldı.",
+      "cause": "1490'larda Dominiken vaiz Girolamo Savonarola, Floransalıların lüks düşkünlüğünü ve ahlakını sert bir dille eleştiriyordu; 1498'de idam edildi. Botticelli bu yıllarda dinî resimlere yöneldi ve Dante'nin İlahi Komedya'sı için çizimler yaptı. Tarih taşıyan tek resmi olan Mistik Doğuş'u 1500'ün sonunda, Savonarola'nın idamından yaklaşık 18 ay sonra yaptı.",
+      "consequence": "1504'te Floransa Cumhuriyeti, [[f:michelangelo|Michelangelo]]'nun yeni bitirdiği dev mermer Davut heykelinin nereye konacağına karar vermek için şehrin önde gelen sanatçılarından bir kurul topladı. Kurulda Botticelli'nin yanında [[f:leonardo-da-vinci|Leonardo da Vinci]] de vardı; heykel sonunda Palazzo Vecchio'nun önüne dikildi. Botticelli altı yıl sonra, 17 Mayıs 1510'da Floransa'da öldü ve mahallesinin kilisesi Ognissanti'ye gömüldü.",
+      "depth": "Vasari, Botticelli'nin Savonarola'nın taraftarı olduğunu ve onun etkisine girdikten sonra resim yapmayı bıraktığını yazar; bugünkü sanat tarihçileri bunu kabul etmez. Botticelli'nin 1497'deki \"kibir ateşi\"nde kendi mitolojik resimlerini yaktığı hikâyesi Vasari'de bile geçmez; Savonarola'ya açıkça bağlı olan kardeşi Simone'ydi. Leonardo ise Botticelli'nin manzaralarıyla alay etmiş, onun bir manzaraya boyalı bir süngeri tabloya fırlatarak başlanabileceğini söylediğini aktarmıştı.",
+      "sources": [
+        "wiki",
+        "whe"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1445,
+      "to": 1481,
+      "event": "Floransa'nın Ognissanti mahallesinde doğdu; 1461 dolaylarından itibaren ressam Filippo Lippi'nin yanında yetişti ve Medici ailesi için çalıştı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1481,
+      "to": 1482,
+      "event": "Papa IV. Sixtus'un çağrısıyla Sistina Şapeli'nin duvarlarına üç büyük sahne boyadı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1482,
+      "to": 1510,
+      "event": "Bahar ve Venüs'ün Doğuşu'nu yaptı; 1504'te Michelangelo'nun Davut heykelinin yerini seçen kurula katıldı."
+    },
+    {
+      "place": {
+        "slug": "floransa-ognissanti",
+        "nameTr": "Ognissanti Kilisesi, Floransa",
+        "lat": 43.7724,
+        "lon": 11.2455
+      },
+      "precision": "building",
+      "from": 1510,
+      "to": 1510,
+      "event": "17 Mayıs 1510'da öldü ve mahallesinin kilisesi Ognissanti'ye gömüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "kahlo",
+      "type": "influenced",
+      "note": "Kahlo, İtalyan Rönesans resminin etkisini taşıyan 1926 tarihli Kadife Elbiseli Otoportre'sini sevgilisi Alejandro Gómez Arias'a \"senin Botticelli'n\" diye sundu; resimdeki kırmızı elbise ve ince uzun parmaklar Botticelli'yi hatırlatır."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "tempera",
+      "term": "Tempera",
+      "meaning": "Toz boyaların suda çözünen bir bağlayıcıyla, çoğunlukla yumurta sarısıyla karıştırılmasıyla yapılan, çabuk kuruyan boya ve bu boyayla resim yapma tekniği. Avrupa'da yaklaşık 1500'e kadar tahta üzerine resmin başlıca tekniğiydi; sonra yerini yağlıboyaya bıraktı. Adı İtalyanca dipingere a tempera deyiminden gelir; bu da Geç Latince distemperare, \"iyice karıştırmak\" fiiline dayanır.",
+      "root": {
+        "letters": "temperare",
+        "language": "Latince",
+        "meaning": "uygun ölçüde karıştırmak"
+      },
+      "related": [
+        {
+          "term": "temperatür",
+          "meaning": "sıcaklık (Latince temperatura: uygun karışım, ılımlılık)"
+        },
+        {
+          "term": "temperament",
+          "meaning": "mizaç, huy; eskiden vücut sıvılarının karışımına bağlanırdı"
+        },
+        {
+          "term": "temperli cam",
+          "meaning": "ısıl işlemle sertleştirilmiş cam (İngilizce temper: kıvamını ayarlamak, sertleştirmek)"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "Sandro Botticelli",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Sandro Botticelli",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Sandro_Botticelli/"
+    },
+    {
+      "id": "uffizi",
+      "title": "Birth of Venus",
+      "publisher": "Gallerie degli Uffizi",
+      "url": "https://uffizi.it/en/artworks/birth-of-venus"
+    },
+    {
+      "id": "wiki-kahlo",
+      "title": "Self-portrait in a Velvet Dress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Self-portrait_in_a_Velvet_Dress",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-tempera",
+      "title": "Tempera",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tempera",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Sandro Botticelli Self-portrait ca 1475.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg",
+    "title": "Müneccimlerin Tapınması'ndaki (Uffizi) otoportre olduğu düşünülen ayrıntı",
+    "author": "Sandro Botticelli",
+    "created": "1475 civarı",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.4,
+      "size": 0.88
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

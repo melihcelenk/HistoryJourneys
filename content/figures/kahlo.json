@@ -1,0 +1,231 @@
+{
+  "slug": "kahlo",
+  "nameTr": "Frida Kahlo",
+  "nameEn": "Frida Kahlo",
+  "wikiTitleTr": "Frida Kahlo",
+  "kind": "artist",
+  "roles": [
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1907,
+    "place": "Coyoacán, Meksiko"
+  },
+  "death": {
+    "year": 1954,
+    "place": "Coyoacán, Meksiko"
+  },
+  "summary": [
+    "Frida Kahlo, 1907'de Meksiko'nun Coyoacán semtinde doğan ve 1954'te orada, ailesinin Mavi Ev'inde ölen Meksikalı ressamdır.",
+    "18 yaşında geçirdiği bir otobüs kazasından sonra yatağında resim yapmaya başladı ve 200'ü bulmayan eserinin yaklaşık üçte biri kendi portresi oldu.",
+    "1939'da Louvre'un ilk kez bir Meksikalı sanatçının eserini satın almasını sağlayan resimleri, ölümünden sonra onu Meksika'nın ve feminist hareketin simgelerinden biri yaptı."
+  ],
+  "actions": [
+    {
+      "id": "kaza-ve-otoportre",
+      "year": 1925,
+      "text": "Ağır bir kazadan sonra yatağında kendi portresini yapmaya başladı.",
+      "cause": "Kahlo altı yaşında çocuk felci geçirmişti. 17 Eylül 1925'te Meksiko'da bindiği otobüse bir tramvay çarptı; demir bir tutamak leğen kemiğini deldi, omurgası, leğen kemiği ve sağ bacağı kırıldı. Aylarca yatağa bağlı kaldı.",
+      "consequence": "Annesi yatakta resim yapabilmesi için özel bir şövale yaptırdı, babası yağlıboyalarını ödünç verdi, şövalenin üstüne de bir ayna kondu. Kahlo en kolay ulaşabildiği model olan kendini resmetmeye başladı; sonraki yıllarda eserlerinin yaklaşık üçte birini [[c:otoportre|otoportreler]] oluşturdu. Bunu, çok sık yalnız kaldığı ve en iyi tanıdığı kişi kendisi olduğu için kendini resmettiğini söyleyerek açıkladı.",
+      "depth": "Kaza hayatı boyunca sürecek ağrılara yol açtı. Kahlo 1945'te New York'ta ve 1950'de Meksiko'da omurgasından ameliyat oldu; Ağustos 1953'te sağ bacağı dizden kesildi. Bundan birkaç ay önce, Nisan 1953'te, Meksika'daki ilk ve tek kişisel sergisi Meksiko'da açılmıştı.",
+      "sources": [
+        "enwiki",
+        "agnsw",
+        "mfk"
+      ]
+    },
+    {
+      "id": "henry-ford-hastanesi",
+      "year": 1932,
+      "text": "Detroit'te Henry Ford Hastanesi tablosunu yaptı.",
+      "cause": "1929'da ünlü duvar ressamı Diego Rivera ile evlenen Kahlo, kocasının işleri yüzünden 1930'dan 1933'e kadar ABD'de yaşadı: önce San Francisco'da, sonra New York'ta. Rivera'ya Detroit Sanat Enstitüsü için duvar resimleri yapma işi verilince Nisan 1932'de Detroit'e taşındılar.",
+      "consequence": "Temmuz 1932'de Detroit'te düşük yaptı ve iki hafta hastanede kaldı; bu acıyı Henry Ford Hastanesi tablosunda kendini hastane yatağında ağlarken göstererek resmetti. Üç ay geçmeden annesi de öldü. Kahlo bu dönemde metal levhalara yapılan küçük Meksika adak resimlerinden, retablolardan esinlenen bir üsluba geçti; resimlerinin konusu acı, yara ve kayıp oldu.",
+      "depth": "Tablo uzun süre yalnızca bir kayıp yasının resmi olarak yorumlandı. Bazı sanat tarihçileri ise onu Meksika halk efsanesindeki ağlayan kadın La Llorona ile ve Kahlo'nun çocuksuz kalmasıyla ilişkilendirir.",
+      "sources": [
+        "enwiki"
+      ]
+    },
+    {
+      "id": "paris-sergisi",
+      "year": 1939,
+      "text": "Paris'teki Mexique sergisine katıldı; Louvre bir otoportresini satın aldı.",
+      "cause": "Fransız şair André Breton Nisan 1938'de Rivera'yı ziyaret etmek için Meksika'ya geldi; Kahlo'nun resimlerini \"bir bombanın etrafına sarılmış kurdele\" diye niteledi ve Paris'te sergilenmeleri için söz verdi. Kasım 1938'de New York'taki Julien Levy Galerisi'nde açılan ilk kişisel sergisinde gösterilen 25 resmin yaklaşık yarısı satıldı.",
+      "consequence": "Mart 1939'da Paris'teki Renou et Colle galerisinde, Marcel Duchamp'ın yardımıyla açılan Mexique sergisinde resimleri gösterildi. Sergi az ilgi gördü ve zarar etti; ama Louvre, Kahlo'nun Çerçeve adlı otoportresini satın aldı. Böylece Kahlo, Louvre koleksiyonuna eseri giren ilk Meksikalı sanatçı oldu.",
+      "depth": "Breton onu bir gerçeküstücü (sürrealist) olarak tanıttı, ama Kahlo bu etiketi benimsemedi. Bir mektubunda Paris'teki gerçeküstücüleri küçümsedi ve gerçeküstücülüğü burjuva sanatı sayarak ondan nefret ettiğini söyledi; düşleri değil, şeyleri kendi gözüyle gördüğü gibi resmettiğini savundu.",
+      "sources": [
+        "enwiki",
+        "mfk"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "coyoacan",
+        "nameTr": "Coyoacán, Meksiko",
+        "lat": 19.3551,
+        "lon": -99.1625
+      },
+      "precision": "district",
+      "from": 1907,
+      "to": 1929,
+      "event": "6 Temmuz 1907'de Coyoacán'da doğdu; 21 Ağustos 1929'da Coyoacán belediyesinde Diego Rivera ile evlendi."
+    },
+    {
+      "place": {
+        "slug": "san-francisco",
+        "nameTr": "San Francisco",
+        "lat": 37.7749,
+        "lon": -122.4194
+      },
+      "precision": "city",
+      "from": 1930,
+      "to": 1931,
+      "event": "Kasım 1930'da Rivera ile birlikte San Francisco'ya geldi ve yaklaşık altı ay kaldı."
+    },
+    {
+      "place": {
+        "slug": "detroit",
+        "nameTr": "Detroit",
+        "lat": 42.3314,
+        "lon": -83.0458
+      },
+      "precision": "city",
+      "from": 1932,
+      "to": 1933,
+      "event": "Rivera Detroit Sanat Enstitüsü'nün duvar resimlerini yaparken burada yaşadı; Henry Ford Hastanesi tablosunu yaptı."
+    },
+    {
+      "place": {
+        "slug": "new-york",
+        "nameTr": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "precision": "city",
+      "from": 1933,
+      "to": 1933,
+      "event": "Mart 1933'te Detroit'ten New York'a geçti; Aralık 1933'te Meksika'ya döndü."
+    },
+    {
+      "place": {
+        "slug": "san-angel",
+        "nameTr": "San Ángel, Meksiko",
+        "lat": 19.3467,
+        "lon": -99.1897
+      },
+      "precision": "district",
+      "from": 1934,
+      "to": 1939,
+      "event": "Rivera ile birlikte San Ángel'deki eve taşındı."
+    },
+    {
+      "place": {
+        "slug": "new-york",
+        "nameTr": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "precision": "city",
+      "from": 1938,
+      "to": 1938,
+      "event": "Kasım 1938'de Julien Levy Galerisi'nde ilk kişisel sergisini açtı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1939,
+      "to": 1939,
+      "event": "Mart 1939'da Mexique sergisine katıldı; Louvre Çerçeve adlı otoportresini satın aldı."
+    },
+    {
+      "place": {
+        "slug": "coyoacan",
+        "nameTr": "Coyoacán, Meksiko",
+        "lat": 19.3551,
+        "lon": -99.1625
+      },
+      "precision": "building",
+      "from": 1939,
+      "to": 1954,
+      "event": "Kasım 1939'da Rivera'dan boşanınca Mavi Ev'e döndü; Aralık 1940'ta onunla yeniden evlendi ve 13 Temmuz 1954'te burada öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "otoportre",
+      "term": "Otoportre",
+      "meaning": "Bir sanatçının kendi kendini resmettiği ya da çizdiği portre. Sözcük, Yunanca autos (kendi) ile Fransızca portrait (portre) sözcüklerinin birleşmesinden oluşur; portrait da Latince protrahere, \"dışarı çekmek, ortaya çıkarmak\" fiilinden gelir.",
+      "root": {
+        "letters": "autos",
+        "language": "Yunanca",
+        "meaning": "kendi"
+      },
+      "related": [
+        {
+          "term": "otobiyografi",
+          "meaning": "kişinin kendi hayatını yazması"
+        },
+        {
+          "term": "otomobil",
+          "meaning": "kendi kendine hareket eden araç"
+        },
+        {
+          "term": "otonom",
+          "meaning": "kendi kuralını koyan, özerk"
+        },
+        {
+          "term": "portre",
+          "meaning": "bir kişinin resmi (Latince protrahere: ortaya çıkarmak)"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Frida Kahlo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "agnsw",
+      "title": "Frida Kahlo and Diego Rivera: Self and identity",
+      "publisher": "Art Gallery of New South Wales",
+      "url": "https://www.artgallery.nsw.gov.au/artboards/frida-kahlo-diego-rivera/self-and-identity/"
+    },
+    {
+      "id": "mfk",
+      "title": "Biography of Frida Kahlo",
+      "publisher": "Museo Frida Kahlo",
+      "url": "https://www.museofridakahlo.org.mx/wp/wp-content/uploads/2022/08/Biografias-Frida-Kahlo-ingles.pdf"
+    }
+  ],
+  "portrait": {
+    "file": "Toni Frissell - Frida Kahlo, seated next to an agave.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toni_Frissell_-_Frida_Kahlo,_seated_next_to_an_agave.jpg",
+    "title": "Toni Frissell'in fotoğrafı: agavın yanında oturan Frida Kahlo (Kongre Kütüphanesi)",
+    "author": "Toni Frissell",
+    "created": "1937",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.457,
+      "y": 0.435,
+      "size": 0.2
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

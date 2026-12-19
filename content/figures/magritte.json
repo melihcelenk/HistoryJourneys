@@ -1,0 +1,261 @@
+{
+  "slug": "magritte",
+  "nameTr": "René Magritte",
+  "nameEn": "René Magritte",
+  "wikiTitleTr": "René Magritte",
+  "kind": "artist",
+  "roles": [
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1898,
+    "place": "Lessines (Belçika)"
+  },
+  "death": {
+    "year": 1967,
+    "place": "Brüksel (Belçika)"
+  },
+  "summary": [
+    "René Magritte, 1898'de Belçika'nın Lessines kasabasında doğan ve 1967'de Brüksel'de ölen Belçikalı ressamdır.",
+    "1929'da gerçekçi biçimde boyadığı bir piponun altına \"Bu bir pipo değildir\" yazdığı İmgelerin İhaneti, bir resmin nesnenin kendisi değil yalnızca görüntüsü olduğunu hatırlatan en ünlü eserlerden biri oldu.",
+    "Sıradan nesneleri beklenmedik biçimde yan yana getiren resimleri, kendisi bu bağı reddetse de, ondan sonra gelen pop sanatını ve kavramsal sanatı etkiledi."
+  ],
+  "actions": [
+    {
+      "id": "paris-gercekustuculer",
+      "year": 1927,
+      "text": "Paris'e taşınıp André Breton'un gerçeküstücü grubuna katıldı.",
+      "cause": "Magritte'in annesi 24 Şubat 1912'de Châtelet'de Sambre Nehri'ne atlayarak canına kıydı; Magritte o sırada 13 yaşındaydı. 1916–1918'de Brüksel Güzel Sanatlar Akademisi'nde okudu ve 1922'de Georgette Berger ile evlendi. Aynı yıl İtalyan ressam Giorgio de Chirico'nun Aşk Şarkısı tablosunun bir baskısını görünce bunu \"gözlerimin düşünceyi ilk kez gördüğü\" an olarak anlattı; 1926'da ilk gerçeküstü resmi Kayıp Jokey'i yaptı.",
+      "consequence": "1927'de Brüksel'deki kişisel sergisi kötü eleştiriler alınca eşiyle birlikte Paris yakınlarındaki Le Perreux-sur-Marne'a taşındı, şair André Breton ile dost oldu ve onun önderliğindeki [[c:gercekustuculuk|gerçeküstücü]] gruba katıldı. Ağustos 1929'da [[f:dali|Salvador Dalí]]'nin davetiyle Katalonya kıyısındaki Cadaqués'e gitti; Paul Éluard, Joan Miró ve Luis Buñuel'in de uğradığı bu yaz, gerçeküstücüler için önemli bir dönüm noktası sayılır. 1930'da resimlerini satan Le Centaure galerisi kapanınca Brüksel'e döndü ve kardeşi Paul ile Studio Dongo adlı bir reklam ajansı kurdu.",
+      "depth": "Dalí ile Magritte'in ilişkisi tek yönlü değildi. Bir müze kataloğundaki makaleye göre 1928–1929'da kendi üslubunu arayan Dalí, Magritte'in resimlerinden etkilendi ve Buñuel ile birlikte yaptığı Endülüs Köpeği filminde onun imgelerini kullandı; Magritte bu alıntılardan hoşlanmadı. Magritte de Cadaqués'te büyük olasılıkla Tehdit Eden Zaman'ı yaptı; tablonun parlak, metalik renkleri Dalí'nin o yıllarda yaptığı Kasvetli Oyun'u hatırlatır.",
+      "sources": [
+        "wiki",
+        "mmb",
+        "fabb",
+        "johnson"
+      ]
+    },
+    {
+      "id": "imgelerin-ihaneti",
+      "year": 1929,
+      "text": "İmgelerin İhaneti tablosunu yaptı.",
+      "cause": "Magritte Paris'teki yıllarında sözcüklerle görüntüler arasındaki ilişki üzerine düşünmeye başladı: bir nesnenin resmi ile adı arasındaki bağın sanıldığı kadar sağlam olmadığını göstermek istiyordu. 15 Aralık 1929'da gerçeküstücülerin dergisi La Révolution surréaliste'in son sayısında bu konuyu işleyen \"Sözcükler ve İmgeler\" yazısını yayımladı.",
+      "consequence": "1929'da bir katalog resmi kadar sade ve gerçekçi biçimde boyadığı bir piponun altına Fransızca \"Ceci n'est pas une pipe\" (Bu bir pipo değildir) yazdı. Magritte'e göre yazı doğruydu: tuvaldeki şey bir pipo değil, yalnızca bir piponun görüntüsüydü; \"Piposunu doldurabilir misiniz?\" diye sorardı. Tablo bugün Los Angeles İlçe Sanat Müzesi'ndedir (LACMA); Fransız düşünür Michel Foucault da ona Bu Bir Pipo Değildir adlı bir kitap ayırdı.",
+      "depth": "Magritte pipo temasını sonraki yıllarda başka resimlerde de sürdürdü. Resimleri pop, minimalist ve kavramsal sanatı etkiledi; ama Magritte kendi eserinin pop sanatıyla ilişkilendirilmesini bir yanlışlık sayıyordu. Sanat eleştirmeni Suzi Gablik onun resimlerini, fiziksel dünyaya dair her türlü kesin bakışı sarsma çabası olarak yorumlar.",
+      "sources": [
+        "wiki",
+        "wiki-treachery",
+        "smarthistory"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "lessines",
+        "nameTr": "Lessines",
+        "lat": 50.7115,
+        "lon": 3.8355
+      },
+      "precision": "city",
+      "from": 1898,
+      "to": 1900,
+      "event": "21 Kasım 1898'de Lessines'de doğdu; ailesi 1900'de Gilly'ye taşındı."
+    },
+    {
+      "place": {
+        "slug": "chatelet-belcika",
+        "nameTr": "Châtelet (Belçika)",
+        "lat": 50.404,
+        "lon": 4.525
+      },
+      "precision": "city",
+      "from": 1904,
+      "to": 1913,
+      "event": "Ailesi 1904'te Châtelet'ye taşındı; annesi 1912'de Sambre Nehri'nde boğularak öldü ve aile 1913'te Charleroi'ya geçti."
+    },
+    {
+      "place": {
+        "slug": "bruksel",
+        "nameTr": "Brüksel",
+        "historicName": "Bruxelles",
+        "lat": 50.8503,
+        "lon": 4.3517
+      },
+      "precision": "city",
+      "from": 1916,
+      "to": 1927,
+      "event": "Güzel Sanatlar Akademisi'nde okudu, 1922'de Georgette Berger ile evlendi ve 1926'da ilk gerçeküstü resmi Kayıp Jokey'i yaptı."
+    },
+    {
+      "place": {
+        "slug": "le-perreux-sur-marne",
+        "nameTr": "Le Perreux-sur-Marne",
+        "lat": 48.842,
+        "lon": 2.504
+      },
+      "precision": "city",
+      "from": 1927,
+      "to": 1930,
+      "event": "Paris yakınlarındaki bu kasabada yaşayıp gerçeküstücü gruba katıldı ve İmgelerin İhaneti'ni yaptı."
+    },
+    {
+      "place": {
+        "slug": "cadaques",
+        "nameTr": "Cadaqués",
+        "lat": 42.2888,
+        "lon": 3.277
+      },
+      "precision": "city",
+      "from": 1929,
+      "to": 1929,
+      "event": "Ağustos 1929'da Salvador Dalí'nin davetiyle Cadaqués'te bir yaz geçirdi."
+    },
+    {
+      "place": {
+        "slug": "bruksel",
+        "nameTr": "Brüksel",
+        "historicName": "Bruxelles",
+        "lat": 50.8503,
+        "lon": 4.3517
+      },
+      "precision": "city",
+      "from": 1930,
+      "to": 1940,
+      "event": "Brüksel'e dönüp kardeşi Paul ile Studio Dongo reklam ajansını kurdu."
+    },
+    {
+      "place": {
+        "slug": "carcassonne",
+        "nameTr": "Carcassonne",
+        "lat": 43.213,
+        "lon": 2.3491
+      },
+      "precision": "city",
+      "from": 1940,
+      "to": 1940,
+      "event": "1940'ta Belçika'dan Fransa'ya geçip Carcassonne'a ulaştı; Ağustos'ta Brüksel'e döndü."
+    },
+    {
+      "place": {
+        "slug": "bruksel",
+        "nameTr": "Brüksel",
+        "historicName": "Bruxelles",
+        "lat": 50.8503,
+        "lon": 4.3517
+      },
+      "precision": "city",
+      "from": 1940,
+      "to": 1967,
+      "event": "Hayatının geri kalanını Brüksel'de geçirdi; 1957'de Schaerbeek'teki evine yerleşti ve 15 Ağustos 1967'de pankreas kanserinden öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "dali",
+      "type": "influenced",
+      "note": "Dalí & Magritte sergi kataloğundaki (2019) bir makaleye göre Dalí, 1928–1929'da kendi üslubunu ararken Magritte'in resimlerine hayrandı ve Endülüs Köpeği filminde onun imgelerinden yararlandı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "gercekustuculuk",
+      "term": "Gerçeküstücülük",
+      "meaning": "Düşleri, bilinçaltını ve akla aykırı görünen imgeleri sanata ve edebiyata taşıyan, 1920'lerde Paris'te doğan akım; sürrealizm de denir. Sözcüğü 1917'de şair Guillaume Apollinaire üretti; André Breton Ekim 1924'te yayımladığı Gerçeküstücülük Bildirgesi ile onu akımın adı yaptı. Türkçe adı, Fransızca surréalisme (gerçeğin üstündeki) sözcüğünün çevirisidir.",
+      "root": {
+        "letters": "res",
+        "language": "Latince",
+        "meaning": "şey, nesne (realis: gerçek olan, şeylere ait)"
+      },
+      "related": [
+        {
+          "term": "realizm",
+          "meaning": "gerçekçilik"
+        },
+        {
+          "term": "reel",
+          "meaning": "gerçek, var olan"
+        },
+        {
+          "term": "sürreel",
+          "meaning": "gerçeküstü, düş gibi"
+        },
+        {
+          "term": "süper",
+          "meaning": "üstün; Latince super: üstünde"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki",
+      "title": "René Magritte",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mmb",
+      "title": "René Magritte: chronologie",
+      "publisher": "Musée Magritte Museum (Musées royaux des Beaux-Arts de Belgique)",
+      "url": "https://musee-magritte-museum.be/uploads/pages/files/magritte_timeline_fr.pdf"
+    },
+    {
+      "id": "fabb",
+      "title": "Dalí & Magritte: Two surrealist icons in dialogue",
+      "publisher": "Musées royaux des Beaux-Arts de Belgique",
+      "url": "https://fine-arts-museum.be/en/exhibitions/dali-magritte"
+    },
+    {
+      "id": "johnson",
+      "title": "Influence, Dialog, Rivalry (Danielle M. Johnson, Dalí & Magritte kataloğu, 2019)",
+      "publisher": "Academia.edu",
+      "url": "https://www.academia.edu/41523366/Influence_Dialog_Rivalry"
+    },
+    {
+      "id": "wiki-treachery",
+      "title": "The Treachery of Images",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "smarthistory",
+      "title": "René Magritte, The Treachery of Images (Ceci n'est pas une pipe)",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/rene-magritte-the-treachery-of-images-ceci-nest-pas-une-pipe"
+    },
+    {
+      "id": "wiki-surrealism",
+      "title": "Surrealism",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Surrealism",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "René Magritte in 1961.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:René_Magritte_in_1961.jpg",
+    "title": "René Magritte'in portre fotoğrafı (Musée Carnavalet)",
+    "author": "Bilinmiyor",
+    "created": "1961",
+    "license": "CC0",
+    "representative": false,
+    "licenseDoubt": {
+      "reason": "Commons dosyayı Paris Musées'nin (Musée Carnavalet) CC0 yayınına dayanarak CC0 işaretliyor. Paris Musées CC0'ı kamu malı saydığı eserlere veriyor; ama fotoğraf 1961'de çekilmiş ve fotoğrafçısı bilinmiyor, yani 70 yıl henüz geçmedi ve müzenin hak sahibi olup olmadığı belli değil. Arka planda Magritte'in hâlâ telifli bir tablosunun kenarı var; kırpılan kare onu neredeyse hiç göstermiyor.",
+      "noted": "2026-12-19"
+    },
+    "crop": {
+      "x": 0.48,
+      "y": 0.23,
+      "size": 0.5
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

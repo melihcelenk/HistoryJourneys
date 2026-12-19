@@ -181,3 +181,50 @@ slug and fails when the same slug has different coordinates.
 | pisa | Pisa |  | 43.7228 | 10.4017 |
 | siena | Siena |  | 43.3188 | 11.3308 |
 | arcetri | Arcetri (Floransa) |  | 43.7509 | 11.253 |
+| floransa-ognissanti | Ognissanti Kilisesi, Floransa |  | 43.7724 | 11.2455 |
+| vinci | Vinci |  | 43.7868 | 10.9273 |
+| amboise-clos-luce | Clos Lucé, Amboise |  | 47.4097 | 0.9919 |
+| caprese-michelangelo | Caprese Michelangelo | Caprese | 43.6406 | 11.9853 |
+| leiden | Leiden |  | 52.1601 | 4.497 |
+| amsterdam | Amsterdam |  | 52.3676 | 4.9041 |
+| amsterdam-rembrandthuis | Rembrandt Evi, Amsterdam |  | 52.3693 | 4.9012 |
+| le-havre | Le Havre |  | 49.4944 | 0.1079 |
+| argenteuil | Argenteuil |  | 48.9472 | 2.2467 |
+| giverny | Giverny |  | 49.0758 | 1.5339 |
+| zundert | Zundert |  | 51.4706 | 4.6556 |
+| borinage | Borinage (Wasmes) |  | 50.4103 | 3.8456 |
+| nuenen | Nuenen |  | 51.4733 | 5.5503 |
+| arles | Arles |  | 43.6766 | 4.6278 |
+| saint-remy-de-provence | Saint-Rémy-de-Provence |  | 43.7894 | 4.8317 |
+| auvers-sur-oise | Auvers-sur-Oise |  | 49.0714 | 2.1706 |
+| loten | Løten |  | 60.8167 | 11.3333 |
+| oslo | Oslo | Christiania | 59.9139 | 10.7522 |
+| nice | Nice |  | 43.7102 | 7.262 |
+| kopenhag | Kopenhag | København | 55.6761 | 12.5683 |
+| kragero | Kragerø |  | 58.8693 | 9.4149 |
+| ekely | Ekely, Oslo |  | 59.9289 | 10.6767 |
+| istanbul-arkeoloji-muzeleri | İstanbul Arkeoloji Müzeleri, İstanbul |  | 41.0117 | 28.9814 |
+| nemrut-dagi | Nemrut Dağı, Adıyaman |  | 37.9806 | 38.7408 |
+| sayda | Sayda | Sidon | 33.5631 | 35.3689 |
+| eskihisar | Eskihisar, Gebze |  | 40.7697 | 29.4264 |
+| territet | Territet (Montreux) |  | 46.4283 | 6.9203 |
+| malaga | Málaga |  | 36.7213 | -4.4214 |
+| a-coruna | A Coruña |  | 43.3623 | -8.4115 |
+| barselona | Barselona | Barcelona | 41.3874 | 2.1686 |
+| antibes | Antibes |  | 43.5804 | 7.1251 |
+| vallauris | Vallauris |  | 43.578 | 7.054 |
+| mougins | Mougins |  | 43.6 | 6.995 |
+| lessines | Lessines |  | 50.7115 | 3.8355 |
+| chatelet-belcika | Châtelet (Belçika) |  | 50.404 | 4.525 |
+| bruksel | Brüksel | Bruxelles | 50.8503 | 4.3517 |
+| le-perreux-sur-marne | Le Perreux-sur-Marne |  | 48.842 | 2.504 |
+| cadaques | Cadaqués |  | 42.2888 | 3.277 |
+| carcassonne | Carcassonne |  | 43.213 | 2.3491 |
+| figueres | Figueres |  | 42.2672 | 2.9612 |
+| madrid | Madrid |  | 40.4168 | -3.7038 |
+| portlligat | Portlligat (Cadaqués) |  | 42.293 | 3.285 |
+| pubol | Púbol Şatosu |  | 42.0146 | 2.9833 |
+| coyoacan | Coyoacán, Meksiko |  | 19.3551 | -99.1625 |
+| san-francisco | San Francisco |  | 37.7749 | -122.4194 |
+| detroit | Detroit |  | 42.3314 | -83.0458 |
+| san-angel | San Ángel, Meksiko |  | 19.3467 | -99.1897 |

@@ -1,0 +1,228 @@
+{
+  "slug": "van-gogh",
+  "nameTr": "Vincent van Gogh",
+  "nameEn": "Vincent van Gogh",
+  "wikiTitleTr": "Vincent van Gogh",
+  "kind": "artist",
+  "roles": [
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1853,
+    "place": "Zundert"
+  },
+  "death": {
+    "year": 1890,
+    "place": "Auvers-sur-Oise"
+  },
+  "summary": [
+    "Vincent van Gogh, 1853'te Hollanda'nın Zundert köyünde doğan ve yalnızca on yıl süren ressamlık hayatında yaklaşık 2.100 eser üreten Hollandalı ressamdır.",
+    "Eserlerinin çoğunu hayatının son iki yılında, Güney Fransa'daki Arles ve Saint-Rémy'de parlak renkler ve kalın fırça darbeleriyle yaptı.",
+    "Yaşarken neredeyse hiç tanınmadı; 1890'daki ölümünden sonra ise duyguyu renkle anlatma yolu Fovistlere ve Alman [[c:ekspresyonizm|ekspresyonistlerine]] örnek oldu."
+  ],
+  "actions": [
+    {
+      "id": "paris-izlenimcilik",
+      "year": 1886,
+      "text": "Paris'e taşınıp izlenimcilerin açık renkli resmiyle tanıştı.",
+      "cause": "Van Gogh, Nuenen'de 1885'te yaptığı Patates Yiyenler gibi koyu, toprak renkli resimler yapıyordu; Paris'te resim satıcılığı yapan kardeşi Theo bu koyu paleti modern resme uygun bulmuyordu. Şubat 1886'nın sonunda Antwerp'ten haber vermeden Paris'e gelip Theo'nun yanına yerleşti.",
+      "consequence": "Montmartre'da Theo ile birlikte Lepic Sokağı'ndaki daireye taşındı, Fernand Cormon'un atölyesinde ders aldı ve Émile Bernard, Toulouse-Lautrec, Paul Signac gibi genç ressamlarla tanıştı. Yüzlerce Japon gravürü topladı ve paleti giderek aydınlandı. Şubat 1888'de Arles'a gitti; Mayıs 1888'de oradan Theo'ya yazdığı mektupta, [[f:monet|Claude Monet]]'nin manzarada yaptığını figür resminde yapacak bir ressamı beklediğini söyledi.",
+      "depth": "Van Gogh izlenimcilere hemen hayran olmadı; Van Gogh Müzesi'ne göre başta onlardan pek etkilenmedi ve fikirlerini denemeye başlaması yaklaşık bir yıl sürdü. Paletinin aydınlanmasında Paris'te gördüğü Adolphe Monticelli'nin resimlerinin ve Japon gravürlerinin de payı vardı.",
+      "sources": [
+        "vgm-paris",
+        "enwiki",
+        "frick"
+      ]
+    },
+    {
+      "id": "kulak-olayi",
+      "year": 1888,
+      "text": "Arles'da Gauguin'le birlikte çalıştı; bir kavganın ardından kulağını kesti.",
+      "cause": "Şubat 1888'de kalabalık Paris'ten yorulan Van Gogh, güneşli Güney Fransa'daki Arles'a gitti. 1 Mayıs'ta Sarı Ev'i kiraladı ve orada ressamların birlikte çalışacağı bir topluluk kurmayı hayal etti. Paul Gauguin'in gelişine hazırlanırken onun odasını süslemek için bir haftada dört Ayçiçekleri tablosu yaptı; Gauguin 23 Ekim 1888'de Arles'a geldi.",
+      "consequence": "İki ressam iki ay boyunca birlikte resim yaptı ama sık sık tartıştı. 23 Aralık 1888'de bir kavganın ardından Van Gogh sol kulağını kesti; Gauguin Arles'tan ayrıldı ve onu bir daha hiç görmedi. Nöbetleri sürünce Van Gogh 8 Mayıs 1889'da Saint-Rémy'deki Saint-Paul-de-Mausole akıl hastanesine yattı.",
+      "depth": "Kulağın ne kadarını kestiği uzun süre tartışıldı. Yazar Bernadette Murphy'nin bulduğu, Van Gogh'u Arles'ta tedavi eden doktor Félix Rey'in 1930'da çizdiği bir taslak, kulağın neredeyse tamamının gittiğini gösterir; başka bir anlatıya göre ise geriye kulağın bir parçası kalmıştı. Van Gogh Müzesi 2016'daki bir sergide bu taslağı gösterdi, ama Van Gogh'un hastalığının adı konusunda kesin bir sonuca varmadı.",
+      "sources": [
+        "enwiki",
+        "artnewspaper"
+      ]
+    },
+    {
+      "id": "yildizli-gece",
+      "year": 1889,
+      "text": "Saint-Rémy'deki hastanede Yıldızlı Gece'yi yaptı.",
+      "cause": "Van Gogh Saint-Rémy'deki hastanede kaldığı yıl boyunca penceresinden gördüğü manzarayı defalarca resmetti. Theo'ya yazdığı mektuplarda güneş doğmadan çok önce kırları penceresinden izlediğini, yıldızları görmenin onu hep düşlere daldırdığını anlattı.",
+      "consequence": "Haziran 1889'un ortasında gece gördüğü manzarayı gündüz, birkaç oturuşta resmetti; penceresinden görünmeyen köyü başka manzaralardan alarak ekledi ve kilisenin sivri kulesini doğduğu Hollanda'nın kiliselerine benzetti. Tablo 1941'den beri New York'taki Modern Sanat Müzesi'nde (MoMA) duruyor. Van Gogh Mayıs 1890'da Auvers-sur-Oise'a taşındı; 27 Temmuz'da kendini göğsünden vurdu ve 29 Temmuz 1890'da öldü.",
+      "depth": "Van Gogh'un ünü 20. yüzyılın başında, Fovistler ve Alman ekspresyonistleri onun üslubundan öğeler alınca yayıldı. Paris'te Bağımsızlar Salonu'nda resimlerini gören [[f:munch|Edvard Munch]], 1933'te bir mektubunda Van Gogh gibi kendi alevinin sönmesine izin vermemeyi istediğini yazdı.",
+      "sources": [
+        "moma",
+        "enwiki",
+        "vgm-munch"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "zundert",
+        "nameTr": "Zundert",
+        "lat": 51.4706,
+        "lon": 4.6556
+      },
+      "precision": "city",
+      "from": 1853,
+      "to": 1864,
+      "event": "30 Mart 1853'te, babasının papaz olduğu Zundert köyünde doğdu; 1864'te yatılı okula gönderildi."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1873,
+      "to": 1875,
+      "event": "Resim satıcısı Goupil şirketinin Londra şubesinde çalıştı."
+    },
+    {
+      "place": {
+        "slug": "borinage",
+        "nameTr": "Borinage (Wasmes)",
+        "lat": 50.4103,
+        "lon": 3.8456
+      },
+      "precision": "region",
+      "from": 1879,
+      "to": 1880,
+      "event": "Belçika'nın kömür madeni bölgesi Borinage'da madencilere vaizlik yaptı; 1880'de ressam olmaya karar verdi."
+    },
+    {
+      "place": {
+        "slug": "nuenen",
+        "nameTr": "Nuenen",
+        "lat": 51.4733,
+        "lon": 5.5503
+      },
+      "precision": "city",
+      "from": 1883,
+      "to": 1885,
+      "event": "Ailesinin yanında yaşadı; yaklaşık 200 yağlıboya resim ve 1885'te Patates Yiyenler'i yaptı."
+    },
+    {
+      "place": {
+        "slug": "paris-montmartre",
+        "nameTr": "Montmartre, Paris",
+        "lat": 48.8867,
+        "lon": 2.3431
+      },
+      "precision": "district",
+      "from": 1886,
+      "to": 1888,
+      "event": "Kardeşi Theo ile Montmartre'da yaşadı; izlenimcilerle ve Japon gravürleriyle tanışınca paleti aydınlandı."
+    },
+    {
+      "place": {
+        "slug": "arles",
+        "nameTr": "Arles",
+        "lat": 43.6766,
+        "lon": 4.6278
+      },
+      "precision": "city",
+      "from": 1888,
+      "to": 1889,
+      "event": "Sarı Ev'i kiraladı, Ayçiçekleri'ni yaptı; Gauguin'le geçen iki ayın sonunda kulağını kesti."
+    },
+    {
+      "place": {
+        "slug": "saint-remy-de-provence",
+        "nameTr": "Saint-Rémy-de-Provence",
+        "lat": 43.7894,
+        "lon": 4.8317
+      },
+      "precision": "building",
+      "from": 1889,
+      "to": 1890,
+      "event": "Saint-Paul-de-Mausole akıl hastanesinde kaldığı yıl Yıldızlı Gece'yi yaptı."
+    },
+    {
+      "place": {
+        "slug": "auvers-sur-oise",
+        "nameTr": "Auvers-sur-Oise",
+        "lat": 49.0714,
+        "lon": 2.1706
+      },
+      "precision": "city",
+      "from": 1890,
+      "to": 1890,
+      "event": "Dr. Paul Gachet'nin gözetiminde son aylarını geçirdi; 27 Temmuz'da kendini vurdu, 29 Temmuz 1890'da öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "munch",
+      "type": "influenced",
+      "note": "Munch, Paris'te bulunduğu 1889-1891 yıllarında Bağımsızlar Salonu'nda Van Gogh'un resimlerini gördü ve onun duyguyu renkle anlatma yolundan çok şey öğrendi."
+    }
+  ],
+  "concepts": [],
+  "sources": [
+    {
+      "id": "enwiki",
+      "title": "Vincent van Gogh",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Van_Gogh",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "vgm-paris",
+      "title": "Artist in Paris",
+      "publisher": "Van Gogh Museum",
+      "url": "https://vangoghmuseum.nl/en/stories/artist-in-paris"
+    },
+    {
+      "id": "frick",
+      "title": "Letters from Arles",
+      "publisher": "The Frick Collection",
+      "url": "https://www.frick.org/exhibitions/van_gogh/letters_arles"
+    },
+    {
+      "id": "artnewspaper",
+      "title": "New show reveals grisly details behind Van Gogh's mutilated ear",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2016/07/13/new-show-reveals-grisly-details-behind-van-goghs-mutilated-ear"
+    },
+    {
+      "id": "moma",
+      "title": "Vincent van Gogh, The Starry Night",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/works/79802?locale=en"
+    },
+    {
+      "id": "vgm-munch",
+      "title": "Vincent & Edvard: two extraordinary lives",
+      "publisher": "Van Gogh Museum",
+      "url": "https://www.vangoghmuseum.nl/en/stories/vincent-edvard-two-extraordinary-lives"
+    }
+  ],
+  "portrait": {
+    "file": "Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+    "title": "Vincent van Gogh'un yağlı boya otoportresi (Chicago Sanat Enstitüsü)",
+    "author": "Vincent van Gogh",
+    "created": "1887",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.56,
+      "y": 0.39,
+      "size": 0.78
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

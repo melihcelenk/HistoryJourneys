@@ -95,5 +95,35 @@
     "nameTr": "Rönesans ve Bilim Devrimi",
     "description": "Hümanistler, siyaset düşünürleri ve Dünya'yı merkezden çıkaran gökbilimciler.",
     "members": ["erasmus", "machiavelli", "kopernik", "galileo"]
+  },
+  {
+    "slug": "ronesans-sanati",
+    "nameTr": "Rönesans sanatı",
+    "description": "Floransa ve Roma'da resmi, heykeli ve mimariyi yenileyen ustalar.",
+    "members": ["botticelli", "leonardo-da-vinci", "michelangelo"]
+  },
+  {
+    "slug": "hollanda-altin-cagi",
+    "nameTr": "Hollanda Altın Çağı",
+    "description": "17. yüzyıl Amsterdam'ında ışık ve gölgenin ustası.",
+    "members": ["rembrandt"]
+  },
+  {
+    "slug": "izlenimcilikten-disavurumculuga",
+    "nameTr": "İzlenimcilikten dışavurumculuğa",
+    "description": "Işığı, rengi ve duyguyu resmin konusu yapan 19. yüzyıl ressamları.",
+    "members": ["monet", "van-gogh", "munch"]
+  },
+  {
+    "slug": "osmanli-resmi",
+    "nameTr": "Osmanlı resmi",
+    "description": "Batı tarzı resmi ve müzeciliği İstanbul'a taşıyanlar.",
+    "members": ["osman-hamdi-bey", "abdulmecid-efendi"]
+  },
+  {
+    "slug": "yirminci-yuzyil-resmi",
+    "nameTr": "20. yüzyıl resmi",
+    "description": "Kübizmden gerçeküstücülüğe, Paris'ten Meksika'ya.",
+    "members": ["picasso", "magritte", "dali", "kahlo"]
   }
 ]

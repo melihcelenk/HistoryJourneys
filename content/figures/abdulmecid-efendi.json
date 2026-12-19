@@ -1,0 +1,242 @@
+{
+  "slug": "abdulmecid-efendi",
+  "nameTr": "Abdülmecid Efendi",
+  "nameEn": "Abdulmejid II",
+  "wikiTitleTr": "Abdülmecid Efendi",
+  "kind": "artist",
+  "roles": [
+    "Son Osmanlı halifesi",
+    "Ressam"
+  ],
+  "birth": {
+    "year": 1868,
+    "place": "İstanbul"
+  },
+  "death": {
+    "year": 1944,
+    "place": "Paris"
+  },
+  "summary": [
+    "Abdülmecid Efendi, 1868'de İstanbul'da doğan [[f:abdulaziz|Sultan Abdülaziz]]'in oğlu, son Osmanlı halifesi ve ressamdır; amcası [[f:abdulmecid|Sultan Abdülmecid]] ile karıştırılmamalıdır.",
+    "1922'de Ankara'daki Meclis tarafından seçildi ve padişah olmadan yalnızca halife olan tek Osmanlı hanedan üyesi oldu.",
+    "3 Mart 1924'te halifeliğin kaldırılmasıyla yurt dışına çıkarıldı; bu karar, yeni Türkiye Cumhuriyeti'nin Osmanlı'dan kalan son dinî-siyasi makamı da kapatması demekti."
+  ],
+  "actions": [
+    {
+      "id": "ressamlar-cemiyeti",
+      "year": 1909,
+      "text": "Osmanlı Ressamlar Cemiyeti'nin fahri başkanı oldu ve genç ressamları destekledi.",
+      "cause": "Babası Abdülaziz de hat ve Avrupa usulü resim öğrenmiş, sarayda bir tablo koleksiyonu oluşturmuştu. Abdülmecid, [[f:abdulhamid-ii|II. Abdülhamid]] döneminde sarayda kapalı bir hayat yaşadı; yabancı diller öğrendi ve kendini resme verdi. Resim hocaları arasında [[f:osman-hamdi-bey|Osman Hamdi Bey]] de vardı.",
+      "consequence": "1909'da Sanayi-i Nefise Mektebi mezunlarının kurduğu Osmanlı Ressamlar Cemiyeti'nin fahri başkanı oldu. Cemiyetin 1911-1914 yılları arasında çıkan gazetesini parayla destekledi; gazetenin ilk on sayısının kapağında onun portresi vardı. Ressam Hüseyin Avni Lifij'in 1909-1912'de Paris'te okumasını karşıladı, 1919-1922 arasında da cemiyetin her yıl açtığı Galatasaray Sergileri'ni destekledi.",
+      "depth": "Abdülmecid yalnızca bir koruyucu değil, kendisi de üretken bir ressamdı: dönemin manzara ağırlıklı resminin aksine insan figürünü öne çıkardı. En bilinen tabloları \"Sarayda Beethoven\" ve \"Haremde Goethe\"dir. Eserleri sağlığında İstanbul'daki karma sergilerde ve 1914 Paris Salonu'nda gösterildi; ölümünden sonra resimleri ilk kez 1986'da İstanbul'da bir özel galeride bir araya getirildi.",
+      "sources": [
+        "met",
+        "sakip",
+        "trt",
+        "tdv"
+      ]
+    },
+    {
+      "id": "halife-secilmesi",
+      "year": 1922,
+      "text": "Ankara'daki Meclis tarafından halife seçildi.",
+      "cause": "Abdülmecid, kuzeni [[f:mehmed-vi|Vahdeddin]] 1918'de tahta çıkınca veliaht olmuştu. İşgal yıllarında padişahın bazı adımlarını açıkça eleştirdi ve Kuva-yi Milliye'yi destekleyen sözler söyledi; bu yüzden İngilizler onu ev hapsine aldı. Türkiye Büyük Millet Meclisi 1 Kasım 1922'de saltanatı kaldırdı, Vahdeddin de 17 Kasım'da bir İngiliz gemisiyle İstanbul'dan ayrıldı.",
+      "consequence": "Meclis 19 Kasım 1922'de Abdülmecid'i halife seçti; unvanı \"müminlerin emiri\" yerine \"Halife-i Müslimîn\" (Müslümanların halifesi) oldu. 24 Kasım'da Topkapı Sarayı'nda Hırka-i Şerif Dairesi'nde biat töreni yapıldı. Böylece Osmanlı tarihinde ilk kez padişahlık ile halifelik birbirinden ayrıldı.",
+      "depth": "Seçimden sonra, saltanatı olmayan bir halifenin [[c:hilafet|hilafet]] makamının ne kadar yetkisi olacağı tartışıldı. Abdülmecid'in kullandığı \"Halife-i Resulullah\" unvanı ve devlet başkanını andıran imzası, Ankara ile uzun anlaşmazlıklara yol açtı; [[f:ataturk|Mustafa Kemal]] ona kıyafetine ve unvanlarına dair öğütler verdi. Hindistan Müslümanları ise yeni halifeyi tanıdı.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "met"
+      ]
+    },
+    {
+      "id": "surgun",
+      "year": 1924,
+      "text": "Halifelik kaldırılınca yurt dışına çıkarıldı.",
+      "cause": "29 Ekim 1923'te Cumhuriyet ilan edildi ve halifenin yeri belirsizleşti. 5 Aralık 1923'te İstanbul gazeteleri, Hindistan'daki Müslümanlar adına Ağa Han ve Emir Ali'nin [[f:ismet-inonu|İsmet Paşa]]'ya yazdığı, halifeliğin korunmasını isteyen mektubu yayımladı. Meclis buna 8-9 Aralık'ta gizli bir oturumla karşılık verdi ve İstanbul'a bir İstiklal Mahkemesi heyeti gönderdi.",
+      "consequence": "3 Mart 1924'te Meclis 431 sayılı kanunla halifeliği kaldırdı ve Osmanlı hanedanının ülke dışına çıkarılmasına karar verdi. Abdülmecid aynı gece Dolmabahçe'den otomobille Çatalca'ya götürüldü, oradan trenle İsviçre'ye gitti ve Cenevre Gölü kıyısındaki Territet'ye yerleşti. Ekim 1924'te Fransa'da Nice'e, 1939'da Paris'e taşındı ve 23 Ağustos 1944'te orada öldü.",
+      "depth": "İsviçre'ye vardıktan sonra 11 Mart 1924'te Meclis kararını geçersiz sayan bir bildiri yayımladı; İsviçre hükümeti de ondan bu tür etkinlikleri bırakmasını istedi. Sürgünde resim yapmayı sürdürdü; 1926 tarihli otoportresi bugün Nice'teki Masséna Müzesi'ndedir. Türkiye'ye gömülmesine izin verilmedi; cenazesi on yıl Paris Camii'nde bekletildikten sonra 1954'te Medine'de Cennetü'l-Baki'ye gömüldü.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "lepetit",
+        "mee",
+        "trt"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1868,
+      "to": 1922,
+      "event": "Sultan Abdülaziz'in oğlu olarak doğdu; sarayda büyüdü, resim yaptı ve 1918'de veliaht oldu."
+    },
+    {
+      "place": {
+        "slug": "istanbul-topkapi",
+        "nameTr": "Topkapı Sarayı, İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0115,
+        "lon": 28.9834
+      },
+      "precision": "building",
+      "from": 1922,
+      "to": 1922,
+      "event": "Meclis'in halife seçtiği Abdülmecid'e 24 Kasım'da Hırka-i Şerif Dairesi'nde biat edildi."
+    },
+    {
+      "place": {
+        "slug": "istanbul-dolmabahce",
+        "nameTr": "Dolmabahçe Sarayı, İstanbul",
+        "lat": 41.0392,
+        "lon": 29.0005
+      },
+      "precision": "building",
+      "from": 1922,
+      "to": 1924,
+      "event": "Halife olarak yaşadığı saraydan 3 Mart 1924'te halifelik kaldırılınca otomobille çıkarıldı."
+    },
+    {
+      "place": {
+        "slug": "territet",
+        "nameTr": "Territet (Montreux)",
+        "lat": 46.4283,
+        "lon": 6.9203
+      },
+      "precision": "district",
+      "from": 1924,
+      "to": 1924,
+      "event": "Sürgünün ilk aylarını Cenevre Gölü kıyısındaki Büyük Alp Oteli'nde geçirdi."
+    },
+    {
+      "place": {
+        "slug": "nice",
+        "nameTr": "Nice",
+        "lat": 43.7102,
+        "lon": 7.262
+      },
+      "precision": "city",
+      "from": 1924,
+      "to": 1939,
+      "event": "Ekim 1924'te yerleştiği Nice'te ibadet, resim ve müzikle geçen yıllar yaşadı."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1939,
+      "to": 1944,
+      "event": "İkinci Dünya Savaşı başlarken taşındığı Paris'te 23 Ağustos 1944'te öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "abdulaziz",
+      "type": "child_of",
+      "note": "Sultan Abdülaziz ile Hayrânıdil Kadın'ın oğludur."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "hilafet",
+      "term": "Hilafet",
+      "meaning": "Halifelik makamı: Hz. Muhammed'den sonra Müslüman toplumunun önderliği; Osmanlı padişahları da bu unvanı taşıdı ve makam 1924'te kaldırıldı.",
+      "root": {
+        "letters": "h-l-f",
+        "language": "Arapça",
+        "meaning": "arkadan gelmek, yerine geçmek"
+      },
+      "related": [
+        {
+          "term": "halife",
+          "meaning": "hilafet makamında oturan kişi"
+        },
+        {
+          "term": "halef",
+          "meaning": "birinin yerine geçen kişi"
+        },
+        {
+          "term": "muhalefet",
+          "meaning": "karşı tarafta durma, karşı çıkma"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "Abdülmecid Efendi",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/abdulmecid-efendi"
+    },
+    {
+      "id": "wiki",
+      "title": "Abdulmejid II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abdulmejid_II",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "met",
+      "title": "Abdülmecid Efendi (Modern Art Index Project)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/research-centers/leonard-a-lauder-research-center/research-resources/modern-art-index-project/abduelmecid-efendi"
+    },
+    {
+      "id": "sakip",
+      "title": "Abdülmecid Efendi",
+      "publisher": "Sakıp Sabancı Müzesi",
+      "url": "https://www.sakipsabancimuzesi.org/en/artist/263/709"
+    },
+    {
+      "id": "trt",
+      "title": "Did you know the last Ottoman caliph was an accomplished painter?",
+      "publisher": "TRT World",
+      "url": "https://www.trtworld.com/life/did-you-know-the-last-ottoman-caliph-was-an-accomplished-painter-52825"
+    },
+    {
+      "id": "lepetit",
+      "title": "Découvrez le monde extraordinaire d'Abdülmecid Efendi au musée Sabancı",
+      "publisher": "Le Petit Journal",
+      "url": "https://lepetitjournal.com/istanbul/a-voir-a-faire/decouvrez-monde-extraordinaire-dabdulmecid-efendi-musee-sabanci-331083"
+    },
+    {
+      "id": "mee",
+      "title": "Abdulmecid II: Artist, musician and the last caliph of Islam",
+      "publisher": "Middle East Eye",
+      "url": "https://acquiaprod.middleeasteye.net/node/246096"
+    }
+  ],
+  "portrait": {
+    "file": "Portrait Caliph Abdulmecid II.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_Caliph_Abdulmecid_II.jpg",
+    "title": "Jean Pascal Sébah'ın portre fotoğrafı (Kongre Kütüphanesi)",
+    "author": "Jean Pascal Sébah",
+    "created": "1923",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.515,
+      "y": 0.245,
+      "size": 0.38
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

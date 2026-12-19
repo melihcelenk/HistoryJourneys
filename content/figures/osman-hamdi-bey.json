@@ -1,0 +1,290 @@
+{
+  "slug": "osman-hamdi-bey",
+  "nameTr": "Osman Hamdi Bey",
+  "nameEn": "Osman Hamdi Bey",
+  "wikiTitleTr": "Osman Hamdi Bey",
+  "kind": "artist",
+  "roles": [
+    "Ressam",
+    "Arkeolog",
+    "Müzeci"
+  ],
+  "birth": {
+    "year": 1842,
+    "place": "İstanbul"
+  },
+  "death": {
+    "year": 1910,
+    "place": "İstanbul"
+  },
+  "summary": [
+    "Osman Hamdi Bey, 1842'de İstanbul'da doğan, Paris'te resim eğitimi almış Osmanlı ressamı, arkeoloğu ve müzecisidir.",
+    "1887'de Sayda'da yaptığı kazıda bugün İstanbul Arkeoloji Müzeleri'nde sergilenen İskender Lahdi'ni gün ışığına çıkardı.",
+    "1882'de kurduğu Sanayi-i Nefise Mektebi bugün Mimar Sinan Güzel Sanatlar Üniversitesi olarak yaşıyor ve Türkiye'de sanat eğitiminin başlangıcı sayılıyor."
+  ],
+  "actions": [
+    {
+      "id": "sanayi-i-nefise",
+      "year": 1882,
+      "text": "Sanayi-i Nefise Mektebi'ni kurdu.",
+      "cause": "Osman Hamdi, Paris'te dokuz yıl boyunca Jean-Léon Gérôme ve Gustave Boulanger'in atölyelerinde resim çalışmıştı. 1881'de [[f:abdulhamid-ii|II. Abdülhamid]] onu Philipp Anton Dethier'nin ölümüyle boşalan Müze-i Hümayun müdürlüğüne getirdi. Müzenin yanında resim, heykel ve mimarlık öğretecek bir okul açmak da onun işi oldu.",
+      "consequence": "1 Ocak 1882'de okulun müdürlüğüne atandı; dersler Mart 1883'te başladı ve o 1910'daki ölümüne kadar okulun başında kaldı. Okulun mezunları 1909'da Osmanlı Ressamlar Cemiyeti'ni kurdu; cemiyetin fahri başkanı, Osman Hamdi'den de ders almış olan [[f:abdulmecid-efendi|Abdülmecid Efendi]] oldu. Okul bugün Mimar Sinan Güzel Sanatlar Üniversitesi adını taşıyor.",
+      "depth": "Okulun ilk hocaları arasında Avrupalı ressamlar da vardı; örneğin İtalyan ressam Salvatore Valeri burada 1915'e kadar yağlıboya dersleri verdi. Osman Hamdi'nin Paris'e gidiş yılı kaynaklarda farklıdır: TDV İslâm Ansiklopedisi 1857 der ve orada yaklaşık on iki yıl kaldığını yazar, Metropolitan Müzesi ve İngilizce Vikipedi ise 1860-1869 yıllarını verir.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "gac",
+        "met",
+        "sakip",
+        "valeri"
+      ]
+    },
+    {
+      "id": "sayda-kazisi",
+      "year": 1887,
+      "text": "Sayda'da kazı yaparak İskender Lahdi'ni çıkardı.",
+      "cause": "O yıllarda Avrupalı kazıcılar Osmanlı topraklarında buldukları eserleri kendi ülkelerinin müzelerine götürüyordu. Osman Hamdi 1884'te çıkardığı Âsâr-ı Atîka Nizamnamesi ile toprak altındaki eski eserleri devlet malı saydırdı ve yurt dışına çıkarılmalarını yasakladı. 1883'te de müzenin ilk kazısını Nemrut Dağı'nda yapmıştı.",
+      "consequence": "1887'de bugün Lübnan'da kalan Sayda (Sidon) yakınlarındaki kral mezarlığında yaptığı kazıda dört büyük oymalı lahit buldu; aralarında İskender Lahdi ve Ağlayan Kadınlar Lahdi de vardı. Lahitler İstanbul'a getirildi. Mimar Alexandre Vallaury'nin tasarladığı yeni müze binasının ilk bölümü 1891'de açıldı; bina bugün İstanbul Arkeoloji Müzeleri'nin merkezidir.",
+      "depth": "İskender Lahdi, adını üzerindeki Büyük İskender kabartmalarından alır; İskender'in kendi mezarı değildir. Uzun süre İskender'in Sayda'ya kral yaptığı Abdalonymos'un mezarı sayıldı; bazı tarihçiler ise lahdin Pers soylusu Mazaios için yapıldığını savunur. Kazıyı Osman Hamdi tek başına yapmadı: kaynaklar ekibinde Demosten Baltacı ve Yervant Voskan'ı da anar. 1884 nizamnamesi, TDV İslâm Ansiklopedisi'ne göre 1973'e kadar Türkiye'nin eski eserler yasası olarak kaldı.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "lahit",
+        "gac"
+      ]
+    },
+    {
+      "id": "kaplumbaga-terbiyecisi",
+      "year": 1906,
+      "text": "Kaplumbağa Terbiyecisi tablosunu yaptı.",
+      "cause": "Osman Hamdi'nin Paris'teki hocası Gérôme, Doğu'yu tiyatro sahnesi gibi kurgulanmış tablolarla anlatan Fransız ressamlarındandı; Osman Hamdi de tablolarını aynı titizlikle kurdu, hatta poz vermek için kendini kostümlerle fotoğrafladı. Ama o Doğu'yu dışarıdan gelen bir gezgin olarak değil, onun içinde yaşayan biri olarak resmediyordu. Bu yüzden eserleri Batı'daki [[c:oryantalizm|oryantalizm]] kalıplarını zorladı.",
+      "consequence": "Tablo 1906'da Paris Salonu'nda \"L'homme aux tortues\" (Kaplumbağalı Adam) adıyla sergilendi. Bursa Yeşil Cami'nin harap bir üst odasında, sırtında nakkare davulu, elinde ney olan yaşlı bir adam, yapraklara dalmış beş kaplumbağayı eğitmeye çalışır. 2004'te İstanbul'da yaklaşık 3,5 milyon dolara satılarak uzun yıllar en pahalı Türk tablosu oldu ve bugün Pera Müzesi'nde sergileniyor.",
+      "depth": "Tablo genellikle Osmanlı'da reformların yavaş ve sonuçsuz ilerleyişine yönelik bir hiciv olarak yorumlanır; bu yorum özellikle 1908'de II. Meşrutiyet'in ilanından sonra yaygınlaştı. Bazı yorumculara göre yaşlı adam Osman Hamdi'nin kendisidir. Ressam 1907'de tablonun daha küçük ikinci bir versiyonunu da yaptı.",
+      "sources": [
+        "tortoise",
+        "pera",
+        "met"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "istanbul",
+        "nameTr": "İstanbul",
+        "historicName": "Kostantiniyye",
+        "lat": 41.0082,
+        "lon": 28.9784
+      },
+      "precision": "city",
+      "from": 1842,
+      "to": 1860,
+      "event": "Sonradan sadrazam olacak İbrahim Edhem Paşa'nın oğlu olarak doğdu; Beşiktaş'ta ve Mekteb-i Maârif-i Adliyye'de okudu."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1860,
+      "to": 1869,
+      "event": "Hukuk okumaya gönderildiği Paris'te resme yöneldi; Gérôme ve Boulanger'in atölyelerinde çalıştı."
+    },
+    {
+      "place": {
+        "slug": "bagdat",
+        "nameTr": "Bağdat",
+        "historicName": "Bağdat",
+        "lat": 33.3152,
+        "lon": 44.3661
+      },
+      "precision": "city",
+      "from": 1869,
+      "to": 1871,
+      "event": "Vali Midhat Paşa'nın yanında vilayetin dış işleri müdürü olarak çalıştı, resim yapmayı sürdürdü."
+    },
+    {
+      "place": {
+        "slug": "viyana",
+        "nameTr": "Viyana",
+        "historicName": "Wien",
+        "lat": 48.2082,
+        "lon": 16.3738
+      },
+      "precision": "city",
+      "from": 1873,
+      "to": 1873,
+      "event": "Viyana Dünya Sergisi'ne Osmanlı komiseri olarak atandı ve Osmanlı kıyafetlerini serginin parçası yaptı."
+    },
+    {
+      "place": {
+        "slug": "istanbul-arkeoloji-muzeleri",
+        "nameTr": "İstanbul Arkeoloji Müzeleri, İstanbul",
+        "lat": 41.0117,
+        "lon": 28.9814
+      },
+      "precision": "building",
+      "from": 1881,
+      "to": 1910,
+      "event": "Müze-i Hümayun'un müdürü oldu; ölümüne kadar müzeyi ve yanındaki Sanayi-i Nefise Mektebi'ni yönetti."
+    },
+    {
+      "place": {
+        "slug": "nemrut-dagi",
+        "nameTr": "Nemrut Dağı, Adıyaman",
+        "lat": 37.9806,
+        "lon": 38.7408
+      },
+      "precision": "region",
+      "from": 1883,
+      "to": 1883,
+      "event": "Müzenin ilk kazısını Kommagene krallarının anıt mezarında yaptı."
+    },
+    {
+      "place": {
+        "slug": "sayda",
+        "nameTr": "Sayda",
+        "historicName": "Sidon",
+        "lat": 33.5631,
+        "lon": 35.3689
+      },
+      "precision": "city",
+      "from": 1887,
+      "to": 1887,
+      "event": "Kral mezarlığındaki kazıda İskender Lahdi ile birlikte dört büyük lahit buldu."
+    },
+    {
+      "place": {
+        "slug": "eskihisar",
+        "nameTr": "Eskihisar, Gebze",
+        "lat": 40.7697,
+        "lon": 29.4264
+      },
+      "precision": "district",
+      "from": 1910,
+      "to": 1910,
+      "event": "1884'ten beri yazlarını geçirdiği köşkün arkasındaki koruya, vasiyeti üzerine gömüldü; İstanbul'da Kuruçeşme'deki yalısında ölmüştü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "abdulhamid-ii",
+      "type": "served_under",
+      "note": "II. Abdülhamid döneminde 1881'de Müze-i Hümayun müdürü oldu ve 1882'de Sanayi-i Nefise Mektebi'nin başına getirildi."
+    },
+    {
+      "to": "abdulmecid-efendi",
+      "type": "taught",
+      "note": "Sakıp Sabancı Müzesi'ne göre Osman Hamdi, Abdülmecid Efendi'nin resim hocalarından biriydi."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "oryantalizm",
+      "term": "Oryantalizm",
+      "meaning": "19. yüzyılda Batılı ressam ve yazarların Doğu'yu, çoğu zaman egzotik ve gizemli bir masal dünyası gibi anlatması; Doğu'yu inceleyen bilim dalına da bu ad verilir.",
+      "root": {
+        "letters": "oriens",
+        "language": "Latince",
+        "meaning": "doğan (güneş); güneşin doğduğu yön, doğu"
+      },
+      "related": [
+        {
+          "term": "oryantalist",
+          "meaning": "Doğu'yu resmeden ya da inceleyen kişi"
+        },
+        {
+          "term": "oryantasyon",
+          "meaning": "yön bulma, yeni bir yere alışma; aslında doğuya yönelme"
+        },
+        {
+          "term": "Orient Express",
+          "meaning": "Paris'i İstanbul'a bağlayan ünlü tren"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "Osman Hamdi Bey",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/osman-hamdi-bey"
+    },
+    {
+      "id": "wiki",
+      "title": "Osman Hamdi Bey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Osman_Hamdi_Bey",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "gac",
+      "title": "Osman Hamdi Bey",
+      "publisher": "Kültür Varlıkları ve Müzeler Genel Müdürlüğü / Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/fwURfvKAGC00cw"
+    },
+    {
+      "id": "met",
+      "title": "Orientalism: Between Fact and Fantasy",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/exhibitions/orientalism-between-fact-and-fantasy/inside-the-exhibition"
+    },
+    {
+      "id": "lahit",
+      "title": "Alexander Sarcophagus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Sarcophagus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "tortoise",
+      "title": "The Tortoise Trainer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pera",
+      "title": "The Tortoise Trainer (1906) by Osman Hamdi Bey",
+      "publisher": "Pera Müzesi / Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/OQWRYbVYbrP3cg"
+    },
+    {
+      "id": "sakip",
+      "title": "Abdülmecid Efendi",
+      "publisher": "Sakıp Sabancı Müzesi",
+      "url": "https://www.sakipsabancimuzesi.org/en/artist/263/709"
+    },
+    {
+      "id": "valeri",
+      "title": "Salvatore Valeri",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salvatore_Valeri",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Osman hamdi.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osman_hamdi.jpg",
+    "title": "Osman Hamdi Bey'in portre fotoğrafı",
+    "author": "Bilinmiyor",
+    "created": "1909",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.49,
+      "y": 0.345,
+      "size": 0.72
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "slug": "michelangelo",
+  "nameTr": "Michelangelo",
+  "nameEn": "Michelangelo Buonarroti",
+  "wikiTitleTr": "Michelangelo",
+  "kind": "artist",
+  "roles": [
+    "Heykeltıraş",
+    "Ressam",
+    "Mimar",
+    "Şair"
+  ],
+  "birth": {
+    "year": 1475,
+    "place": "Caprese (Toskana)"
+  },
+  "death": {
+    "year": 1564,
+    "place": "Roma"
+  },
+  "summary": [
+    "Michelangelo Buonarroti, 1475'te Toskana'daki Caprese'de doğan ve 88 yıl yaşayan İtalyan heykeltıraş, ressam ve mimardır.",
+    "Floransa'da 1504'te bitirdiği dev mermer Davut heykeli, Floransa Cumhuriyeti'nin simgesi oldu.",
+    "Roma'da boyadığı Sistina Şapeli tavanı ve kubbesini tasarladığı Aziz Petrus Bazilikası, onu kendisinden sonraki ressam, heykeltıraş ve mimarların en çok örnek aldığı ustalardan biri yaptı."
+  ],
+  "actions": [
+    {
+      "id": "davut",
+      "year": 1504,
+      "text": "Floransa'da Davut heykelini bitirdi.",
+      "cause": "Mediciler 1494'te Floransa'dan kovulmuş, şehir yeniden cumhuriyet olmuştu. Floransa katedralinin atölyesinde, 1465'te Agostino di Duccio'nun yontmaya başlayıp bıraktığı dev bir Carrara mermeri yarım duruyordu. Roma'da yaptığı Pietà ile ün kazanıp 1501'de dönen 26 yaşındaki Michelangelo bu bloktan bir Davut çıkarmayı üstlendi.",
+      "consequence": "Michelangelo heykeli 1501–1504 arasında yonttu; Davut'u Golyat'la dövüşten önceki gergin anında, sapanını omzuna almış hâlde gösterdi. 5,17 metre yüksekliğindeki heykelin nereye konacağını tartışan 30 kişilik kurulda [[f:leonardo-da-vinci|Leonardo da Vinci]] ve Botticelli de vardı; heykel sonunda Palazzo Vecchio'nun önüne, Signoria Meydanı'na dikildi. Güçlü düşmanlarına karşı ayakta duran küçük Davut, Floransa Cumhuriyeti'nin simgesi oldu; asıl heykel 1873'ten beri Accademia Galerisi'nde, meydanda ise 1910'dan beri bir kopyası duruyor.",
+      "depth": "Aynı yıl, 1504'te, cumhuriyet Palazzo Vecchio'nun büyük salonunun karşılıklı iki duvarını Leonardo'ya ve Michelangelo'ya verdi: Leonardo Anghiari Savaşı'nı, Michelangelo Cascina Savaşı'nı yapacaktı. İkisi de bitmedi ve ikisi de kayboldu. Vasari ikisi arasında \"çok büyük bir soğukluk\" olduğunu yazar; 1540'larda yazılmış anonim bir el yazması da genç Michelangelo'nun herkesin önünde Leonardo'yu Milano'da bitiremediği at heykeliyle alaya aldığını anlatır. Bazı tarihçiler bu hikâyelerin anlatıyı renklendirmek için büyütülmüş olabileceği uyarısında bulunur.",
+      "sources": [
+        "wiki-en",
+        "wiki-david",
+        "wiki-leonardo",
+        "wiki-anghiari",
+        "finestre"
+      ]
+    },
+    {
+      "id": "sistina-tavani",
+      "year": 1508,
+      "text": "Roma'da Sistina Şapeli'nin tavanını boyamaya başladı.",
+      "cause": "Papa II. Julius 1505'te Michelangelo'yu kendi mezar anıtını yapması için Roma'ya çağırdı, ama sonra işi askıya aldı. Kırgın Michelangelo 17 Nisan 1506'da Roma'dan gizlice kaçıp Floransa'ya döndü; biyografisini yazan Condivi'ye göre bu sırada Osmanlı sultanı [[f:bayezid-ii|II. Bayezid]]'in İstanbul ile Galata arasına köprü kurma teklifini kabul edip İstanbul'a gitmeyi bile düşündü, ama Floransa'nın yöneticisi Piero Soderini onu vazgeçirdi. 1506 sonunda Bologna'da papadan özür diledi ve onun için dev bir bronz heykel yaptı.",
+      "consequence": "1508'de papa ona Vatikan'daki Sistina Şapeli'nin tavanını verdi. Michelangelo 1512'ye kadar süren işte, Tanrı'nın Âdem'i yaratışı dâhil Tevrat'taki Yaratılış hikâyesinden sahneleri ve 300'den fazla figürü tavana [[c:fresk|fresk]] tekniğiyle boyadı. Son sahneyi tek bir günde boyadığı anlatılır. Michelangelo 1536–1541 arasında aynı şapelin duvarına Kıyamet Günü'nü de yaptı.",
+      "depth": "Condivi'ye göre işi papaya Bramante ve rakipleri önermişti; ya reddedip papayı kızdıracağını ya da Rafael'in gerisinde kalacağını umuyorlardı. Michelangelo da resmin kendi sanatı olmadığını, kendisinin heykeltıraş olduğunu söylemişti. Condivi tavanın 20 ayda ve tek başına boyandığını yazar; bugünkü tarihçilere göre iş yaklaşık dört yıl sürdü ve Michelangelo'nun yardımcıları da vardı. Bologna'daki bronz papa heykeli ise 1511'de, papanın kovduğu Bentivoglio ailesi şehre dönünce halk tarafından yıkıldı.",
+      "sources": [
+        "wiki-en",
+        "condivi",
+        "wiki-1511"
+      ]
+    },
+    {
+      "id": "aziz-petrus",
+      "year": 1546,
+      "text": "Aziz Petrus Bazilikası'nın baş mimarı oldu.",
+      "cause": "Michelangelo 1534'te Floransa'dan son kez ayrılıp Roma'ya yerleşti ve önce Sistina Şapeli'nin duvarına Kıyamet Günü'nü boyadı. Roma'da eski Aziz Petrus Bazilikası'nın yerine yapılan yeni bazilikanın inşaatı ise onlarca yıldır sürüyor, işin başındaki mimarlar birbiri ardına değişiyordu.",
+      "consequence": "1546'da yetmişini geçmiş olan Michelangelo bazilikanın baş mimarı oldu ve bugün Roma'nın simgesi olan büyük kubbeyi tasarladı. 18 Şubat 1564'te Roma'da öldüğünde kubbe bitmemişti. Giacomo della Porta ve Domenico Fontana kubbeyi 1588–1590 arasında, Michelangelo'nun tasarımını biraz daha dikleştirerek yaptılar.",
+      "depth": "Michelangelo Roma'da ölmesine rağmen, kendi isteği üzerine cenazesi Floransa'ya götürüldü ve Santa Croce Bazilikası'na gömüldü.",
+      "sources": [
+        "wiki-en",
+        "wiki-dellaporta"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "caprese-michelangelo",
+        "nameTr": "Caprese Michelangelo",
+        "historicName": "Caprese",
+        "lat": 43.6406,
+        "lon": 11.9853
+      },
+      "precision": "city",
+      "from": 1475,
+      "to": 1475,
+      "event": "6 Mart'ta bu küçük Toskana kasabasında doğdu; çocukluğu Floransa'da geçti."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1475,
+      "to": 1494,
+      "event": "1488'de Ghirlandaio'nun atölyesine girdi ve Lorenzo de' Medici'nin çevresinde yetişti; 1494'te Venedik ve Bologna'ya gitti."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1496,
+      "to": 1501,
+      "event": "Bacchus heykelini ve 24 yaşında bitirdiği, imzasını taşıyan tek eseri Pietà'yı yaptı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1501,
+      "to": 1505,
+      "event": "Davut heykelini yonttu ve Cascina Savaşı'nın kartonunu çizdi."
+    },
+    {
+      "place": {
+        "slug": "bologna",
+        "nameTr": "Bologna",
+        "lat": 44.4949,
+        "lon": 11.3426
+      },
+      "precision": "city",
+      "from": 1506,
+      "to": 1508,
+      "event": "II. Julius'la barıştı ve San Petronio Kilisesi'nin cephesi için papanın dev bronz heykelini yaptı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1508,
+      "to": 1516,
+      "event": "Sistina Şapeli'nin tavanını 1508–1512 arasında boyadı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1516,
+      "to": 1534,
+      "event": "Medici Şapeli'ni ve Laurenziana Kütüphanesi'ni tasarladı; 1529 kuşatmasında şehrin surlarını güçlendirdi."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1534,
+      "to": 1564,
+      "event": "Kıyamet Günü'nü boyadı, Aziz Petrus Bazilikası'nın mimarı oldu ve 18 Şubat 1564'te öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "leonardo-da-vinci",
+      "type": "opposed",
+      "note": "1504'te Palazzo Vecchio'nun aynı salonunda karşılıklı duvarlara savaş resmi yapmakla görevlendirilen iki usta arasında, Vasari'ye göre büyük bir soğukluk ve rekabet vardı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "fresk",
+      "term": "Fresk",
+      "meaning": "Yaş kireç sıvanın üzerine suyla karıştırılmış boyayla yapılan duvar resmi; boya sıvayla birlikte kuruyarak duvarın parçası olur, bu yüzden her gün ancak sıvanın yaş kalacağı kadar bir parça boyanabilir.",
+      "root": {
+        "letters": "fresco",
+        "language": "İtalyanca",
+        "meaning": "taze, yaş"
+      },
+      "related": [
+        {
+          "term": "affresco",
+          "meaning": "İtalyancada \"yaşın üzerine\" yapılan duvar resmi"
+        },
+        {
+          "term": "al fresco",
+          "meaning": "açık havada, serinlikte (örneğin açık havada yemek)"
+        },
+        {
+          "term": "secco",
+          "meaning": "İtalyanca \"kuru\"; kurumuş sıva üzerine yapılan duvar resmi"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-en",
+      "title": "Michelangelo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Michelangelo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-david",
+      "title": "David (Michelangelo)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/David_(Michelangelo)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-dellaporta",
+      "title": "Giacomo della Porta",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giacomo_della_Porta",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "condivi",
+      "title": "Michael Angelo Buonarroti (Charles Holroyd, Condivi'nin Michelangelo biyografisinin çevirisiyle, 1903)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/19332/19332-h/19332-h.html"
+    },
+    {
+      "id": "wiki-leonardo",
+      "title": "Leonardo da Vinci",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-anghiari",
+      "title": "The Battle of Anghiari (Leonardo)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Battle_of_Anghiari_(Leonardo)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "finestre",
+      "title": "The Battle of Cascina: when Michelangelo competed with Leonardo da Vinci",
+      "publisher": "Finestre sull'Arte",
+      "url": "https://www.finestresullarte.info/en/works-and-artists/the-battle-of-cascina-when-michelangelo-competed-with-leonardo-da-vinci"
+    },
+    {
+      "id": "wiki-1511",
+      "title": "1511 in art",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1511_in_art",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Michelangelo Daniele da Volterra (dettaglio).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg",
+    "title": "Daniele da Volterra'ya atfedilen yağlı boya portreden ayrıntı (Metropolitan Sanat Müzesi)",
+    "author": "Daniele da Volterra (atfedilir)",
+    "created": "1545",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.56,
+      "y": 0.46,
+      "size": 0.9
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}
