@@ -1,0 +1,234 @@
+{
+  "slug": "kopernik",
+  "nameTr": "Nikolaus Kopernik",
+  "nameEn": "Nicolaus Copernicus",
+  "wikiTitleTr": "Nicolaus Copernicus",
+  "kind": "scholar",
+  "roles": [
+    "Astronom",
+    "Matematikçi"
+  ],
+  "birth": {
+    "year": 1473,
+    "place": "Toruń"
+  },
+  "death": {
+    "year": 1543,
+    "place": "Frombork"
+  },
+  "summary": [
+    "Nikolaus Kopernik, 1473'te bugün Polonya'da kalan Toruń'da doğan astronomdur.",
+    "Öldüğü yıl, 1543'te yayımlanan kitabında evrenin merkezinde Dünya'nın değil Güneş'in durduğunu ve Dünya'nın onun çevresinde döndüğünü savundu.",
+    "Bu fikir, Galileo ve Kepler'in elinde yaklaşık 1.400 yıllık Batlamyus evrenini yıkan bilim devriminin başlangıcı oldu."
+  ],
+  "actions": [
+    {
+      "id": "commentariolus",
+      "year": 1514,
+      "text": "Güneş merkezli evren fikrini ilk kez kısa bir elyazmasında anlattı.",
+      "cause": "Kopernik 1491–1495'te Krakov Üniversitesi'nde astronomi okudu, 1496'dan sonra Bologna'da astronom Domenico Maria Novara'nın yardımcısı oldu. O dönemde gökbilim, Dünya'yı evrenin merkezine koyan Batlamyus'un sistemine dayanıyordu. Gezegenlerin gökteki ileri geri hareketini açıklamak için bu sisteme çember üstüne çember eklenmiş, sistem çok karmaşık hâle gelmişti.",
+      "consequence": "Kopernik 1514'ten önce Küçük Yorum (Commentariolus) adlı birkaç sayfalık bir elyazmasında yedi temel varsayım sıraladı: evrenin merkezinde Güneş vardı, Dünya her gün kendi çevresinde, her yıl da Güneş'in çevresinde dönüyordu. Bu [[c:gunes-merkezli|Güneş merkezli]] sistemi bastırmadı, yalnızca birkaç dostuna elyazması olarak gösterdi.",
+      "depth": "Dünya'nın hareket ettiğini söyleyen ilk kişi Kopernik değildi: kitabının sunuş yazısında bu düşünceyi savunan eskiler arasında [[f:pisagor|Pisagor'un izleyicilerini]] anar; Sisamlı Aristarkhos da MÖ 3. yüzyılda Güneş'i merkeze koymuştu. Kopernik'in kullandığı bazı matematik araçları, Tusi çifti ve İbnü'ş-Şâtır'ın modelleri gibi, İslam astronomlarının yöntemlerine çok benzer. Bilim tarihçisi F. Jamil Ragep'e göre Kopernik doğmadan kısa süre önce İstanbul'da bulunan [[f:ali-kuscu|Ali Kuşçu]] da Dünya'nın dönme ihtimalini tartışmıştı; bu fikirlerin Kopernik'e ulaşıp ulaşmadığı ise tartışmalıdır.",
+      "sources": [
+        "mactutor",
+        "wiki-en",
+        "ragep"
+      ]
+    },
+    {
+      "id": "de-revolutionibus",
+      "year": 1543,
+      "text": "Göksel Kürelerin Dönüşleri Üzerine'yi (De revolutionibus) yayımladı.",
+      "cause": "Kopernik 1510'dan sonra Frombork'ta katedral kanoniği, yani kilise görevlisi olarak yaşadı ve kitabı yıllarca bu görevin yanında yazdı, ama yayımlamayı erteledi. 1539'da genç matematikçi Georg Joachim Rheticus yanına geldi, iki yıl kaldı ve onu kitabı bastırmaya yüreklendirdi; 1541'de elyazmasını basılmak üzere Nürnberg'e götürdü.",
+      "consequence": "Kitap 1543'te Nürnberg'de basıldı ve Papa III. Paulus'a ithaf edildi. Kopernik aynı yıl 24 Mayıs'ta Frombork'ta öldü; anlatıya göre basılı kitabı ölüm döşeğinde eline aldı. Kitap sonraki yüzyılda [[f:galileo|Galileo]] ve Kepler'in çalışmalarının temeli oldu; Kilise ise 1616'da onu düzeltilinceye kadar yasakladı.",
+      "depth": "Kitaba Andreas Osiander'in yazdığı imzasız bir önsöz eklendi; bu önsöz sistemin gerçeği anlatmadığını, yalnızca hesap kolaylığı sağlayan bir varsayım olduğunu söylüyordu ve uzun süre Kopernik'in kendi görüşü sanıldı. Kopernik'in sisteminde de gezegenler hâlâ kusursuz çemberler üzerinde dönüyordu; gezegenlerin elips çizdiğini sonraki yüzyılın başında Kepler gösterecekti.",
+      "sources": [
+        "mactutor",
+        "wiki-en"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "torun",
+        "nameTr": "Toruń",
+        "historicName": "Thorn",
+        "lat": 53.0138,
+        "lon": 18.5984
+      },
+      "precision": "city",
+      "from": 1473,
+      "to": 1488,
+      "event": "Tüccar bir ailenin oğlu olarak doğdu; babası ölünce dayısı Lucas Watzenrode onu himayesine aldı."
+    },
+    {
+      "place": {
+        "slug": "krakow",
+        "nameTr": "Krakov",
+        "historicName": "Kraków",
+        "lat": 50.0647,
+        "lon": 19.945
+      },
+      "precision": "city",
+      "from": 1491,
+      "to": 1495,
+      "event": "Krakov Üniversitesi'nde matematik ve astronomi okudu; diploma almadan ayrıldı."
+    },
+    {
+      "place": {
+        "slug": "bologna",
+        "nameTr": "Bologna",
+        "lat": 44.4949,
+        "lon": 11.3426
+      },
+      "precision": "city",
+      "from": 1496,
+      "to": 1500,
+      "event": "Kilise hukuku okurken astronom Domenico Maria Novara'nın yardımcısı oldu."
+    },
+    {
+      "place": {
+        "slug": "padova",
+        "nameTr": "Padova",
+        "lat": 45.4064,
+        "lon": 11.8768
+      },
+      "precision": "city",
+      "from": 1501,
+      "to": 1503,
+      "event": "Tıp okudu; 1503'te Ferrara Üniversitesi'nden kilise hukuku doktorası aldı."
+    },
+    {
+      "place": {
+        "slug": "lidzbark-warminski",
+        "nameTr": "Lidzbark Warmiński",
+        "historicName": "Heilsberg",
+        "lat": 54.126,
+        "lon": 20.581
+      },
+      "precision": "city",
+      "from": 1503,
+      "to": 1510,
+      "event": "Piskopos olan dayısının sarayında onun sekreteri ve hekimi olarak çalıştı."
+    },
+    {
+      "place": {
+        "slug": "frombork",
+        "nameTr": "Frombork",
+        "historicName": "Frauenburg",
+        "lat": 54.3578,
+        "lon": 19.6815
+      },
+      "precision": "city",
+      "from": 1510,
+      "to": 1516,
+      "event": "Katedral kanoniği olarak yerleşti; Güneş merkezli sistemi anlatan Commentariolus'u yazdı."
+    },
+    {
+      "place": {
+        "slug": "olsztyn",
+        "nameTr": "Olsztyn",
+        "historicName": "Allenstein",
+        "lat": 53.7784,
+        "lon": 20.4801
+      },
+      "precision": "city",
+      "from": 1516,
+      "to": 1521,
+      "event": "Bölgenin yöneticisi oldu; Polonya-Töton savaşında şehrin Töton Şövalyelerine karşı savunmasını yönetti."
+    },
+    {
+      "place": {
+        "slug": "frombork",
+        "nameTr": "Frombork",
+        "historicName": "Frauenburg",
+        "lat": 54.3578,
+        "lon": 19.6815
+      },
+      "precision": "city",
+      "from": 1521,
+      "to": 1543,
+      "event": "Hayatının geri kalanını burada geçirdi; kitabı 1543'te basıldı ve aynı yıl 24 Mayıs'ta öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "galileo",
+      "type": "influenced",
+      "note": "Galileo, Kopernik'in Güneş merkezli sistemini savundu ve 1632'de yayımladığı Diyalog'da onu Aristoteles ile Batlamyus'un Dünya merkezli sistemine karşı açıkça üstün gösterdi."
+    },
+    {
+      "to": "ibrahim-muteferrika",
+      "type": "influenced",
+      "note": "Müteferrika, 1732'de bastığı Cihannüma'ya eklediği yazılarla Kopernik'in Güneş merkezli sistemini Osmanlı okurlarına ilk tanıtanlardan oldu."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "gunes-merkezli",
+      "term": "Güneş merkezli sistem (heliosantrizm)",
+      "meaning": "Güneş'i evrenin ya da gezegen sisteminin merkezine koyan, Dünya'nın onun çevresinde döndüğünü söyleyen görüş.",
+      "root": {
+        "letters": "helios + kentron",
+        "language": "Yunanca",
+        "meaning": "Güneş + merkez (pergelin sivri ucu)"
+      },
+      "related": [
+        {
+          "term": "helyum",
+          "meaning": "ilk kez Güneş'in ışığında bulunduğu için Güneş'in adını taşıyan element"
+        },
+        {
+          "term": "jeosantrik",
+          "meaning": "yer merkezli; Dünya'yı merkeze koyan (geo: yer)"
+        },
+        {
+          "term": "santral",
+          "meaning": "merkez; Latince centrum yoluyla aynı kökten"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mactutor",
+      "title": "Nicolaus Copernicus",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Nicolaus Copernicus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ragep",
+      "title": "Tūsī and Copernicus: The Earth's Motion in Context (F. Jamil Ragep, 2001)",
+      "publisher": "Science in Context, Cambridge University Press",
+      "url": "https://cambridge.org/core/journals/science-in-context/article/tdotuus-and-copernicus-the-earths-motion-in-context/5C1FCB3528509213BD5CB1B32CBD1D72"
+    }
+  ],
+  "portrait": {
+    "file": "Nikolaus Kopernikus MOT.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg",
+    "title": "Toruń Belediye Binası'ndaki yağlı boya portre",
+    "author": "Bilinmiyor",
+    "created": "1580 civarı",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.53,
+      "y": 0.43,
+      "size": 0.78
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

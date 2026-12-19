@@ -93,6 +93,11 @@
       "to": "platon",
       "type": "influenced",
       "note": "Platon, Pisagorcuların sayı, ruh ve evren düzeni üzerine düşüncelerini kendi felsefesine taşıdı; Pisagorcu Arkhytas'ın dostuydu."
+    },
+    {
+      "to": "kopernik",
+      "type": "influenced",
+      "note": "Kopernik, De revolutionibus'un sunuş yazısında Dünya'nın hareket ettiğini savunan eskiler arasında Pisagorcuları anar."
     }
   ],
   "concepts": [

@@ -18,6 +18,9 @@ Which pictures of the figures are used, which are not, and why. The rule is in
 - **Added 2026-12-19:** 22 composers. 20 have a portrait: oil portraits and photographs from the composers'
   lifetime, and posthumous portraits of Mozart and Schubert. Itri, Dede Efendi and Ulvi Cemal Erkin have no acceptable
   picture on Commons; Erkin's one photograph was then accepted by the owner with a licence doubt (R27). Commons was read through a browser; every picture was looked at and the crops were checked.
+- **Added 2026-12-19 (later):** Ibn Sina, al-Ghazali, Ibn Rushd, Erasmus, Machiavelli, Copernicus and Galileo. Six
+  have a portrait; for the medieval thinkers they are later European likenesses, marked representative. Al-Ghazali has
+  none: every picture of him on Commons is a modern imagining.
 - **Second look:** The first review asked that the date or the author of every work be documented on its file page,
   and accepted 28. That left out Atatürk and nine sultans whose pictures are plainly old works. The rule was widened
   (R21) and 13 more pictures were accepted; for Mehmed II the picture was replaced by the one the owner pointed at.
@@ -120,6 +123,12 @@ None of these names both a date and an author on its file page; each was looked 
 | cemal-resit-rey | Photograph published in the newspaper Akşam, 3 May 1950, author unknown; a grainy halftone | Photograph dated more than 70 years ago, author unknown | Public domain | no |
 | ahmet-adnan-saygun | Studio photograph of him as a boy, İzmir, 1915, author unknown | Photograph dated more than 70 years ago, author unknown | Public domain | no |
 | ulvi-cemal-erkin | Photograph of him at about sixty; Commons marks it public domain under the impossible date 1896 | Accepted by the owner although it fails R21 (R27); marked with a licence doubt | Public domain | no |
+| ibn-sina | Engraving in André Thevet's Les vrais pourtraits et vies des hommes illustres, 1584 (Smithsonian Libraries) | Dated 1584 | Public domain | yes |
+| ibn-rusd | Detail of Andrea di Bonaiuto's fresco Triumph of St. Thomas Aquinas, Santa Maria Novella, about 1365–1367; a small file | Fresco of an earlier age, a flat work | Public domain | yes |
+| erasmus | Portrait by Hans Holbein the Younger, 1523 (National Gallery, London) | Dated 1523 | Public domain | no |
+| machiavelli | Portrait by Santi di Tito, second half of the 16th century (Palazzo Vecchio) | Painter died in 1603 | Public domain | yes |
+| kopernik | Portrait, about 1580, author unknown (Toruń Town Hall) | Painting of an earlier age | Public domain | yes |
+| galileo | Portrait by Justus Sustermans, 1636–1640 (National Maritime Museum) | Painter died in 1681 | Public domain | no |
 
 ## Not accepted
 
@@ -136,6 +145,7 @@ None of these names both a date and an author on its file page; each was looked 
 | piri-reis | Photograph of a bust, 2014, CC0 | Photograph of a bust |
 | itri | Banknote likeness by the Central Bank of Turkey, CC BY-SA 3.0; otherwise only his grave | Modern work; licence is not accepted |
 | dede-efendi | Charcoal-style drawing uploaded in 2020 as the uploader's own work; "Dede Efendi.jpg" (1899) shows Zekai Dede Efendi | Modern work of undocumented origin; the old photograph shows another person |
+| gazzali | A calligraphy of his name (CC BY-SA), book covers of 1902 and 1909, an imaginary drawing by Khalil Gibran (1917), a 1961 sketch and an AI image | No likeness of an earlier age; the drawings are modern imaginings |
 
 ## What is not certain
 

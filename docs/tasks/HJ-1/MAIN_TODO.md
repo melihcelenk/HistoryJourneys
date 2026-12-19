@@ -44,6 +44,7 @@
 | 16 | Yeni figür: I. Konstantin | 🟡 Kısmi | 90% | `PHASE16.md` |
 | 17 | Antik filozoflar ve milattan önceki yıllar | 🟢 Tamamlandı | 100% | `PHASE17.md` |
 | 18 | Besteciler: dönemlerine göre 22 besteci | 🟢 Tamamlandı | 100% | `PHASE18.md` |
+| 19 | İslam düşünürleri, Rönesans ve Bilim Devrimi | 🟢 Tamamlandı | 100% | `PHASE19.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -313,3 +314,10 @@ haritadaki bayraklarda da görünür.
 
 Barok'tan 20. yüzyıla 16 Batılı besteci ve Itrî'den Türk Beşleri'ne 6 Türk bestecisi, dönemlerine göre ayrı hatlarda
 eklenir. Aralarındaki hoca, etki ve hizmet bağları onları birbirine ve Osmanlı ile Cumhuriyet figürlerine bağlar.
+
+### 🟢 Faz 19 — İslam düşünürleri, Rönesans ve Bilim Devrimi
+
+**Durum:** 🟢 Tamamlandı · **Tamamlanma:** 100% · **Ayrıntı:** [`PHASE19.md`](PHASE19.md)
+
+İbn Sînâ, Gazzâlî, İbn Rüşd, Erasmus, Machiavelli, Kopernik ve Galileo iki yeni hatta eklenir; Aristoteles, Seneca,
+Pisagor, Fatih ve İbrahim Müteferrika'ya bağlanırlar.

@@ -83,5 +83,17 @@
     "nameTr": "Cumhuriyet dönemi: Türk Beşleri",
     "description": "Halk ezgilerini çok sesli müzikle buluşturan ilk kuşak.",
     "members": ["cemal-resit-rey", "ulvi-cemal-erkin", "ahmet-adnan-saygun"]
+  },
+  {
+    "slug": "islam-dusuncesi",
+    "nameTr": "İslam düşüncesi",
+    "description": "Aristoteles'i yeniden okuyan filozoflar ve onlara karşı çıkan Gazzâlî.",
+    "members": ["ibn-sina", "gazzali", "ibn-rusd"]
+  },
+  {
+    "slug": "ronesans-ve-bilim-devrimi",
+    "nameTr": "Rönesans ve Bilim Devrimi",
+    "description": "Hümanistler, siyaset düşünürleri ve Dünya'yı merkezden çıkaran gökbilimciler.",
+    "members": ["erasmus", "machiavelli", "kopernik", "galileo"]
   }
 ]

@@ -1,0 +1,221 @@
+{
+  "slug": "ibn-sina",
+  "nameTr": "İbn Sînâ",
+  "nameEn": "Avicenna (Ibn Sina)",
+  "wikiTitleTr": "İbn Sina",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Hekim"
+  ],
+  "birth": {
+    "year": 980,
+    "place": "Afşana (Buhara yakınları)"
+  },
+  "death": {
+    "year": 1037,
+    "place": "Hemedan"
+  },
+  "summary": [
+    "İbn Sînâ, 980 dolaylarında Buhara yakınlarındaki Afşana köyünde doğan, İslam dünyasının en büyük filozof ve hekimlerinden biridir.",
+    "Yazdığı tıp ansiklopedisi el-Kânûn, Latinceye çevrildi ve Avrupa üniversitelerinde 1650'lere kadar ders kitabı olarak okutuldu.",
+    "Aristoteles'i yeniden yorumlayan felsefesi İslam dünyasında o kadar etkili oldu ki 1095'te Gazzâlî bütün bir kitabı onu eleştirmeye ayırdı."
+  ],
+  "actions": [
+    {
+      "id": "kanun",
+      "year": 1012,
+      "text": "Cürcân'da tıp ansiklopedisi el-Kânûn'u yazmaya başladı.",
+      "cause": "İbn Sînâ tıbbı gençken kendi kendine de çalışarak öğrendi; yaklaşık 18 yaşında Sâmânî emîri Nûh b. Mansûr'u tedavi edince saray hekimi oldu ve Buhara'daki saray kütüphanesine girme izni aldı. Sâmânî devleti yıkılınca Buhara'dan ayrılmak zorunda kaldı ve yıllarca şehirden şehre dolaştı. 1012'de Cürcân'a geldiğinde onu koruyan Ebû Muhammed eş-Şîrâzî sayesinde yeniden yazmaya vakit buldu.",
+      "consequence": "Beş kitaptan oluşan [[c:kanun-tip|el-Kânûn fi't-tıb]]; tıbbın genel ilkelerini, ilaçları, vücudun bölgelerine göre hastalıkları, bütün vücudu saran hastalıkları ve karışık ilaçları anlatır. Kitap İspanya'da Latinceye çevrildi ve 13. yüzyıldan itibaren Avrupa tıp fakültelerinde temel ders kitabı oldu. 1650'lere kadar Avrupa'da, İslam dünyasında ise daha uzun süre okutuldu.",
+      "depth": "Kânûn tek oturuşta yazılmadı: ilk kitabı Cürcân'da yazıldı, gerisi Rey ve Hemedan'daki saraylarda, hekimlik ve vezirlik görevleri arasında tamamlandı. 14. yüzyıldan 16. yüzyıla kadar Avrupa'da İbn Sînâ, Hipokrat ve Galenos ile birlikte tıbbın en büyük otoritelerinden sayıldı.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "sep"
+      ]
+    },
+    {
+      "id": "sifa",
+      "year": 1020,
+      "text": "Felsefe ve bilim ansiklopedisi Kitâbü'ş-Şifâ'yı tamamladı.",
+      "cause": "İbn Sînâ gençliğinde mantığı, Öklid'i ve gök bilimini öğrendi; felsefede [[f:aristoteles|Aristoteles]]'in Arapçaya çevrilmiş eserlerini ve Fârâbî'nin yorumlarını okudu. 1014 dolaylarında Rey'de bütün bu bilgileri tek bir büyük eserde toplamaya girişti.",
+      "consequence": "Mantıktan fiziğe, matematikten metafiziğe uzanan Şifâ yaklaşık 1020'de bitti. İbn Sînâ'nın Aristoteles'i yeniden kuran felsefesi, sonraki yüzyıllarda İslam dünyasındaki düşünce hayatının merkezine yerleşti ve Latinceye çevrilen bölümleriyle Orta Çağ Avrupası'nı da etkiledi. 1095'te [[f:gazzali|Gazzâlî]] Tehâfütü'l-felâsife'de en çok bu felsefeyi hedef aldı.",
+      "depth": "İbn Sînâ, Aristoteles'i olduğu gibi aktarmadı; Fârâbî'den aldığı fikirleri de katarak kendi sistemini kurdu. Sonraki düşünürlerin tepkisi kabul etmekten çürütmeye kadar uzandı; Gazzâlî'nin saldırısı bile onun dilini ve kavramlarını İslam düşüncesinden silmedi, aksine kelamcılar onun kavramlarını kullanmaya devam etti.",
+      "sources": [
+        "sep",
+        "wiki",
+        "tdv"
+      ]
+    },
+    {
+      "id": "hemedan-vezirlik",
+      "year": 1015,
+      "text": "Hemedan'da Büveyhî emîri Şemsüddevle'nin veziri oldu.",
+      "cause": "İbn Sînâ, Rey'de Büveyhî şehzadesi Mecdüddevle'yi melankoliden tedavi etmişti. Ardından Hemedan'a geçti ve buranın emîri Şemsüddevle'yi tedavi edince önce saray hekimi, sonra veziri oldu.",
+      "consequence": "Ordu ona karşı ayaklanınca 40 gün saklanmak zorunda kaldı. Şemsüddevle ölünce yerine geçen Tâcülmülk, onu İsfahan hükümdarı Alâüddevle ile gizlice yazışmakla suçladı ve Ferdecân kalesine hapsetti. Dört ay sonra kurtulan İbn Sînâ, 1024'te gizlice İsfahan'a kaçtı ve ömrünün sonuna kadar Alâüddevle'nin yanında kaldı.",
+      "depth": "Bu yılların tarihleri kaynaklarda farklıdır: TDV İslâm Ansiklopedisi hapis yılını 1023, İsfahan'a geçişi büyük ihtimalle 1024 olarak verir; bazı kaynaklar ise Şemsüddevle'nin ölümünü ve hapsi 1021'e koyar. İbn Sînâ'nın doğum yılı da kesin değildir; genellikle 980 kabul edilir, ama bazı araştırmacılar 970'lere hatta 964'e kadar götürür.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "sep"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "buhara",
+        "nameTr": "Buhara",
+        "lat": 39.7747,
+        "lon": 64.4286
+      },
+      "precision": "region",
+      "from": 980,
+      "to": 1003,
+      "event": "Buhara yakınlarındaki Afşana köyünde doğdu; Buhara'da yetişti ve Sâmânî saray hekimi oldu."
+    },
+    {
+      "place": {
+        "slug": "gurgenc",
+        "nameTr": "Köneürgenç",
+        "historicName": "Gürgenç",
+        "lat": 42.3333,
+        "lon": 59.15
+      },
+      "precision": "city",
+      "from": 1005,
+      "to": 1010,
+      "event": "Sâmânîler yıkılınca Harezm'in merkezi Gürgenç'e gitti ve emîr Ali b. Me'mûn'un sarayında maaşla çalıştı; yıllar yaklaşıktır."
+    },
+    {
+      "place": {
+        "slug": "curcan",
+        "nameTr": "Gonbad-e Kavus",
+        "historicName": "Cürcân",
+        "lat": 37.25,
+        "lon": 55.1672
+      },
+      "precision": "city",
+      "from": 1012,
+      "to": 1014,
+      "event": "Cürcân'da öğrencisi ve biyografisini yazacak olan Cûzcânî ile tanıştı; el-Kânûn'un ilk kitabını yazdı."
+    },
+    {
+      "place": {
+        "slug": "rey",
+        "nameTr": "Rey (Tahran)",
+        "lat": 35.5833,
+        "lon": 51.4333
+      },
+      "precision": "city",
+      "from": 1014,
+      "to": 1015,
+      "event": "Büveyhî şehzadesi Mecdüddevle'yi tedavi etti ve Kitâbü'ş-Şifâ'ya başladı."
+    },
+    {
+      "place": {
+        "slug": "hemedan",
+        "nameTr": "Hemedan",
+        "lat": 34.7992,
+        "lon": 48.5146
+      },
+      "precision": "city",
+      "from": 1015,
+      "to": 1024,
+      "event": "Emîr Şemsüddevle'nin hekimi ve veziri oldu; sonra Ferdecân kalesinde dört ay hapis yattı."
+    },
+    {
+      "place": {
+        "slug": "isfahan",
+        "nameTr": "İsfahan",
+        "lat": 32.6546,
+        "lon": 51.668
+      },
+      "precision": "city",
+      "from": 1024,
+      "to": 1037,
+      "event": "Gizlice geldiği İsfahan'da Kâkûyî hükümdarı Alâüddevle'nin en yakın danışmanı oldu."
+    },
+    {
+      "place": {
+        "slug": "hemedan",
+        "nameTr": "Hemedan",
+        "lat": 34.7992,
+        "lon": 48.5146
+      },
+      "precision": "city",
+      "from": 1037,
+      "to": 1037,
+      "event": "Alâüddevle'nin Hemedan seferine katılırken hastalandı, şehre varınca öldü ve oraya gömüldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "kanun-tip",
+      "term": "Kânûn",
+      "meaning": "Kural, yasa; İbn Sînâ'nın kitabının adında \"tıbbın temel kuralları\" anlamında kullanılır.",
+      "root": {
+        "letters": "kanōn",
+        "language": "Yunanca (Arapça kānûn yoluyla)",
+        "meaning": "ölçü çubuğu, kural"
+      },
+      "related": [
+        {
+          "term": "kanun",
+          "meaning": "devletin koyduğu yazılı yasa"
+        },
+        {
+          "term": "kanun (çalgı)",
+          "meaning": "aynı kelimeden adını alan telli Türk çalgısı"
+        },
+        {
+          "term": "kanonik",
+          "meaning": "bir dinin ya da geleneğin resmen kabul ettiği, kurala uygun"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "İbn Sînâ",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ibn-sina"
+    },
+    {
+      "id": "sep",
+      "title": "Ibn Sina [Avicenna]",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/sum2026/entries/ibn-sina/"
+    },
+    {
+      "id": "wiki",
+      "title": "Avicenna",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avicenna",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Portrait of Avicenna.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Avicenna.jpg",
+    "title": "André Thevet'nin Les vrais pourtraits et vies des hommes illustres kitabından gravür: İbn Sina",
+    "author": "André Thevet",
+    "created": "1584",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.255,
+      "size": 0.56
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

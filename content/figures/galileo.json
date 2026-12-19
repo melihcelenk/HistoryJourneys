@@ -1,0 +1,251 @@
+{
+  "slug": "galileo",
+  "nameTr": "Galileo Galilei",
+  "nameEn": "Galileo Galilei",
+  "wikiTitleTr": "Galileo Galilei",
+  "kind": "scholar",
+  "roles": [
+    "Astronom",
+    "Fizikçi",
+    "Matematikçi"
+  ],
+  "birth": {
+    "year": 1564,
+    "place": "Pisa"
+  },
+  "death": {
+    "year": 1642,
+    "place": "Arcetri (Floransa)"
+  },
+  "summary": [
+    "Galileo Galilei, 1564'te Pisa'da doğan İtalyan matematikçi, fizikçi ve gökbilimcidir.",
+    "1610'da kendi yaptığı teleskopla gökyüzüne bakarak Jüpiter'in çevresinde dönen dört uyduyu keşfetti.",
+    "Kopernik'in sistemini savunduğu için 1633'te Engizisyon'da yargılandı; gözleme, deneye ve matematiğe dayanan yöntemi ise onu modern bilimin kurucularından biri yaptı."
+  ],
+  "actions": [
+    {
+      "id": "dusen-cisimler",
+      "year": 1590,
+      "text": "Ağır cisimlerin daha hızlı düştüğünü söyleyen Aristoteles'e karşı çıktı.",
+      "cause": "Üniversitelerde fizik, yaklaşık iki bin yıl önce yaşamış [[f:aristoteles|Aristoteles]]'in kitaplarından okutuluyordu. Aristoteles'e göre ağır bir cisim, hafif olandan ağırlığıyla orantılı olarak daha hızlı düşerdi. Galileo 1589'da Pisa Üniversitesi'nde matematik hocası oldu.",
+      "consequence": "1590 dolaylarında yazdığı Hareket Üzerine (De Motu) adlı elyazmasında Aristoteles'in hareket ve düşme kuramının yanlış olduğunu savundu ve bir düşünce deneyiyle düşme hızının ağırlığa bağlı olmadığını göstermeye çalıştı. Bu konudaki çalışmalarını ömrünün sonunda, 1638'de Hollanda'da basılan İki Yeni Bilim'de topladı. Kitap serbest düşme yasasını ve atılan bir cismin parabol çizerek yol aldığını anlatıyordu.",
+      "depth": "Galileo'nun Pisa Kulesi'nden farklı ağırlıkta toplar bıraktığı hikâyesini öğrencisi Vincenzo Viviani anlatır. Tarihçilerin çoğuna göre bu deney gerçekte yapılmadı, en fazla bir düşünce deneyiydi; Stillman Drake gibi bazı tarihçiler ise Viviani'nin anlattığına yakın biçimde yapıldığını düşünür.",
+      "sources": [
+        "sep",
+        "wiki-en",
+        "mactutor"
+      ]
+    },
+    {
+      "id": "teleskop-gozlemleri",
+      "year": 1610,
+      "text": "Teleskopla gökyüzünü inceledi ve Jüpiter'in uydularını keşfetti.",
+      "cause": "1608'de Hollanda'da gözlükçü Hans Lippershey, uzağı yakın gösteren bir aletin patentini almak istedi. Haberi duyan Galileo 1609'da Padova'da kendi aletini yaptı ve adım adım geliştirdi; 25 Ağustos 1609'da yaklaşık 8–9 kat büyüten bir aleti Venedik'in yöneticilerine gösterdi.",
+      "consequence": "7 Ocak 1610'da Jüpiter'in yanında üç küçük \"yıldız\" gördü ve birkaç gün içinde bunların Jüpiter'in çevresinde dönen uydular olduğunu anladı. Mart 1610'da Yıldız Habercisi (Sidereus Nuncius) adlı kitabında Ay'ın yüzeyini ve bu uyduları anlattı; uydulara Toskana Grandükü II. Cosimo de' Medici'nin ailesinin adını verdi. Aynı yıl grandükün baş matematikçisi ve filozofu olarak Floransa'ya yerleşti; alete 1611'de verilen [[c:teleskop|teleskop]] adı da onunla birlikte yayıldı.",
+      "depth": "Jüpiter'in uydularını Galileo'dan bir gün sonra, 8 Ocak 1610'da Alman astronom Simon Marius da bağımsız olarak gözledi. Bugün bu dört uyduya Galileo uyduları denir. Dünya'nın çevresinde dönmeyen gök cisimlerinin bulunması, her şeyin Dünya'nın çevresinde döndüğünü söyleyen eski sistemi zor durumda bıraktı.",
+      "sources": [
+        "wiki-en",
+        "mactutor",
+        "sep",
+        "wiki-demisiani"
+      ]
+    },
+    {
+      "id": "diyalog-ve-mahkeme",
+      "year": 1632,
+      "text": "Kopernik'in sistemini savunan Diyalog'u yayımladı ve Engizisyon'da yargılandı.",
+      "cause": "1616'da Kilise [[f:kopernik|Kopernik]]'in kitabını düzeltilinceye kadar yasakladı ve Kardinal Bellarmino, Galileo'yu bu görüşü öğretmemesi ve savunmaması için uyardı. 1623'te papa olan VIII. Urbanus, Galileo'nun kitaplarına hayrandı; ondan iki görüşü de tarafsızca anlatmasını ve Güneş merkezli sistemi savunmamasını istedi.",
+      "consequence": "1632'de Floransa'da yayımlanan İki Büyük Dünya Sistemi Üzerine Diyalog, tarafsız görünse de Kopernik'i açıkça üstün gösteriyordu; Aristoteles'in savunucusu Simplicio kitapta sık sık gülünç duruma düşüyordu. Papa kendini aldatılmış hissetti. Galileo 1633'te Roma'da yargılandı, 22 Haziran'da görüşlerinden vazgeçtiğini açıklamak zorunda kaldı ve ömrünün sonuna kadar ev hapsine mahkûm edildi.",
+      "depth": "Galileo'nun mahkemeden sonra \"Yine de dönüyor\" (Eppur si muove) dediği hikâyesi ilk kez ölümünden yaklaşık yüz yıl sonra yazıya geçti; büyük olasılıkla uydurmadır. 1616'daki uyarının tam olarak neyi yasakladığı da tarihçiler arasında hâlâ tartışmalıdır. Papa II. Ioannes Paulus 1992'de Engizisyon'un Galileo'yu mahkûm ederken yanıldığını kabul etti.",
+      "sources": [
+        "sep",
+        "wiki-en",
+        "mactutor"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "pisa",
+        "nameTr": "Pisa",
+        "lat": 43.7228,
+        "lon": 10.4017
+      },
+      "precision": "city",
+      "from": 1564,
+      "to": 1574,
+      "event": "Müzisyen Vincenzo Galilei'nin oğlu olarak doğdu; ailesi 1572'de Floransa'ya taşındı, o da birkaç yıl sonra onlara katıldı."
+    },
+    {
+      "place": {
+        "slug": "pisa",
+        "nameTr": "Pisa",
+        "lat": 43.7228,
+        "lon": 10.4017
+      },
+      "precision": "city",
+      "from": 1581,
+      "to": 1585,
+      "event": "Pisa Üniversitesi'nde tıp okumaya başladı ama matematiğe yöneldi ve diploma almadan ayrıldı."
+    },
+    {
+      "place": {
+        "slug": "pisa",
+        "nameTr": "Pisa",
+        "lat": 43.7228,
+        "lon": 10.4017
+      },
+      "precision": "city",
+      "from": 1589,
+      "to": 1592,
+      "event": "Pisa Üniversitesi'nde matematik hocası oldu; Aristoteles'in hareket kuramına karşı De Motu'yu yazdı."
+    },
+    {
+      "place": {
+        "slug": "padova",
+        "nameTr": "Padova",
+        "lat": 45.4064,
+        "lon": 11.8768
+      },
+      "precision": "city",
+      "from": 1592,
+      "to": 1610,
+      "event": "Padova Üniversitesi'nde 18 yıl ders verdi; 1609–1610'da teleskopla ilk gözlemlerini yaptı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1610,
+      "to": 1632,
+      "event": "Toskana grandükünün baş matematikçisi ve filozofu olarak yerleşti; 1632'de Diyalog'u yayımladı."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1633,
+      "to": 1633,
+      "event": "Engizisyon önünde yargılandı ve 22 Haziran'da görüşlerinden vazgeçtiğini açıkladı."
+    },
+    {
+      "place": {
+        "slug": "siena",
+        "nameTr": "Siena",
+        "lat": 43.3188,
+        "lon": 11.3308
+      },
+      "precision": "city",
+      "from": 1633,
+      "to": 1633,
+      "event": "Cezası ev hapsine çevrildi ve önce Siena başpiskoposunun yanında gözetim altında kaldı."
+    },
+    {
+      "place": {
+        "slug": "arcetri",
+        "nameTr": "Arcetri (Floransa)",
+        "lat": 43.7509,
+        "lon": 11.253
+      },
+      "precision": "district",
+      "from": 1634,
+      "to": 1642,
+      "event": "Arcetri'deki evinde ev hapsinde yaşadı; İki Yeni Bilim 1638'de basıldı ve 8 Ocak 1642'de burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "aristoteles",
+      "type": "opposed",
+      "note": "Galileo, Aristoteles'in hareket ve düşen cisimler hakkındaki öğretisinin yanlış olduğunu savundu; Diyalog'da Aristotelesçi görüşü Simplicio adlı karaktere savundurdu."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "teleskop",
+      "term": "Teleskop",
+      "meaning": "Uzaktaki cisimleri mercek ya da aynalarla büyüterek yakınmış gibi gösteren alet. Adını 1611'de Galileo'nun Roma'daki Accademia dei Lincei'ye tanıttığı alet için Giovanni Demisiani adlı bir bilgin koydu.",
+      "root": {
+        "letters": "tele + skopein",
+        "language": "Yunanca",
+        "meaning": "uzak + bakmak, gözlemek"
+      },
+      "related": [
+        {
+          "term": "televizyon",
+          "meaning": "uzaktakini görme"
+        },
+        {
+          "term": "telefon",
+          "meaning": "uzaktan ses"
+        },
+        {
+          "term": "mikroskop",
+          "meaning": "küçük olanı görme aleti"
+        },
+        {
+          "term": "periskop",
+          "meaning": "çevreye bakma aleti"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mactutor",
+      "title": "Galileo Galilei",
+      "publisher": "MacTutor History of Mathematics, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/"
+    },
+    {
+      "id": "sep",
+      "title": "Galileo Galilei",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/galileo/"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Galileo Galilei",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-demisiani",
+      "title": "Giovanni Demisiani",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_Demisiani",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+    "title": "Justus Sustermans'ın yağlı boya portresi",
+    "author": "Justus Sustermans",
+    "created": "1636-1640",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.5,
+      "y": 0.255,
+      "size": 0.5
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

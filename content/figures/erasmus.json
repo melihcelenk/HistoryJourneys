@@ -1,0 +1,247 @@
+{
+  "slug": "erasmus",
+  "nameTr": "Erasmus",
+  "nameEn": "Desiderius Erasmus",
+  "wikiTitleTr": "Desiderius Erasmus",
+  "kind": "scholar",
+  "roles": [
+    "Hümanist",
+    "İlahiyatçı",
+    "Yazar"
+  ],
+  "birth": {
+    "year": 1466,
+    "place": "Rotterdam"
+  },
+  "death": {
+    "year": 1536,
+    "place": "Basel"
+  },
+  "summary": [
+    "Erasmus, 1466 dolaylarında Rotterdam'da doğan ve 16. yüzyılın başında Avrupa'nın en ünlü bilginlerinden biri olan Hollandalı yazardır.",
+    "1516'da Yeni Ahit'in Yunanca aslını satışa çıkan ilk baskı olarak yayımladı.",
+    "Kilisenin yanlışlarıyla alay eden yazıları Luther'in başlattığı Reform'a zemin hazırladı; ama kendisi kiliseyi yıkmayı değil, içeriden düzeltmeyi istedi."
+  ],
+  "actions": [
+    {
+      "id": "delilige-ovgu",
+      "year": 1511,
+      "text": "Din adamlarının ve bilginlerin gösterişiyle alay eden Deliliğe Övgü'yü yazdı.",
+      "cause": "Erasmus 1495'te gittiği Paris'te Montaigu Koleji'nde okumuş, oradaki teoloji derslerini kuru ve boş tartışmalarla dolu bulmuştu. 1506–1509 yıllarında İtalya'yı dolaştı; Torino'da teoloji doktorası aldı, Venedik'te ve Roma'da bulundu. 1509'da Alpleri aşıp İngiltere'ye dönerken yolda kitabı tasarlamaya başladı.",
+      "consequence": "Kitabı 1510'da Londra'da dostu Thomas More'un evinde yazdı ve 1511'de yayımladı. Kitapta Delilik kendini över ve keşişlerin, teologların, din adamlarının gösterişini, boş törenlerini alaya alır. Erasmus kiliseyi yıkmak değil düzeltmek istiyordu; bu yüzden eleştirisini öfkeyle değil, güldürerek yaptı.",
+      "depth": "Erasmus'un hayatının ilk yılları belirsizdir. Doğum yılı kaynaklarda 1466, 1467 ya da 1469 olarak geçer: birçok kütüphane kaydı ve ansiklopedi 1466'yı, Stanford Felsefe Ansiklopedisi ve World History Encyclopedia ise kendi hatırladığı yaşlara dayanarak 1469'u verir. Doğduğu yer çoğunlukla Rotterdam, bazı kaynaklarda Gouda olarak gösterilir; Rotterdam'da yalnızca dört yıl yaşamıştır.",
+      "sources": [
+        "sep",
+        "wiki-en",
+        "whe"
+      ]
+    },
+    {
+      "id": "yunanca-yeni-ahit",
+      "year": 1516,
+      "text": "Yeni Ahit'in Yunanca aslını kendi Latince çevirisiyle birlikte yayımladı.",
+      "cause": "Batı'da yüzyıllardır İncil'in Vulgata denen Latince çevirisi okunuyordu ve Erasmus bu çevirinin yer yer yanlış olduğunu düşünüyordu. [[c:humanizm|Hümanistlerin]] ilkesi kaynaklara dönmekti: bir metni anlamak için onu yazıldığı dilde okumak gerekiyordu. Erasmus yıllarca Yunanca öğrendi ve elyazmalarını karşılaştırdı.",
+      "consequence": "Kitap 1516'da basıldı ve Yeni Ahit'in Yunanca metninin satışa çıkan ilk baskısı oldu. Erasmus metnin yanına kendi yeni Latince çevirisini ve açıklama notlarını koydu. Martin Luther, 1522'de yayımladığı Almanca İncil çevirisini bu Yunanca metne dayandırdı.",
+      "depth": "Erasmus'un çalışmalarının Reform'u beslediği söylenir, ama Erasmus Luther'le aynı yolu yürümedi. 1524'te Özgür İrade Üzerine'yi yazarak Luther'in insanın kurtuluşunda kendi iradesinin hiçbir payı olmadığı görüşüne karşı çıktı; Luther buna sert bir cevap verdi. 1529'da Basel Protestan olunca Erasmus Katolik bir şehir olan Freiburg'a taşındı.",
+      "sources": [
+        "sep",
+        "whe",
+        "wiki-en"
+      ]
+    },
+    {
+      "id": "hristiyan-hukumdar",
+      "year": 1516,
+      "text": "Genç Karl için Hristiyan Hükümdarın Eğitimi'ni yazdı.",
+      "cause": "Erasmus 1516'da kitabını Habsburg ailesinden 16 yaşındaki Karl'a, yani geleceğin İmparatoru V. Karl'a ve kardeşi Ferdinand'a hazırladı; kısa süre sonra Karl'ın danışmanları arasına alındı. Hükümdarlara öğüt veren kitaplar o çağda çok yazılıyordu. Erasmus kitabında [[f:platon|Platon]]'dan yararlandı ve hükümdarın [[f:seneca|Seneca]]'yı, Plutarkhos'u ve [[f:aristoteles|Aristoteles]]'in Politika'sını okumasını öğütledi.",
+      "consequence": "Erasmus'a göre iyi hükümdar halkına hizmet eden, savaştan kaçınan ve erdemli yaşayan kişiydi; tiran ise vahşi bir hayvana benzerdi. Ertesi yıl yazdığı Barışın Şikâyeti'nde de kanın ve paranın bedeli hesaplanmadan kılıç çekilmemesini istedi. Oysa üç yıl önce Floransa'da [[f:machiavelli|Machiavelli]], hükümdarın iktidarı korumak için gerektiğinde iyi olmamayı öğrenmesi gerektiğini yazmıştı.",
+      "depth": "Erasmus'un ve Machiavelli'nin kitapları üç yıldan kısa arayla yazıldı ve hükümdarın gücü konusunda tam karşıt görüşler savunur. Yine de ikisinin birbirinin kitabını okuduğuna ya da birbirine cevap verdiğine dair bir kanıt yoktur. Erasmus'un Seneca'ya bağlılığı, onun eserlerini 1515'te ve 1529'da Basel'de yayına hazırlamasından da bellidir.",
+      "sources": [
+        "pollnitz",
+        "whe",
+        "wiki-en",
+        "quaritch"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "rotterdam",
+        "nameTr": "Rotterdam",
+        "lat": 51.9244,
+        "lon": 4.4777
+      },
+      "precision": "city",
+      "from": 1466,
+      "to": 1466,
+      "event": "Bir rahibin evlilik dışı oğlu olarak doğdu; doğum yılı kesin değildir."
+    },
+    {
+      "place": {
+        "slug": "steyn",
+        "nameTr": "Steyn Manastırı (Gouda yakınları)",
+        "historicName": "Stein",
+        "lat": 52.0167,
+        "lon": 4.7083
+      },
+      "precision": "region",
+      "from": 1487,
+      "to": 1492,
+      "event": "Gouda yakınlarındaki Steyn manastırına girdi; 1492'de rahip oldu."
+    },
+    {
+      "place": {
+        "slug": "paris",
+        "nameTr": "Paris",
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "precision": "city",
+      "from": 1495,
+      "to": 1499,
+      "event": "Montaigu Koleji'nde teoloji okudu ama oradaki derslerden hoşlanmadı."
+    },
+    {
+      "place": {
+        "slug": "londra",
+        "nameTr": "Londra",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "precision": "city",
+      "from": 1509,
+      "to": 1511,
+      "event": "Thomas More'un evinde kaldı ve Deliliğe Övgü'yü yazdı."
+    },
+    {
+      "place": {
+        "slug": "leuven",
+        "nameTr": "Leuven",
+        "historicName": "Louvain",
+        "lat": 50.8798,
+        "lon": 4.7005
+      },
+      "precision": "city",
+      "from": 1517,
+      "to": 1521,
+      "event": "Leuven'e yerleşti ve üniversitede çalıştı."
+    },
+    {
+      "place": {
+        "slug": "basel",
+        "nameTr": "Basel",
+        "lat": 47.5596,
+        "lon": 7.5886
+      },
+      "precision": "city",
+      "from": 1521,
+      "to": 1529,
+      "event": "Leuven'deki düşmanca havadan uzaklaşmak için Basel'e taşındı."
+    },
+    {
+      "place": {
+        "slug": "freiburg",
+        "nameTr": "Freiburg im Breisgau",
+        "lat": 47.999,
+        "lon": 7.8421
+      },
+      "precision": "city",
+      "from": 1529,
+      "to": 1535,
+      "event": "Basel Protestan olunca Katolik Freiburg'a taşındı."
+    },
+    {
+      "place": {
+        "slug": "basel",
+        "nameTr": "Basel",
+        "lat": 47.5596,
+        "lon": 7.5886
+      },
+      "precision": "city",
+      "from": 1535,
+      "to": 1536,
+      "event": "Basel'e döndü ve 12 Temmuz 1536'da orada öldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "humanizm",
+      "term": "Hümanizm",
+      "meaning": "Rönesans'ta eğitimi Yunan ve Latin yazarlarının eserlerini asıllarından okumaya, insanın erdemini ve değerini düşünmeye dayandıran akım.",
+      "root": {
+        "letters": "humanus",
+        "language": "Latince",
+        "meaning": "insana ait, insanca"
+      },
+      "related": [
+        {
+          "term": "hümanist",
+          "meaning": "hümanizm yanlısı; Rönesans'ta antik dilleri ve edebiyatı inceleyen bilgin"
+        },
+        {
+          "term": "hümaniter",
+          "meaning": "insani, insancıl (örneğin hümaniter yardım)"
+        },
+        {
+          "term": "Homo sapiens",
+          "meaning": "akıllı insan; aynı kökten gelen homo, insan demektir"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Desiderius Erasmus",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/ENTRIES/erasmus/"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Erasmus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erasmus",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "whe",
+      "title": "Desiderius Erasmus",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Desiderius_Erasmus"
+    },
+    {
+      "id": "pollnitz",
+      "title": "Erasmus and Machiavelli in the education of Edward VI (Aysha Pollnitz)",
+      "publisher": "University of Cambridge, Political Thought and Intellectual History",
+      "url": "https://www.polthought.cam.ac.uk/system/files/documents/pollnitz-erasmus-and-machiavelli-26052008.pdf"
+    },
+    {
+      "id": "quaritch",
+      "title": "Seneca, L. Annei Senecae opera (Erasmus edition)",
+      "publisher": "Bernard Quaritch",
+      "url": "https://www.quaritch.com/books/seneca-lucius-annaeus/l-annei-senecae-opera-et-ad-dicendi-facultatem-et/G3019/"
+    }
+  ],
+  "portrait": {
+    "file": "Holbein-erasmus.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg",
+    "title": "Genç Hans Holbein'ın yağlı boya portresi",
+    "author": "Genç Hans Holbein",
+    "created": "1523",
+    "license": "Public domain",
+    "representative": false,
+    "crop": {
+      "x": 0.45,
+      "y": 0.25,
+      "size": 0.48
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

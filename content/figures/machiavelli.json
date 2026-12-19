@@ -1,0 +1,228 @@
+{
+  "slug": "machiavelli",
+  "nameTr": "Niccolò Machiavelli",
+  "nameEn": "Niccolò Machiavelli",
+  "wikiTitleTr": "Niccolò Machiavelli",
+  "kind": "scholar",
+  "roles": [
+    "Siyaset düşünürü",
+    "Diplomat",
+    "Tarihçi"
+  ],
+  "birth": {
+    "year": 1469,
+    "place": "Floransa"
+  },
+  "death": {
+    "year": 1527,
+    "place": "Floransa"
+  },
+  "summary": [
+    "Niccolò Machiavelli, 1469'da Floransa'da doğan ve 1498–1512 arasında Floransa Cumhuriyeti'nin sekreteri ve elçisi olan İtalyan düşünürdür.",
+    "Görevinden atılıp köydeki çiftliğine çekilince 1513'te, iktidarı ele geçirip korumanın yollarını anlatan Hükümdar'ı yazdı.",
+    "Siyaseti olması gerektiği gibi değil, olduğu gibi anlatması onu modern siyaset düşüncesinin kurucularından biri yaptı; adı bugün \"makyavelizm\" kelimesinde yaşıyor."
+  ],
+  "actions": [
+    {
+      "id": "cesare-borgia",
+      "year": 1502,
+      "text": "Elçi olarak Cesare Borgia'nın yanında bulundu.",
+      "cause": "Medici ailesinin 1494'te Floransa'dan kovulmasından sonra kurulan cumhuriyette Machiavelli 1498'de İkinci Kançılarya'nın sekreteri oldu ve elçilik görevleri almaya başladı. Papa VI. Aleksander'in oğlu Cesare Borgia, o yıllarda orta İtalya'da Romanya bölgesinde kendine bir devlet kuruyor ve komşusu Floransa'yı tedirgin ediyordu.",
+      "consequence": "Machiavelli 1502 sonbaharından 1503 başına kadar Borgia'nın yanında kaldı ve 31 Aralık 1502'de Senigallia'da Borgia'nın kendisine karşı birleşen komutanları tuzağa düşürüp öldürtmesine tanık oldu. Bir mektubunda onu \"görkemli ve muhteşem\" bir hükümdar diye övdü. Yıllar sonra Hükümdar'da Borgia'yı, yeni bir devlet kuran hükümdara örnek gösterdi.",
+      "depth": "Borgia'nın gücü büyük ölçüde babası olan papaya dayanıyordu ve 1503'te babası ölünce çöktü. Machiavelli aynı yıl Roma'ya gönderildi ve Borgia'nın düşmanı II. Julius'un papa seçildiği seçimi izledi. Hükümdar'da Borgia'nın düşüşünü, iyi hazırlanmış bir hükümdara bile talihin sırt çevirebileceğinin örneği olarak anlattı.",
+      "sources": [
+        "wiki-en",
+        "wiki-timeline",
+        "sep"
+      ]
+    },
+    {
+      "id": "floransa-milisi",
+      "year": 1506,
+      "text": "Floransa için paralı askerler yerine yurttaşlardan bir ordu kurdu.",
+      "cause": "İtalyan şehirleri savaşlarını parayla tuttukları askerlere yaptırıyordu ve Machiavelli bu askerlerin güvenilmez olduğunu düşünüyordu. Floransa, 1494'te elinden çıkan Pisa'yı yıllardır geri alamıyordu.",
+      "consequence": "Machiavelli 1506'da Floransa'nın kuzeyindeki Mugello bölgesinde köylülerden asker topladı ve 1507'de milisin yönetiminden sorumlu kurulun sekreteri oldu. Kurduğu milis 1509'da Pisa'nın alınmasında savaştı. Ama 1512'de Prato'da İspanyol ve papalık ordusuna yenildi; Medici ailesi Floransa'ya döndü ve Machiavelli görevinden atıldı.",
+      "depth": "Machiavelli yurttaş ordusu fikrini antik Roma'dan aldı ve 1521'de yayımladığı Savaş Sanatı'nda bu fikri savunmayı sürdürdü.",
+      "sources": [
+        "wiki-en",
+        "wiki-timeline",
+        "sep"
+      ]
+    },
+    {
+      "id": "hukumdar",
+      "year": 1513,
+      "text": "Köydeki çiftliğinde Hükümdar'ı (Prens) yazdı.",
+      "cause": "1513 Şubat'ında Medicilere karşı kurulan bir komplonun içinde olduğundan haksız yere şüphelenildi; tutuklandı ve işkence gördü. Aynı yıl Medici ailesinden X. Leo papa seçilince çıkan afla serbest kaldı ve Floransa'nın güneyindeki Sant'Andrea in Percussina'daki çiftliğine çekildi. Yeniden devlet hizmetine dönmek istiyordu.",
+      "consequence": "1513'ün ikinci yarısında yazdığı Hükümdar'da, bir hükümdarın iktidarı korumak için gerektiğinde iyi olmamayı, sevilmekle korkulmak arasında seçim yapmak gerekirse korkulmayı öğrenmesi gerektiğini söyledi. Kitap ölümünden sonra, 1532'de basıldı ve hem çok okunan hem çok kınanan bir kitap oldu. Üç yıl sonra [[f:erasmus|Erasmus]] hükümdara bunun tam tersini öğütleyen bir kitap yazacaktı; Machiavelli'nin adı ise [[c:makyavelizm|makyavelizm]] kelimesiyle çıkarı için her yolu mubah gören siyasetin simgesi oldu.",
+      "depth": "Machiavelli Hükümdar'da Aristoteles'in adını hiç anmaz. Yine de bazı araştırmacılar, kitabın XIV–XIX. bölümlerinde [[f:aristoteles|Aristoteles]]'in Politika'sının beşinci kitabındaki tiranlığı koruma öğütlerine çok benzeyen tavsiyeler bulur; bu araştırmacılar da Machiavelli'nin kitabı yazarken Politika'yı okuduğunun kesin olmadığını kabul eder. Bazı yorumculara göre Machiavelli, Osmanlı padişahı [[f:selim-i|Yavuz Sultan Selim]] gibi Müslüman fatihlere de hayranlık duyuyordu.",
+      "sources": [
+        "sep",
+        "wiki-en",
+        "wiki-timeline",
+        "mishurin"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1469,
+      "to": 1499,
+      "event": "Floransa'da doğdu; 1498'de cumhuriyetin İkinci Kançılarya sekreteri oldu."
+    },
+    {
+      "place": {
+        "slug": "imola",
+        "nameTr": "Imola",
+        "lat": 44.3533,
+        "lon": 11.7141
+      },
+      "precision": "city",
+      "from": 1502,
+      "to": 1503,
+      "event": "Romanya'da Cesare Borgia'nın yanında elçi olarak kaldı ve Senigallia'daki baskına tanık oldu."
+    },
+    {
+      "place": {
+        "slug": "roma",
+        "nameTr": "Roma",
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "precision": "city",
+      "from": 1503,
+      "to": 1503,
+      "event": "II. Julius'un papa seçildiği seçimi izlemek üzere Roma'ya gönderildi."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1506,
+      "to": 1512,
+      "event": "Yurttaş milisini kurdu; 1512'de Medicilerin dönüşüyle görevinden atıldı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1513,
+      "to": 1513,
+      "event": "Komplo şüphesiyle tutuklandı ve işkence gördü; afla serbest kaldı."
+    },
+    {
+      "place": {
+        "slug": "sant-andrea-in-percussina",
+        "nameTr": "Sant'Andrea in Percussina (San Casciano)",
+        "lat": 43.679,
+        "lon": 11.203
+      },
+      "precision": "district",
+      "from": 1513,
+      "to": 1519,
+      "event": "Çiftliğine çekildi ve Hükümdar'ı burada yazdı."
+    },
+    {
+      "place": {
+        "slug": "floransa",
+        "nameTr": "Floransa",
+        "historicName": "Firenze",
+        "lat": 43.7696,
+        "lon": 11.2558
+      },
+      "precision": "city",
+      "from": 1527,
+      "to": 1527,
+      "event": "21 Haziran'da Floransa'da öldü ve Santa Croce Kilisesi'ne gömüldü."
+    }
+  ],
+  "relations": [],
+  "concepts": [
+    {
+      "slug": "makyavelizm",
+      "term": "Makyavelizm",
+      "meaning": "Siyasette amaca ulaşmak için ahlakı bir yana bırakıp her yolu mubah gören anlayış; adını Machiavelli'den alır.",
+      "root": {
+        "letters": "Machiavelli",
+        "language": "İtalyanca (özel ad)",
+        "meaning": "Niccolò Machiavelli'nin soyadı"
+      },
+      "related": [
+        {
+          "term": "makyavelist",
+          "meaning": "çıkarı için her yolu mubah gören, entrikacı kimse"
+        },
+        {
+          "term": "makyavelce",
+          "meaning": "hesaplı, hileli ve acımasız biçimde"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sep",
+      "title": "Niccolò Machiavelli",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/ENTRIES/machiavelli/"
+    },
+    {
+      "id": "wiki-en",
+      "title": "Niccolò Machiavelli",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wiki-timeline",
+      "title": "Timeline of Niccolò Machiavelli",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Niccol%C3%B2_Machiavelli",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "mishurin",
+      "title": "On Striking Similarities between Chapters XIV–XIX of Machiavelli's The Prince and the Fifth Book of Aristotle's Politics (Aleksandr Mishurin, 2021)",
+      "publisher": "Filosofiya (Az-buki)",
+      "url": "https://journals.azbuki.bg/philosophy/on-striking-similarities-between-chapters-xiv-xix-of-machiavellis-the-prince-and-the-fifth-book-of-aristotles-politics/view"
+    }
+  ],
+  "portrait": {
+    "file": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+    "title": "Santi di Tito'nun yağlı boya portresi (Palazzo Vecchio, Floransa)",
+    "author": "Santi di Tito",
+    "created": "16. yüzyılın ikinci yarısı",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.5,
+      "y": 0.22,
+      "size": 0.42
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

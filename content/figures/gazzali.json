@@ -1,0 +1,235 @@
+{
+  "slug": "gazzali",
+  "nameTr": "Gazzâlî",
+  "nameEn": "Al-Ghazali",
+  "wikiTitleTr": "Gazzâlî",
+  "kind": "scholar",
+  "roles": [
+    "Kelamcı",
+    "Fıkıh âlimi",
+    "Mutasavvıf"
+  ],
+  "birth": {
+    "year": 1058,
+    "place": "Tus"
+  },
+  "death": {
+    "year": 1111,
+    "place": "Tus"
+  },
+  "summary": [
+    "Gazzâlî, 1058'de Horasan'daki Tus şehrinde doğan, Büyük Selçuklu döneminin en etkili İslam âlimi ve düşünürüdür.",
+    "1095'te yazdığı Tehâfütü'l-felâsife'de filozofların görüşlerini yirmi meselede eleştirdi ve üç meselede onları dinden çıkmakla suçladı.",
+    "İbn Rüşd'ün bu kitaba cevap yazması ve Fatih Sultan Mehmed'in tartışmayı İstanbul'da yeniden açtırması, Tehâfüt'ü yüzyıllar boyunca tartışılan bir kitap yaptı."
+  ],
+  "actions": [
+    {
+      "id": "bagdat-nizamiye",
+      "year": 1091,
+      "text": "Bağdat Nizamiye Medresesi'ne müderris oldu.",
+      "cause": "Gazzâlî Tus ve Cürcân'da okuduktan sonra 1080'de Nişabur Nizamiye Medresesi'ne girdi ve devrin büyük kelamcısı İmâmü'l-Haremeyn el-Cüveynî'nin öğrencisi oldu. Hocası 1085'te ölünce Selçuklu veziri Nizâmülmülk'ün ordugâhına katıldı ve orada yaklaşık altı yıl âlimlerle tartıştı. Nizâmülmülk, Sünnî âlim yetiştirmek için büyük şehirlerde kendi adını taşıyan Nizamiye medreselerini kurdurmuştu.",
+      "consequence": "Temmuz 1091'de vezir onu Nizamiye medreselerinin en ünlüsü olan Bağdat Nizamiye'sine müderris atadı; Gazzâlî henüz otuzlu yaşlarının başındaydı. Bağdat'ta ders verirken iki yıl boyunca kendi başına felsefe çalıştı. Bu çalışmanın sonunda filozofları eleştiren kitabını yazdı.",
+      "sources": [
+        "tdv",
+        "wiki"
+      ]
+    },
+    {
+      "id": "tehafut",
+      "year": 1095,
+      "text": "Tehâfütü'l-felâsife adlı kitabında filozofları eleştirdi.",
+      "cause": "11. yüzyılda Fârâbî ve [[f:ibn-sina|İbn Sînâ]]'nın Aristoteles'e dayanan felsefesi İslam dünyasında çok okunuyordu. Gazzâlî, bu filozofların bazı görüşlerinin dinle çatıştığını, üstelik iddia ettikleri gibi kesin kanıtlarla da gösterilmediğini düşünüyordu.",
+      "consequence": "21 Ocak 1095'te bitirdiği [[c:tehafut|Tehâfütü'l-felâsife]], filozofların yirmi görüşünü ele aldı. Üç görüşün, yani âlemin başlangıcı olmadan ezelden beri var olduğunun, Allah'ın tek tek olayları bilmediğinin ve bedenle dirilişin olmayacağının insanı dinden çıkardığını söyledi. Yaklaşık 85 yıl sonra [[f:ibn-rusd|İbn Rüşd]] buna Tehâfütü't-tehâfüt ile cevap verdi; 15. yüzyılda [[f:mehmed-ii|Fatih Sultan Mehmed]] Hocazâde ile Alâeddin Tûsî'ye Gazzâlî ile filozofları karşılaştıran birer Tehâfüt yazdırdı.",
+      "depth": "Gazzâlî felsefenin tamamını reddetmedi: eleştirdiği görüşlerin çoğunun yanlış değil, kanıtlanmamış olduğunu söyledi; Aristoteles mantığındaki kesin kanıt (burhan) anlayışını ise kabul etti. Bu yüzden Tehâfüt'ü \"felsefeyi bitiren kitap\" diye anlatmak basitleştirmedir; Bazı araştırmacılara göre onun bu kabulü, İslam dünyasında Aristoteles mantığının sonradan daha da yayılmasına katkıda bulundu.",
+      "sources": [
+        "tdv",
+        "sep",
+        "tdv-tusi"
+      ]
+    },
+    {
+      "id": "inziva",
+      "year": 1095,
+      "text": "Bağdat'taki makamını bırakıp uzun bir yolculuğa çıktı.",
+      "cause": "Gazzâlî, ayrılışından iki yıl önce tasavvuf kitaplarının etkisiyle yaşayışını değiştirmeye başlamıştı. Dindar bir hayatın sultanlara ve vezirlere hizmet etmekle bağdaşmadığı sonucuna vardı; Temmuz 1095'te derin bir ruhsal bunalıma girdi.",
+      "consequence": "Kasım 1095'te hacca gideceğini söyleyerek Bağdat'tan ayrıldı. Şam'da Emeviye Camii'nin minaresinde yaşadı, ardından Kudüs'e gitti ve 1096'da Mekke ile Medine'yi ziyaret etti. Bu yıllarda en büyük eseri İhyâü ulûmi'd-dîn'i yazdı; Tus'a dönüp bir medrese ve bir tekke kurdu, 1106'da kısa bir süre Nişabur Nizamiye'sinde yeniden ders verdi ve 18 Aralık 1111'de Tus'ta öldü.",
+      "depth": "Gazzâlî Hebron'da (El-Halil) bir daha hükümdarlara hizmet etmeyeceğine ve devlet medreselerinde ders vermeyeceğine söz verdiğini anlatır, ama 1106'da Selçuklu sarayının ısrarıyla Nişabur'da yeniden derse başladı. Şam, Kudüs ve hac yolculuklarının sırası ve tarihleri kaynaklarda farklı verilir. Doğum yılı da tartışmalıdır: kaynakların çoğu 1058 der, ama kendi mektuplarına göre 1055-1056'da doğmuş olabilir.",
+      "sources": [
+        "tdv",
+        "sep",
+        "wiki"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "tus",
+        "nameTr": "Tus (Meşhed yakınları)",
+        "historicName": "Tûs",
+        "lat": 36.488,
+        "lon": 59.517
+      },
+      "precision": "city",
+      "from": 1058,
+      "to": 1073,
+      "event": "Tus'ta doğdu ve ilk fıkıh derslerini burada aldı."
+    },
+    {
+      "place": {
+        "slug": "nisabur",
+        "nameTr": "Nişabur",
+        "lat": 36.2133,
+        "lon": 58.7958
+      },
+      "precision": "city",
+      "from": 1080,
+      "to": 1085,
+      "event": "Nişabur Nizamiye Medresesi'nde İmâmü'l-Haremeyn el-Cüveynî'nin öğrencisi oldu."
+    },
+    {
+      "place": {
+        "slug": "bagdat",
+        "nameTr": "Bağdat",
+        "historicName": "Bağdat",
+        "lat": 33.3152,
+        "lon": 44.3661
+      },
+      "precision": "city",
+      "from": 1091,
+      "to": 1095,
+      "event": "Bağdat Nizamiye Medresesi'nde müderrislik yaptı ve Tehâfütü'l-felâsife'yi yazdı."
+    },
+    {
+      "place": {
+        "slug": "sam",
+        "nameTr": "Şam",
+        "historicName": "Dımaşk",
+        "lat": 33.5138,
+        "lon": 36.2765
+      },
+      "precision": "city",
+      "from": 1095,
+      "to": 1096,
+      "event": "Bağdat'ı bırakıp geldiği Şam'da Emeviye Camii'nin minaresinde inzivaya çekildi."
+    },
+    {
+      "place": {
+        "slug": "kudus",
+        "nameTr": "Kudüs",
+        "historicName": "Kudüs-i Şerif",
+        "lat": 31.7683,
+        "lon": 35.2137
+      },
+      "precision": "city",
+      "from": 1096,
+      "to": 1096,
+      "event": "Kudüs'te inzivaya çekildi; yakınındaki Hebron'da bir daha hükümdarlara hizmet etmeyeceğine söz verdi."
+    },
+    {
+      "place": {
+        "slug": "mekke",
+        "nameTr": "Mekke",
+        "historicName": "Mekke",
+        "lat": 21.3891,
+        "lon": 39.8579
+      },
+      "precision": "city",
+      "from": 1096,
+      "to": 1096,
+      "event": "Hac görevini yerine getirdi."
+    },
+    {
+      "place": {
+        "slug": "nisabur",
+        "nameTr": "Nişabur",
+        "lat": 36.2133,
+        "lon": 58.7958
+      },
+      "precision": "city",
+      "from": 1106,
+      "to": 1109,
+      "event": "Selçuklu veziri Fahrülmülk'ün ısrarıyla Nişabur Nizamiye'sinde yeniden ders vermeye başladı."
+    },
+    {
+      "place": {
+        "slug": "tus",
+        "nameTr": "Tus (Meşhed yakınları)",
+        "historicName": "Tûs",
+        "lat": 36.488,
+        "lon": 59.517
+      },
+      "precision": "city",
+      "from": 1109,
+      "to": 1111,
+      "event": "Tus'a döndü, bir medrese ve tekke yaptırdı; 18 Aralık 1111'de burada öldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "ibn-sina",
+      "type": "opposed",
+      "note": "Gazzâlî, Tehâfütü'l-felâsife'de en çok İbn Sînâ'nın görüşlerini hedef aldı ve üç meselede bu görüşleri savunanları dinden çıkmakla suçladı."
+    },
+    {
+      "to": "mehmed-ii",
+      "type": "influenced",
+      "note": "Fatih Sultan Mehmed, Gazzâlî'nin Tehâfüt'ünü örnek alarak Hocazâde ile Alâeddin Tûsî'ye Gazzâlî ile filozofları karşılaştıran birer Tehâfüt yazdırdı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "tehafut",
+      "term": "Tehâfüt",
+      "meaning": "Çöküş, tutarsızlık. Gazzâlî kitabının adıyla filozofların görüşlerinin kendi içinde tutarsız olduğunu, birbiri ardınca çöktüğünü anlatır.",
+      "root": {
+        "letters": "h-f-t",
+        "language": "Arapça",
+        "meaning": "düşmek, çökmek"
+      },
+      "related": [
+        {
+          "term": "Tehâfütü'l-felâsife",
+          "meaning": "\"filozofların tutarsızlığı\"; Gazzâlî'nin kitabı"
+        },
+        {
+          "term": "Tehâfütü't-tehâfüt",
+          "meaning": "\"tutarsızlığın tutarsızlığı\"; İbn Rüşd'ün cevabı"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "Gazzâlî",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/gazzali"
+    },
+    {
+      "id": "sep",
+      "title": "al-Ghazali",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-ghazali"
+    },
+    {
+      "id": "wiki",
+      "title": "Al-Ghazali",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Al-Ghazali",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "id": "tdv-tusi",
+      "title": "Tûsî, Alâeddin",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/tusi-alaeddin"
+    }
+  ],
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

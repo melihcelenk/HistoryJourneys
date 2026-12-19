@@ -140,7 +140,23 @@
       "event": "İskender ölünce Atina'da Makedon karşıtlığı yükseldi; \"Atinalıların felsefeye ikinci kez suç işlemesine izin vermeyeceğini\" söyleyerek Halkida'ya çekildi ve orada öldü."
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "to": "ibn-sina",
+      "type": "influenced",
+      "note": "İbn Sînâ, Aristoteles'in Arapçaya çevrilmiş eserlerini Fârâbî'nin yorumlarıyla okudu ve Kitâbü'ş-Şifâ'da onun felsefesini yeniden kurdu."
+    },
+    {
+      "to": "ibn-rusd",
+      "type": "influenced",
+      "note": "İbn Rüşd, Aristoteles'in eserlerine kısa, orta ve büyük şerhler yazdı; bu yüzden İslam dünyasında \"Şârih\", Avrupa'da \"Commentator\" diye anıldı."
+    },
+    {
+      "to": "machiavelli",
+      "type": "influenced",
+      "note": "Bazı araştırmacılara göre Hükümdar'ın XIV-XIX. bölümlerindeki öğütler, Aristoteles'in Politika'sının beşinci kitabındaki tiranlığı koruma öğütlerine çok benzer; ama Machiavelli'nin Politika'yı okuduğu kesin değildir."
+    }
+  ],
   "concepts": [
     {
       "slug": "lise",

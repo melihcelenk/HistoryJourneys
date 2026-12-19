@@ -1,0 +1,232 @@
+{
+  "slug": "ibn-rusd",
+  "nameTr": "İbn Rüşd",
+  "nameEn": "Averroes (Ibn Rushd)",
+  "wikiTitleTr": "İbn Rüşd",
+  "kind": "scholar",
+  "roles": [
+    "Filozof",
+    "Kadı",
+    "Hekim"
+  ],
+  "birth": {
+    "year": 1126,
+    "place": "Kurtuba"
+  },
+  "death": {
+    "year": 1198,
+    "place": "Marakeş"
+  },
+  "summary": [
+    "İbn Rüşd, 1126'da Endülüs'ün Kurtuba şehrinde kadılar yetiştiren bir ailede doğan filozof, hekim ve kadıdır.",
+    "Aristoteles'in eserlerine yazdığı açıklamalar yüzünden İslam dünyasında \"Şârih\", Avrupa'da \"Commentator\" yani yorumcu diye anıldı.",
+    "Latinceye çevrilen şerhleri, Aristoteles'in 13. yüzyıl Avrupası'nda yeniden okunmasında ve tartışılmasında belirleyici rol oynadı."
+  ],
+  "actions": [
+    {
+      "id": "aristoteles-serhleri",
+      "year": 1169,
+      "text": "Muvahhid halifesinin isteğiyle Aristoteles'in eserlerini açıklamaya başladı.",
+      "cause": "Kuzey Afrika ve Endülüs'e hâkim olan Muvahhid halifesi Ebû Ya'kûb Yûsuf felsefeye meraklıydı, ama [[f:aristoteles|Aristoteles]]'in Arapça çevirilerini anlaşılması zor buluyordu. Saray hekimi ve filozof İbn Tufeyl, 1169'da genç kadı İbn Rüşd'ü halifeyle tanıştırdı. Halife ondan Aristoteles'in eserlerini açıklamasını istedi.",
+      "consequence": "İbn Rüşd aynı yıl Sevilla kadısı oldu ve ömrünün sonuna kadar süren [[c:serh|şerh]] çalışmasına başladı. Aristoteles için üç tür açıklama yazdı: kısa özetler, orta boy açıklamalar ve metni satır satır yorumlayan büyük şerhler. Bu eserler yaklaşık 1220'den başlayarak Michael Scotus gibi çevirmenlerce Latinceye aktarıldı ve 1230'larda Avrupa'da İbn Rüşd'ün adı \"Commentator\", yani \"Yorumcu\" olarak anılmaya başladı.",
+      "depth": "13. yüzyılda Paris'te Siger de Brabant gibi düşünürlerin çevresinde \"Latin İbn Rüşdçülüğü\" denen bir akım doğdu. Ama bu akıma mal edilen bazı görüşler, örneğin din ile felsefenin birbirine zıt iki ayrı gerçeğe ulaşabileceği fikri, İbn Rüşd'e ait değildi; o bu \"çifte hakikat\" görüşünü reddetmişti.",
+      "sources": [
+        "tdv",
+        "sep",
+        "wiki"
+      ]
+    },
+    {
+      "id": "tehafutut-tehafut",
+      "year": 1180,
+      "text": "Gazzâlî'ye cevap olarak Tehâfütü't-tehâfüt'ü yazdı.",
+      "cause": "Yaklaşık 85 yıl önce [[f:gazzali|Gazzâlî]], Tehâfütü'l-felâsife'de Fârâbî ile [[f:ibn-sina|İbn Sînâ]]'nın felsefesine saldırmış ve filozofları üç meselede dinden çıkmakla suçlamıştı. İbn Rüşd o sırada Sevilla'da yeniden kadılık yapıyor ve Aristoteles şerhlerini sürdürüyordu.",
+      "consequence": "İbn Rüşd, \"tutarsızlığın tutarsızlığı\" anlamına gelen kitabında Gazzâlî'nin eleştirilerini tek tek ele aldı. Kutsal metinlerin bazı yerlerinin yorumlanması gerektiği konusunda Gazzâlî ile anlaştı, ama Aristoteles'in âlemin ezelden beri var olduğunu kanıtladığını savundu. Kitap 1328'de ve 1526'da Latinceye çevrildi; 15. yüzyılda [[f:mehmed-ii|Fatih Sultan Mehmed]] Gazzâlî ile filozofları karşılaştırmak için İstanbul'da yeni Tehâfüt'ler yazdırdığında Osmanlı âlimleri genellikle Gazzâlî'nin tarafını tuttu.",
+      "sources": [
+        "sep",
+        "tdv",
+        "wiki"
+      ]
+    },
+    {
+      "id": "lucena-surgunu",
+      "year": 1195,
+      "text": "Halife el-Mansûr tarafından Lucena'ya sürgün edildi.",
+      "cause": "İbn Rüşd, 1182'de İbn Tufeyl'in yerine halifenin özel hekimi olmuş, yeni halife Ebû Yûsuf Ya'kûb el-Mansûr'un da hekimliğini sürdürmüştü. 1195'te halife Kastilya Kralı VIII. Alfonso'ya karşı sefere çıkarken Kurtuba'da bir grup fakih İbn Rüşd'ü şikâyet etti.",
+      "consequence": "Halife onu başka birkaç âlimle birlikte Kurtuba'nın 70 kilometre kadar güneydoğusundaki Lucena'da (Elîsâne) gözetim altında yaşamaya mahkûm etti. Sevillalıların ricası üzerine bir süre sonra affedildi ve Marakeş'e, saraya geri çağrıldı. 11 Aralık 1198'de Marakeş'te öldü; cesedi üç ay sonra Kurtuba'ya götürülüp aile mezarlığına gömüldü.",
+      "depth": "Gözden düşmesinin nedeni bilinmiyor. Bazı tarihçilere göre halife, Hristiyan krallıklarla savaşırken desteğine ihtiyaç duyduğu tutucu fakihleri memnun etmek için ondan uzaklaştı; bazılarına göre ise İbn Rüşd'ün eserlerinde halifeyi kızdıran ifadeler ya da siyasi nedenler rol oynadı. Bunun bütün felsefeye karşı genel bir düşmanlık olduğu görüşü ise kaynaklarca pek desteklenmez.",
+      "sources": [
+        "tdv",
+        "wiki",
+        "sep"
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "place": {
+        "slug": "kurtuba",
+        "nameTr": "Kurtuba",
+        "historicName": "Corduba",
+        "lat": 37.8882,
+        "lon": -4.7794
+      },
+      "precision": "city",
+      "from": 1126,
+      "to": 1152,
+      "event": "Dedesi Kurtuba kadısı ve Ulu Cami imamı olan bir ailede doğdu; fıkıh, hadis, tıp ve matematik okudu."
+    },
+    {
+      "place": {
+        "slug": "marakes",
+        "nameTr": "Marakeş",
+        "historicName": "Merrâküş",
+        "lat": 31.6295,
+        "lon": -7.9811
+      },
+      "precision": "city",
+      "from": 1153,
+      "to": 1153,
+      "event": "Muvahhid başkenti Marakeş'e ilk kez geldi ve gök gözlemleri yaptı."
+    },
+    {
+      "place": {
+        "slug": "sevilla",
+        "nameTr": "Sevilla",
+        "historicName": "İşbîliye",
+        "lat": 37.3891,
+        "lon": -5.9845
+      },
+      "precision": "city",
+      "from": 1169,
+      "to": 1171,
+      "event": "İbn Tufeyl'in aracılığıyla halifeyle tanıştı, Sevilla kadısı oldu ve Aristoteles şerhlerine başladı."
+    },
+    {
+      "place": {
+        "slug": "kurtuba",
+        "nameTr": "Kurtuba",
+        "historicName": "Corduba",
+        "lat": 37.8882,
+        "lon": -4.7794
+      },
+      "precision": "city",
+      "from": 1171,
+      "to": 1178,
+      "event": "Doğduğu şehre kadı olarak döndü ve şerhlerine devam etti."
+    },
+    {
+      "place": {
+        "slug": "marakes",
+        "nameTr": "Marakeş",
+        "historicName": "Merrâküş",
+        "lat": 31.6295,
+        "lon": -7.9811
+      },
+      "precision": "city",
+      "from": 1182,
+      "to": 1182,
+      "event": "İbn Tufeyl'in yerine halife Ebû Ya'kûb Yûsuf'un özel hekimi oldu."
+    },
+    {
+      "place": {
+        "slug": "lucena",
+        "nameTr": "Lucena",
+        "historicName": "Elîsâne",
+        "lat": 37.4088,
+        "lon": -4.4852
+      },
+      "precision": "city",
+      "from": 1195,
+      "to": 1195,
+      "event": "Halife el-Mansûr'un emriyle başka âlimlerle birlikte Lucena'da gözetim altına alındı."
+    },
+    {
+      "place": {
+        "slug": "marakes",
+        "nameTr": "Marakeş",
+        "historicName": "Merrâküş",
+        "lat": 31.6295,
+        "lon": -7.9811
+      },
+      "precision": "city",
+      "from": 1198,
+      "to": 1198,
+      "event": "Affedilip saraya döndüğü Marakeş'te öldü; cesedi sonra Kurtuba'ya götürüldü."
+    }
+  ],
+  "relations": [
+    {
+      "to": "gazzali",
+      "type": "opposed",
+      "note": "İbn Rüşd, Tehâfütü't-tehâfüt'te Gazzâlî'nin Tehâfütü'l-felâsife'de filozoflara yönelttiği eleştirileri tek tek cevapladı."
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "serh",
+      "term": "Şerh",
+      "meaning": "Bir metni bölüm bölüm, çoğu zaman satır satır açıklayan yorum kitabı; İbn Rüşd'ün Aristoteles için yazdığı büyük açıklamalar.",
+      "root": {
+        "letters": "ş-r-h",
+        "language": "Arapça",
+        "meaning": "açmak, yarıp açmak, açıklamak"
+      },
+      "related": [
+        {
+          "term": "şârih",
+          "meaning": "şerh yazan kişi, yorumcu"
+        },
+        {
+          "term": "teşrih",
+          "meaning": "Osmanlıcada anatomi; vücudu açarak inceleme"
+        },
+        {
+          "term": "şerh düşmek",
+          "meaning": "bir metne açıklama ya da çekince notu eklemek"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "İbn Rüşd",
+      "publisher": "TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ibn-rusd--torun"
+    },
+    {
+      "id": "sep",
+      "title": "Ibn Rushd [Averroes]",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    },
+    {
+      "id": "wiki",
+      "title": "Averroes",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Averroes",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "portrait": {
+    "file": "AverroesColor.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AverroesColor.jpg",
+    "title": "Andrea di Bonaiuto'nun Santa Maria Novella'daki (Floransa) Aziz Thomas Aquinas'ın Zaferi freskinden ayrıntı: İbn Rüşd",
+    "author": "Andrea di Bonaiuto",
+    "created": "1365-1367 civarı",
+    "license": "Public domain",
+    "representative": true,
+    "crop": {
+      "x": 0.43,
+      "y": 0.29,
+      "size": 0.47
+    }
+  },
+  "generation": {
+    "model": "claude",
+    "ruleset": "0.3.0",
+    "date": "2026-12-19",
+    "status": "generated"
+  }
+}

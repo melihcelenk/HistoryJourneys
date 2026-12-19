@@ -135,6 +135,11 @@
       "to": "neron",
       "type": "served_under",
       "note": "Neron 54'te imparator olunca Seneca sekiz yıl onun en yakın danışmanı oldu; 65'te onun emriyle öldü."
+    },
+    {
+      "to": "erasmus",
+      "type": "influenced",
+      "note": "Erasmus, Seneca'nın eserlerini 1515'te ve 1529'da Basel'de Froben matbaasında yayına hazırladı ve Hristiyan Hükümdarın Eğitimi'nde hükümdarlara Seneca okumayı öğütledi."
     }
   ],
   "concepts": [],

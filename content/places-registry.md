@@ -153,3 +153,31 @@ slug and fails when the same slug has different coordinates.
 | new-york | New York |  | 40.7128 | -74.006 |
 | los-angeles | Los Angeles |  | 34.0522 | -118.2437 |
 | sikago | Şikago | Chicago | 41.8781 | -87.6298 |
+| buhara | Buhara |  | 39.7747 | 64.4286 |
+| gurgenc | Köneürgenç | Gürgenç | 42.3333 | 59.15 |
+| curcan | Gonbad-e Kavus | Cürcân | 37.25 | 55.1672 |
+| rey | Rey (Tahran) |  | 35.5833 | 51.4333 |
+| hemedan | Hemedan |  | 34.7992 | 48.5146 |
+| isfahan | İsfahan |  | 32.6546 | 51.668 |
+| tus | Tus (Meşhed yakınları) | Tûs | 36.488 | 59.517 |
+| nisabur | Nişabur |  | 36.2133 | 58.7958 |
+| marakes | Marakeş | Merrâküş | 31.6295 | -7.9811 |
+| sevilla | Sevilla | İşbîliye | 37.3891 | -5.9845 |
+| lucena | Lucena | Elîsâne | 37.4088 | -4.4852 |
+| rotterdam | Rotterdam |  | 51.9244 | 4.4777 |
+| steyn | Steyn Manastırı (Gouda yakınları) | Stein | 52.0167 | 4.7083 |
+| leuven | Leuven | Louvain | 50.8798 | 4.7005 |
+| basel | Basel |  | 47.5596 | 7.5886 |
+| freiburg | Freiburg im Breisgau |  | 47.999 | 7.8421 |
+| imola | Imola |  | 44.3533 | 11.7141 |
+| sant-andrea-in-percussina | Sant'Andrea in Percussina (San Casciano) |  | 43.679 | 11.203 |
+| torun | Toruń | Thorn | 53.0138 | 18.5984 |
+| krakow | Krakov | Kraków | 50.0647 | 19.945 |
+| bologna | Bologna |  | 44.4949 | 11.3426 |
+| padova | Padova |  | 45.4064 | 11.8768 |
+| lidzbark-warminski | Lidzbark Warmiński | Heilsberg | 54.126 | 20.581 |
+| frombork | Frombork | Frauenburg | 54.3578 | 19.6815 |
+| olsztyn | Olsztyn | Allenstein | 53.7784 | 20.4801 |
+| pisa | Pisa |  | 43.7228 | 10.4017 |
+| siena | Siena |  | 43.3188 | 11.3308 |
+| arcetri | Arcetri (Floransa) |  | 43.7509 | 11.253 |
