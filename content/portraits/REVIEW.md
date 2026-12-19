@@ -15,9 +15,9 @@ Which pictures of the figures are used, which are not, and why. The rule is in
   nearly all of them, which are not used. Instead: woodcuts of the Nuremberg Chronicle (1493), two details of
   Raphael's School of Athens, Gérôme's Diogenes, a Roman mosaic of Anaximander, a 1655 engraving of Pyrrho and a
   1699 mezzotint of Zeno of Elea. All are later likenesses and marked representative. Every picture was looked at.
-- **Added 2026-12-19:** 22 composers. 19 have a portrait: oil portraits and photographs from the composers'
+- **Added 2026-12-19:** 22 composers. 20 have a portrait: oil portraits and photographs from the composers'
   lifetime, and posthumous portraits of Mozart and Schubert. Itri, Dede Efendi and Ulvi Cemal Erkin have no acceptable
-  picture on Commons. Commons was read through a browser; every picture was looked at and the crops were checked.
+  picture on Commons; Erkin's one photograph was then accepted by the owner with a licence doubt (R27). Commons was read through a browser; every picture was looked at and the crops were checked.
 - **Second look:** The first review asked that the date or the author of every work be documented on its file page,
   and accepted 28. That left out Atatürk and nine sultans whose pictures are plainly old works. The rule was widened
   (R21) and 13 more pictures were accepted; for Mehmed II the picture was replaced by the one the owner pointed at.
@@ -119,6 +119,7 @@ None of these names both a date and an author on its file page; each was looked 
 | tanburi-cemil-bey | Photograph from an Ottoman newspaper, before 1916, author unknown; the file is small, so the medallion is soft | Photograph more than 70 years old, author unknown | Public domain | no |
 | cemal-resit-rey | Photograph published in the newspaper Akşam, 3 May 1950, author unknown; a grainy halftone | Photograph dated more than 70 years ago, author unknown | Public domain | no |
 | ahmet-adnan-saygun | Studio photograph of him as a boy, İzmir, 1915, author unknown | Photograph dated more than 70 years ago, author unknown | Public domain | no |
+| ulvi-cemal-erkin | Photograph of him at about sixty; Commons marks it public domain under the impossible date 1896 | Accepted by the owner although it fails R21 (R27); marked with a licence doubt | Public domain | no |
 
 ## Not accepted
 
@@ -135,7 +136,6 @@ None of these names both a date and an author on its file page; each was looked 
 | piri-reis | Photograph of a bust, 2014, CC0 | Photograph of a bust |
 | itri | Banknote likeness by the Central Bank of Turkey, CC BY-SA 3.0; otherwise only his grave | Modern work; licence is not accepted |
 | dede-efendi | Charcoal-style drawing uploaded in 2020 as the uploader's own work; "Dede Efendi.jpg" (1899) shows Zekai Dede Efendi | Modern work of undocumented origin; the old photograph shows another person |
-| ulvi-cemal-erkin | Photograph that shows him at about sixty, wrongly dated 1896 on Commons | Taken about the 1960s, less than 70 years ago, author unknown |
 
 ## What is not certain
 

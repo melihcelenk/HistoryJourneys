@@ -114,6 +114,18 @@ describe('the composers in the real content', () => {
     }
   });
 
+  it('keeps a licence doubt in the content files only, never in the database the app loads', () => {
+    expect(figureOf('ulvi-cemal-erkin').portrait?.licenseDoubt?.reason).toBeTruthy();
+    const doubted = content.seed.figures.filter((figure) => figure.portrait?.licenseDoubt);
+    expect(doubted.length).toBeGreaterThan(0);
+    for (const figure of doubted) {
+      const loaded = world.figures.find((candidate) => candidate.slug === figure.slug);
+      expect(loaded?.portrait, figure.slug).toBeDefined();
+      expect(JSON.stringify(loaded), figure.slug).not.toContain(figure.portrait!.licenseDoubt!.reason);
+      expect(Object.keys(loaded!.portrait!), figure.slug).not.toContain('licenseDoubt');
+    }
+  });
+
   it('links only figures and concepts that exist', () => {
     const slugs = new Set(content.seed.figures.map((candidate) => candidate.slug));
     const concepts = new Set(content.seed.figures.flatMap((figure) => figure.concepts.map((concept) => concept.slug)));

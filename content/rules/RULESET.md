@@ -1,6 +1,6 @@
 # Content Generation Rule Set
 
-**Version:** 0.3.0 (2026-11-24)
+**Version:** 0.3.1 (2026-12-19)
 
 This rule set governs every card generated for History Journeys (requirements
 CG-1 to CG-8). Each owner intervention becomes a new rule or example here, the
@@ -97,4 +97,7 @@ version is bumped, and affected cards are regenerated.
   with the emblem of its kind. Faces are never invented or generated.
 - R26. What was accepted and what was not, with the reason, is listed in
   `content/portraits/REVIEW.md`.
-
+- R27. The owner may accept a portrait whose licence mark is in doubt, for example a photograph that Commons marks
+  public domain under a date that cannot be right. Such a portrait carries a `licenseDoubt` note in the figure's file
+  with the reason and the date. The note is internal: the app never shows it and the database leaves it out, so it is
+  not shipped. If the holder of the rights asks, the portrait is removed.

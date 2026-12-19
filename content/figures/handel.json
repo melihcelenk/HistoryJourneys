@@ -203,6 +203,10 @@
       "x": 0.5,
       "y": 0.29,
       "size": 0.6
+    },
+    "licenseDoubt": {
+      "reason": "Commons eseri PD-Art olarak kamu malı işaretliyor, ama National Portrait Gallery reprodüksiyon fotoğrafı üzerinde hak iddia ediyor. Eserin kendisi 1749'dan önce yapıldı; iddia yalnız fotoğrafla ilgili.",
+      "noted": "2026-12-19"
     }
   },
   "generation": {

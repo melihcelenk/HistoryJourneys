@@ -116,10 +116,22 @@ function commonsFileName(value: string): string {
   }
 }
 
+/**
+ * An internal note on a portrait whose licence mark is in doubt but which the owner chose to use (rule R27). It stays
+ * in the content files: the database keeps only what portraitInfoSchema names, so the note never reaches the app.
+ */
+export const licenseDoubtSchema = z.object({
+  /** Why the licence mark may be wrong, and what is known of the picture. */
+  reason: text,
+  /** When the doubt was written down. */
+  noted: isoDate,
+});
+
 export const portraitSchema = portraitInfoSchema
   .extend({
     /** Name of the file on Wikimedia Commons. */
     file: text,
+    licenseDoubt: licenseDoubtSchema.optional(),
     /** The square cut out for the medallion: its centre and its side, as fractions of the width and the height of the picture. */
     crop: z.object({ x: unitInterval, y: unitInterval, size: z.number().gt(0).max(1) }),
   })
