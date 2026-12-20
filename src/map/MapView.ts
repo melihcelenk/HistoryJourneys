@@ -64,6 +64,8 @@ export interface MapScene {
   journeyAhead: LonLat[];
   /** Points the camera frames for this scene: the stops of the figure in focus that are shown, or its whole journey when it is hidden. */
   focusPoints: LonLat[];
+  /** Where the figure in focus stands this year; null when no figure is, or it has no record for the year. */
+  focus: LonLat | null;
 }
 
 export const EMPTY_SCENE: MapScene = {
@@ -74,6 +76,7 @@ export const EMPTY_SCENE: MapScene = {
   journeyReached: [],
   journeyAhead: [],
   focusPoints: [],
+  focus: null,
 };
 
 /** The visible part of the map, in degrees. */
@@ -109,8 +112,8 @@ export interface MapView {
   ready: Promise<void>;
   setScene(scene: MapScene): void;
   setInsets(insets: Insets): void;
-  /** Moves the camera so that all the given points are comfortably visible. */
-  frame(points: LonLat[]): void;
+  /** Moves the camera so that all the given points are comfortably visible; when they do not fit, the focus is. */
+  frame(points: LonLat[], focus: LonLat | null): void;
   /** Centres the camera on a point without changing the zoom. */
   panTo(point: LonLat): void;
   destroy(): void;

@@ -166,8 +166,14 @@ button.map-stop__pin:focus-visible {
   box-shadow:
     inset 0 0 0 2px rgba(255, 250, 230, 0.45),
     0 6px 18px rgba(0, 0, 0, 0.65);
-  transform: translateX(-50%);
+  /* --card-shift and data-below keep the card clear of the panels (src/map/stopCards.ts). */
+  transform: translateX(calc(-50% + var(--card-shift, 0px)));
   pointer-events: none;
+}
+
+.map-stop__card[data-below='true'] {
+  top: calc(100% + 8px);
+  bottom: auto;
 }
 
 .map-stop:hover .map-stop__card,

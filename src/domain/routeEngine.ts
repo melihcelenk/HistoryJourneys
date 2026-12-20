@@ -68,7 +68,7 @@ interface SearchContext {
 }
 
 /** A step may not move against the route's direction in time by more than the tolerance (FR-12). */
-function respectsChronology(context: SearchContext, from: string, to: string): boolean {
+function respectsChronology(context: Pick<SearchContext, 'years' | 'direction'>, from: string, to: string): boolean {
   const delta = ((context.years.get(to) ?? 0) - (context.years.get(from) ?? 0)) * context.direction;
   return delta >= -CONTEMPORARY_TOLERANCE_YEARS;
 }
@@ -155,6 +155,41 @@ function isWorthOffering(kind: RouteKind, path: PathResult, types: Map<string, R
   return kind === 'direct' || path.links.some((link) => types.get(link.type)?.mode === 'influence');
 }
 
+function directionOf(startYear: number, goalYear: number): number {
+  return goalYear >= startYear ? 1 : -1;
+}
+
+/** Everyone who can be reached by steps that respect the direction in time, walking from the start or back from the goal. */
+function reachable(context: Pick<SearchContext, 'graph' | 'years' | 'direction'>, origin: string, end: 'from' | 'to'): Set<string> {
+  const reached = new Set([origin]);
+  // A set that grows while it is walked: figures added on the way are visited too.
+  for (const current of reached) {
+    for (const { to: next } of context.graph.get(current) ?? []) {
+      if (end === 'from' ? respectsChronology(context, current, next) : respectsChronology(context, next, current)) reached.add(next);
+    }
+  }
+  return reached;
+}
+
+/**
+ * The figures a journey can go to when the given one is its start (`from`), or come from when it is its destination
+ * (`to`): exactly those findRoutes finds a route for, without searching for each route. Any relation may be on a route
+ * of influences, so the kinds of route need no look of their own.
+ */
+export function routableFigures(world: World, slug: string, end: 'from' | 'to'): Set<string> {
+  const years = new Map(world.figures.map((figure) => [figure.slug, activeYear(figure)]));
+  const year = years.get(slug);
+  if (year === undefined) return new Set();
+  const graph = buildGraph(world, new Map(world.relationTypes.map((type) => [type.type, type])));
+  const found = [1, -1].flatMap((direction) =>
+    [...reachable({ graph, years, direction }, slug, end)].filter((other) => {
+      const otherYear = years.get(other) ?? 0;
+      return other !== slug && (end === 'from' ? directionOf(year, otherYear) : directionOf(otherYear, year)) === direction;
+    }),
+  );
+  return new Set(found);
+}
+
 /**
  * Computes the routes between two figures (FR-7, FR-8, FR-12): at most one of
  * each kind, the route through direct relations first. Presentation (names of
@@ -168,7 +203,7 @@ export function findRoutes(world: World, from: string, to: string): Route[] {
 
   const types = new Map(world.relationTypes.map((type) => [type.type, type]));
   const graph = buildGraph(world, types);
-  const direction = goalYear >= startYear ? 1 : -1;
+  const direction = directionOf(startYear, goalYear);
   return ROUTE_KINDS.flatMap((kind) => {
     const path = shortestPath({ graph, years, direction, kind }, from, to);
     return path && isWorthOffering(kind, path, types) ? [toRoute(kind, path, types)] : [];

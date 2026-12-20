@@ -23,7 +23,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = ROOT / "public" / "geo" / "relief.jpg"
 MAP_REGION_PATH = ROOT / "src" / "map" / "mapRegion.ts"
-OUTPUT_WIDTH = 3072
+# Detail of the image: it grows with the region, so that every part of the map keeps its relief.
+PIXELS_PER_DEGREE = 20
 JPEG_QUALITY = 72
 NEUTRAL_GREY = 128
 
@@ -59,12 +60,13 @@ def main() -> None:
     with Image.open(sys.argv[1]) as image:
         source = np.asarray(image.convert("L"), dtype=np.float32)
     source_height, source_width = source.shape
+    output_width = round((east - west) * PIXELS_PER_DEGREE)
 
     top, bottom = mercator_y(north), mercator_y(south)
-    output_height = round(OUTPUT_WIDTH * (top - bottom) / math.radians(east - west))
+    output_height = round(output_width * (top - bottom) / math.radians(east - west))
 
     # For every output pixel, find the source pixel at the same longitude and latitude.
-    longitudes = west + (np.arange(OUTPUT_WIDTH) + 0.5) / OUTPUT_WIDTH * (east - west)
+    longitudes = west + (np.arange(output_width) + 0.5) / output_width * (east - west)
     mercator_rows = top - (np.arange(output_height) + 0.5) / output_height * (top - bottom)
     latitudes = np.degrees(2 * np.arctan(np.exp(mercator_rows)) - math.pi / 2)
     columns = np.clip(((longitudes + 180) / 360 * source_width).astype(int), 0, source_width - 1)
@@ -81,7 +83,7 @@ def main() -> None:
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     Image.fromarray(relief.astype(np.uint8), mode="L").save(OUTPUT_PATH, quality=JPEG_QUALITY, optimize=True)
-    print(f"{OUTPUT_PATH.name}: {OUTPUT_WIDTH}x{output_height}, {OUTPUT_PATH.stat().st_size // 1024} KB")
+    print(f"{OUTPUT_PATH.name}: {output_width}x{output_height}, {OUTPUT_PATH.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":

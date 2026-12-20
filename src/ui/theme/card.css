@@ -429,6 +429,8 @@ button.card__title:hover {
   display: grid;
   grid-template-rows: 0fr;
   margin-left: 56px;
+  /* Room left below an explanation that is scrolled into sight. */
+  scroll-margin-bottom: 14px;
   transition: grid-template-rows 320ms var(--ease-out);
 }
 
@@ -729,6 +731,16 @@ button.card__title:hover {
 
 .slot:hover {
   background: rgba(255, 250, 228, 0.85);
+}
+
+/* The end of the journey that is to be chosen next. */
+.slot[data-next='true'] {
+  border: 1px solid var(--wax);
+  box-shadow: 0 0 0 2px rgba(138, 31, 23, 0.25);
+}
+
+.welcome__read {
+  margin: 0 0 12px;
 }
 
 .slot .medallion {

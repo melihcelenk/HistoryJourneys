@@ -37,6 +37,8 @@ export interface AppState {
   failedCards: string[];
   from: string | null;
   to: string | null;
+  /** Whether the reader is still choosing the two ends on the start screen; it stays open until both are chosen. */
+  choosing: boolean;
   routes: Route[];
   routeIndex: number;
   /** The kind of route the reader asked for; the route that is open may be of another kind when this one does not exist. */
@@ -200,9 +202,15 @@ export const useAppStore = create<AppState>((set, get) => {
   }
 
   /** Writes the two ends of the journey; the same figure can never be at both ends. */
-  function setEndpoints(from: string | null, to: string | null): void {
-    set({ from, to: to === from ? null : to, dialog: null });
+  function setEndpoints(from: string | null, to: string | null, choosing = false): void {
+    set({ from, to: to === from ? null : to, dialog: null, choosing });
     recomputeRoutes();
+  }
+
+  /** The chosen destination, unless no route leads to it from a new start: then the reader chooses another one. */
+  function destinationFrom(from: string): string | null {
+    const { world, to } = get();
+    return world && to && findRoutes(world, from, to).length > 0 ? to : null;
   }
 
   /** Recomputes the routes for the current endpoints and puts the reader on the preferred or the first card. */
@@ -248,6 +256,7 @@ export const useAppStore = create<AppState>((set, get) => {
     failedCards: [],
     from: null,
     to: null,
+    choosing: false,
     routes: [],
     routeIndex: 0,
     routeKind: 'direct',
@@ -291,8 +300,9 @@ export const useAppStore = create<AppState>((set, get) => {
       const state = get();
       if (!figureOf(state.world, slug)) return;
       // Choosing the figure that is at the other end moves it: the other end becomes empty.
-      if (slot === 'from') setEndpoints(slug, state.to === slug ? null : state.to);
-      else setEndpoints(state.from === slug ? null : state.from, slug);
+      const choosing = state.from === null || state.choosing;
+      if (slot === 'from') setEndpoints(slug, destinationFrom(slug), choosing);
+      else setEndpoints(state.from === slug ? null : state.from, slug, choosing);
     },
 
     startJourney: (from, to) => {
@@ -309,7 +319,7 @@ export const useAppStore = create<AppState>((set, get) => {
     },
 
     clearJourney: () =>
-      set({ from: null, to: null, routes: [], routeIndex: 0, focus: null, detour: [], playing: false, spotlight: null, year: DEFAULT_YEAR, awaitingStart: null }),
+      set({ from: null, to: null, choosing: false, routes: [], routeIndex: 0, focus: null, detour: [], playing: false, spotlight: null, year: DEFAULT_YEAR, awaitingStart: null }),
 
     selectRoute: (index) => {
       const route = get().routes[index];
@@ -331,7 +341,7 @@ export const useAppStore = create<AppState>((set, get) => {
       const figure = figureOf(state.world, slug);
       if (!figure) return;
       // Opening a figure means reading its card, on a phone too.
-      set({ phoneView: 'card' });
+      set({ phoneView: 'card', choosing: false });
       if (activeFigureSlug(state) === slug) {
         // The figure is already in front of the reader (its banner on the map, a retry of its card): time stays where it is.
         set({ dialog: null });
@@ -342,7 +352,7 @@ export const useAppStore = create<AppState>((set, get) => {
       if (!state.from) {
         // No start yet: the figure becomes the starting point, and the route to a chosen destination is computed.
         // Setting the endpoints loads the card of the figure too.
-        setEndpoints(slug, state.to);
+        setEndpoints(slug, destinationFrom(slug));
         return;
       }
       if (onRoute) {
@@ -424,7 +434,7 @@ export const useAppStore = create<AppState>((set, get) => {
         return;
       }
       const to = figureOf(world, url.to)?.slug ?? null;
-      set({ from, to: to === from ? null : to });
+      set({ from, to: to === from ? null : to, choosing: false });
       recomputeRoutes({ routeIndex: url.routeIndex, focus: url.focus ?? undefined, year: url.year ?? undefined, overview: url.overview });
       // The link decides which route is open; the choice of kind follows it.
       const opened = currentRoute(get());

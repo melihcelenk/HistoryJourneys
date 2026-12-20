@@ -1,6 +1,7 @@
 import { createLandTexture, createRandom, createSeaTexture } from '../textures';
 import { fetchCoordinates, type Projector, type Ring, traceLines, tracePolygons } from '../geoShapes';
-import type { RegionProjection } from './projection';
+import { PAINTED_MAP_WIDTH, type RegionProjection } from './projection';
+import type { TileColumn } from './terrainTiles';
 
 /** Map data the terrain is painted from; the shapes are those of public/geo/*.json. */
 export interface TerrainData {
@@ -42,25 +43,25 @@ function layer(context: CanvasRenderingContext2D, draw: () => void): void {
   context.restore();
 }
 
-/** Width of the map for which the line widths and blurs below are tuned. */
-const REFERENCE_WIDTH = 4096;
-
 /**
- * Paints the terrain of the whole region once: textured sea, pale shallows
+ * Paints one column of the terrain of the region, once: textured sea, pale shallows
  * along the coast, textured land shaded by real relief, rivers, lakes and an
- * inked coastline. The result is used as one big texture, the way a strategy
- * game uses a painted campaign map (FR-30).
+ * inked coastline. Side by side the columns are one big picture, the way a
+ * strategy game uses a painted campaign map (FR-30). The whole picture is never
+ * on one canvas: it has more pixels than phones allow for one.
  */
-export function paintTerrain(projection: RegionProjection, data: TerrainData): HTMLCanvasElement {
+export function paintTerrain(projection: RegionProjection, data: TerrainData, column: TileColumn): HTMLCanvasElement {
   const canvas = document.createElement('canvas');
-  canvas.width = projection.width;
+  canvas.width = column.width;
   canvas.height = projection.height;
   const context = canvas.getContext('2d');
   if (!context) throw new Error('Canvas 2D is not available');
-  // Line widths are tuned for the reference width and scale with the actual size.
-  const unit = projection.width / REFERENCE_WIDTH;
+  // Line widths and blurs are tuned for the full size and scale with the actual one.
+  const unit = projection.width / PAINTED_MAP_WIDTH;
   const project: Projector = (point) => projection.project(point);
-  const { width, height } = canvas;
+  const { width, height } = projection;
+  // Everything below is drawn in the pixels of the whole map; the canvas shows its column of them.
+  context.translate(-column.x, 0);
   context.lineJoin = 'round';
   context.lineCap = 'round';
 

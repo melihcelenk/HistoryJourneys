@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { CURRENT_JOURNEY_PIN, figureContent, isDesktop, MAIN_JOURNEY_HASH, openApp, snap } from './helpers';
+import { CURRENT_JOURNEY_PIN, figureContent, isDesktop, MAIN_JOURNEY_HASH, openApp, snap, waitUntilStill } from './helpers';
 
 const ATATURK = figureContent('ataturk');
 
@@ -18,6 +18,24 @@ test.describe('the card of a figure', () => {
     await cause.click();
     await expect(action.getByText('19 kardeşini birden boğdurmuş')).toBeVisible();
     await snap(page, testInfo, '25-action-icons');
+  });
+
+  test('scrolls an opened explanation into sight', async ({ page }) => {
+    await openApp(page, '#/yol/bach');
+    // The last action of the card: what opens under it is below the edge of the panel (reported 2026-12-20).
+    const action = page.getByTestId('card-bach').locator('.action').last();
+    for (const name of ['Sonuç', 'Neden']) {
+      await action.getByRole('button', { name }).click();
+      const note = action.locator('.reveal[data-open="true"] .reveal__body');
+      await waitUntilStill(note);
+      const box = (await note.boundingBox())!;
+      const panel = (await page.locator('.panel__scroll').boundingBox())!;
+      expect(box.height).toBeGreaterThan(40);
+      expect(box.y).toBeGreaterThanOrEqual(panel.y);
+      const phoneSwitch = page.getByTestId('phone-switch');
+      const bottom = (await phoneSwitch.isVisible()) ? (await phoneSwitch.boundingBox())!.y : panel.y + panel.height;
+      expect(box.y + box.height).toBeLessThanOrEqual(bottom);
+    }
   });
 
   test('has its parts as tabs right under the heading, one open at a time', async ({ page }, testInfo) => {

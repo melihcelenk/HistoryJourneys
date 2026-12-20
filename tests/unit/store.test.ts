@@ -33,6 +33,24 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+describe('choosing the ends of a journey', () => {
+  it('lets go of a destination the new start has no route to', async () => {
+    await useAppStore.getState().init(repository(), EMPTY_URL_STATE);
+    useAppStore.getState().startJourney('a', 'd');
+    useAppStore.getState().setEndpoint('from', 'lonely');
+    expect(useAppStore.getState().from).toBe('lonely');
+    expect(useAppStore.getState().to).toBeNull();
+  });
+
+  it('keeps a destination the new start has a route to', async () => {
+    await useAppStore.getState().init(repository(), EMPTY_URL_STATE);
+    useAppStore.getState().startJourney('a', 'd');
+    useAppStore.getState().setEndpoint('from', 'b');
+    expect(useAppStore.getState().to).toBe('d');
+    expect(useAppStore.getState().routes.length).toBeGreaterThan(0);
+  });
+});
+
 describe('loading cards', () => {
   it('records the cards that could not be loaded instead of failing silently', async () => {
     const logged = vi.spyOn(console, 'error').mockImplementation(() => undefined);

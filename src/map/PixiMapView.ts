@@ -1,4 +1,4 @@
-import { Application, Graphics, Sprite, Texture, TilingSprite } from 'pixi.js';
+import { Application, Container, Graphics, Sprite, Texture, TilingSprite } from 'pixi.js';
 import { alwaysCovered } from './boundsBeyondPanels';
 import { applySpacing, spacedCities } from './cityLabels';
 import { MAP_HOME } from './mapRegion';
@@ -22,12 +22,12 @@ import {
   type MapView,
   type MapViewEvents,
 } from './MapView';
+import { placeOpenStopCards, watchStopCards } from './stopCards';
 import { Camera, easeOutCubic } from './pixi/Camera';
-import { RegionProjection, type WorldPoint } from './pixi/projection';
+import { PAINTED_MAP_WIDTH, RegionProjection, type WorldPoint } from './pixi/projection';
 import { createCloudShadowTexture, loadTerrainData, paintTerrain, type TerrainData } from './pixi/terrainPainter';
+import { tileColumns } from './pixi/terrainTiles';
 
-/** Width of the painted map in pixels: the largest texture most phones accept (4096), about 40 MB. */
-const WORLD_WIDTH = 4096;
 const HOME_SCALE = 1.1;
 const WHEEL_ZOOM_STEP = 1.0015;
 /** Cloud shadows drift this many pixels per second. */
@@ -85,7 +85,7 @@ function drawPath(graphics: Graphics, points: WorldPoint[], style: PathStyle): v
 
 /**
  * The game map as a painted campaign map (FR-30): the terrain is painted once
- * with real relief and drawn by PixiJS as one texture, cloud shadows drift over
+ * with real relief and drawn by PixiJS as a few textures side by side, cloud shadows drift over
  * it, and markers are DOM elements so that their text stays sharp.
  */
 /** Pins of city labels are kept under this prefix and the city's id. */
@@ -100,7 +100,7 @@ export class PixiMapView implements MapView {
   private readonly paths = new Graphics();
   private readonly pins = new Map<string, Pin>();
   private readonly pointers = new Map<number, { x: number; y: number }>();
-  private terrain: Sprite | null = null;
+  private terrain: Container | null = null;
   private clouds: TilingSprite | null = null;
   private scene: MapScene = EMPTY_SCENE;
   private insets: Insets = { top: 0, right: 0, bottom: 0, left: 0 };
@@ -114,7 +114,7 @@ export class PixiMapView implements MapView {
     private readonly container: HTMLElement,
     private readonly events: MapViewEvents,
   ) {
-    this.projection = new RegionProjection(WORLD_WIDTH);
+    this.projection = new RegionProjection(PAINTED_MAP_WIDTH);
     this.camera = new Camera(this.projection.width, this.projection.height);
     this.overlay.className = 'map-overlay';
     this.ready = this.start();
@@ -145,7 +145,7 @@ export class PixiMapView implements MapView {
       return;
     }
 
-    this.terrain = new Sprite(Texture.from(paintTerrain(this.projection, data)));
+    this.terrain = this.createTerrain(data);
     this.clouds = new TilingSprite({ texture: Texture.from(createCloudShadowTexture()), width: 1, height: 1 });
     this.clouds.alpha = CLOUD_ALPHA;
     this.clouds.blendMode = 'multiply';
@@ -160,6 +160,17 @@ export class PixiMapView implements MapView {
     this.app.ticker.add(() => this.tick());
   }
 
+  /** The painted map as sprites side by side: as a whole it is wider than the textures of most phones. */
+  private createTerrain(data: TerrainData): Container {
+    const terrain = new Container();
+    for (const column of tileColumns(this.projection.width)) {
+      const tile = new Sprite(Texture.from(paintTerrain(this.projection, data, column)));
+      tile.x = column.x;
+      terrain.addChild(tile);
+    }
+    return terrain;
+  }
+
   setScene(scene: MapScene): void {
     this.scene = scene;
     this.syncPins();
@@ -171,10 +182,11 @@ export class PixiMapView implements MapView {
     this.camera.setInsets(insets);
   }
 
-  frame(points: LonLat[]): void {
+  frame(points: LonLat[], focus: LonLat | null): void {
     const target = this.camera.framing(
       points.map((point) => this.projection.project(point)),
       this.insets,
+      focus && this.projection.project(focus),
     );
     if (target) this.camera.flyTo(target, CAMERA_DURATION_MS, performance.now());
   }
@@ -327,6 +339,7 @@ export class PixiMapView implements MapView {
       pin.anchor.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
     }
     this.spaceCityLabels();
+    placeOpenStopCards(this.container, this.insets);
   }
 
   /** Leaves out the city labels that would crowd a more important one at this zoom (shared rule, cityLabels.ts). */
@@ -343,6 +356,7 @@ export class PixiMapView implements MapView {
 
   /** Drag to pan, wheel or pinch to zoom. */
   private listen(): void {
+    this.removeListeners.push(watchStopCards(this.container, () => this.insets));
     const on = <K extends keyof HTMLElementEventMap>(
       type: K,
       handler: (event: HTMLElementEventMap[K]) => void,

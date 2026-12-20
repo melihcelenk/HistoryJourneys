@@ -1,6 +1,7 @@
 /** The part of the world the game map covers, in degrees. */
 export const MAP_REGION = {
-  west: -125,
+  // In the Bering Strait: Alaska is on the map whole and Siberia, beyond the date line, is not.
+  west: -168.5,
   south: 3,
   east: 125,
   north: 67,

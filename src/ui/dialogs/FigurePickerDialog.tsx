@@ -4,6 +4,7 @@ import { formatYearRange } from '../../domain/calendar';
 import type { FigureSummary, World } from '../../domain/types';
 import { Medallion } from '../Medallion';
 import { RouteKindChooser } from '../RouteKindChooser';
+import { NO_ROUTE_HINT, useRoutableFigures } from '../useRoutableFigures';
 import { DialogShell } from './DialogShell';
 
 const TITLES: Record<EndpointSlot, string> = {
@@ -47,18 +48,24 @@ export function FigurePickerDialog({ slot }: { slot: EndpointSlot }) {
   const current = useAppStore((state) => state[slot]);
   const other = useAppStore((state) => state[slot === 'from' ? 'to' : 'from']);
   const setEndpoint = useAppStore((state) => state.setEndpoint);
+  const routable = useRoutableFigures(slot);
+  const otherName = world?.figures.find((figure) => figure.slug === other)?.nameTr;
   const [query, setQuery] = useState('');
 
   const groups = useMemo(() => {
     if (!world) return [];
     const needle = normalize(query.trim());
-    return groupByLine(
+    const found = groupByLine(
       world,
       (figure) =>
         figure.slug !== other &&
         (needle === '' || normalize(figure.nameTr).includes(needle) || normalize(figure.nameEn).includes(needle)),
     );
-  }, [world, query, other]);
+    if (!routable) return found;
+    // Lines with somewhere to go come first, otherwise in their usual order.
+    const isOpen = (group: FigureGroup): boolean => group.figures.some((figure) => routable.has(figure.slug));
+    return [...found.filter(isOpen), ...found.filter((group) => !isOpen(group))];
+  }, [world, query, other, routable]);
 
   return (
     <DialogShell title={TITLES[slot]} wide testId="figure-picker">
@@ -71,6 +78,11 @@ export function FigurePickerDialog({ slot }: { slot: EndpointSlot }) {
         value={query}
         onChange={(event) => setQuery(event.target.value)}
       />
+      {routable && otherName && (
+        <p className="picker__note" data-testid="picker-note">
+          Gri figürlerle {otherName} arasında rota yok.
+        </p>
+      )}
       {groups.length === 0 && <p>Bu aramaya uyan figür yok.</p>}
       {groups.map((group) => (
         <section key={group.key}>
@@ -85,6 +97,8 @@ export function FigurePickerDialog({ slot }: { slot: EndpointSlot }) {
                   className="picker__figure"
                   data-testid={`pick-${figure.slug}`}
                   aria-current={figure.slug === current}
+                  disabled={routable !== null && !routable.has(figure.slug)}
+                  title={routable !== null && !routable.has(figure.slug) ? NO_ROUTE_HINT : undefined}
                   onClick={() => setEndpoint(slot, figure.slug)}
                 >
                   <Medallion figure={figure} />

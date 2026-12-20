@@ -149,7 +149,7 @@ export function MapStage() {
     if (framed.current?.view !== view || framed.current.subject !== subject) {
       framed.current = { view, subject };
       view.setInsets(currentInsets());
-      view.frame(framingPoints(sceneRef.current));
+      view.frame(framingPoints(sceneRef.current), sceneRef.current.focus);
     } else if (spotlight) {
       // The subject is already in the frame: while an event is told, the camera goes to where it happens.
       view.panTo([spotlight.place.lon, spotlight.place.lat]);

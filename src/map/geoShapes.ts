@@ -26,14 +26,15 @@ function tracePoints(context: CanvasRenderingContext2D, project: Projector, poin
   });
 }
 
-/** Starts a new path with every ring of the polygons, closed; the caller fills or strokes it. */
+/**
+ * Starts a new path with every ring of the polygons; the caller fills or strokes it. The rings of the map data end
+ * at the point they start from, so closePath is left out: in Chrome it takes longer with every ring already on the
+ * path, seconds for the thousands of islands on the map.
+ */
 export function tracePolygons(context: CanvasRenderingContext2D, project: Projector, polygons: Ring[][]): void {
   context.beginPath();
   for (const polygon of polygons) {
-    for (const ring of polygon) {
-      tracePoints(context, project, ring);
-      context.closePath();
-    }
+    for (const ring of polygon) tracePoints(context, project, ring);
   }
 }
 

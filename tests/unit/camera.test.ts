@@ -61,6 +61,30 @@ describe('the camera beside the card', () => {
     expect(onScreen.y).toBeCloseTo((INSETS.top + VIEW_HEIGHT - INSETS.bottom) / 2, 5);
   });
 
+  it('keeps the stop the figure is at in the free area when the journey is too wide to fit', () => {
+    // Like Stravinsky: from Los Angeles to Saint Petersburg, wider than the free area at the smallest scale.
+    const losAngeles = { x: 110, y: 1000 };
+    const newYork = { x: 840, y: 900 };
+    const petersburg = { x: 2540, y: 500 };
+    const stops = [petersburg, newYork, losAngeles];
+    for (const focus of stops) {
+      const camera = cameraWithView();
+      camera.flyTo(camera.framing(stops, INSETS, focus)!, FLIGHT_MS, performance.now());
+      land(camera);
+      expect(inFreeArea(camera, focus), JSON.stringify(focus)).toBe(true);
+    }
+  });
+
+  it('frames a journey that fits the same way, whichever stop the figure is at', () => {
+    const camera = cameraWithView();
+    const stops = [
+      { x: 1000, y: 800 },
+      { x: 1500, y: 1100 },
+    ];
+    const whole = camera.framing(stops, INSETS);
+    for (const focus of stops) expect(camera.framing(stops, INSETS, focus)).toEqual(whole);
+  });
+
   it('lets the edge of the world slide only under the card, never into the rest of the view', () => {
     const camera = cameraWithView();
     camera.jumpTo({ x: -5000, y: -5000, scale: 1 });

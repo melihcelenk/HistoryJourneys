@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { formatYear } from '../domain/calendar';
 import type { Action } from '../domain/types';
 import { Icon, type IconName } from './Icon';
@@ -38,6 +38,20 @@ export function ActionItem({ action }: ActionItemProps) {
   };
   const available = REVEAL_ORDER.filter((kind) => texts[kind]);
 
+  // An explanation may open below the edge of the card; it is brought into sight once it has its full height.
+  const openRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const note = openRef.current;
+    if (!open || !note) return undefined;
+    let cancelled = false;
+    void Promise.allSettled(note.getAnimations().map((animation) => animation.finished)).then(() => {
+      if (!cancelled) note.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [open]);
+
   return (
     <li className="action" data-testid={`action-${action.id}`}>
       <div className="action__head">
@@ -63,7 +77,7 @@ export function ActionItem({ action }: ActionItemProps) {
         </p>
       </div>
       {available.map((kind) => (
-        <div key={kind} className="reveal" data-open={open === kind} aria-hidden={open !== kind}>
+        <div key={kind} ref={open === kind ? openRef : undefined} className="reveal" data-open={open === kind} aria-hidden={open !== kind}>
           <div className="reveal__inner">
             <div className="reveal__body" data-tone={kind}>
               <span className="reveal__title">{REVEALS[kind].title}</span>

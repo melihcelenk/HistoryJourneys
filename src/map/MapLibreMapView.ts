@@ -1,17 +1,18 @@
 import {
   type ExpressionSpecification,
   type GeoJSONSource,
-  LngLatBounds,
   type LngLatLike,
   Map as MapLibreMap,
   Marker,
+  MercatorCoordinate,
   setWorkerUrl,
   type StyleSpecification,
 } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { alwaysCovered, boundsBeyondPanels } from './boundsBeyondPanels';
+import { alwaysCovered, boundsBeyondPanels, MAPLIBRE_TILE_SIZE } from './boundsBeyondPanels';
 import { applySpacing, spacedCities } from './cityLabels';
+import { framePoints } from './framing';
 import { MAP_HOME, MAP_REGION } from './mapRegion';
 import { CAMERA_DURATION_MS, FIGURE_MOVE_DURATION_MS } from './mapTimings';
 import {
@@ -26,6 +27,7 @@ import {
   updateStopElement,
 } from './markerElements';
 import { EMPTY_SCENE, type Insets, type LonLat, type MapScene, type MapView, type MapViewEvents } from './MapView';
+import { placeOpenStopCards, watchStopCards } from './stopCards';
 import { createLandTexture, createSeaTexture, toImageData } from './textures';
 
 // MapLibre runs its data processing in a worker that the bundler has to emit as a separate file.
@@ -35,7 +37,10 @@ const MIN_ZOOM = 3;
 const MAX_ZOOM = 8;
 /** The camera does not zoom in further than this when framing a journey. */
 const MAX_FRAME_ZOOM = 6.2;
-const FRAME_MARGIN_PX = 70;
+
+/** Screen pixels per world unit at a zoom; the unit is MapLibre's Mercator world, which is 1 wide. */
+const scaleOfZoom = (zoom: number): number => MAPLIBRE_TILE_SIZE * 2 ** zoom;
+const zoomOfScale = (scale: number): number => Math.log2(scale / MAPLIBRE_TILE_SIZE);
 
 const PATH_SOURCES = ['trails', 'journey-ahead', 'journey-reached'] as const;
 type PathSource = (typeof PATH_SOURCES)[number];
@@ -183,6 +188,7 @@ export class MapLibreMapView implements MapView {
   private readonly figures: MarkerSet<MapScene['figures'][number]>;
   private scene: MapScene = EMPTY_SCENE;
   private insets: Insets = { top: 0, right: 0, bottom: 0, left: 0 };
+  private readonly unwatchStopCards: () => void;
   private loaded = false;
   private failed = false;
   /** Rejects `ready`; used when the map is destroyed before it has loaded. */
@@ -241,7 +247,11 @@ export class MapLibreMapView implements MapView {
       });
     };
     this.map.on('move', reportViewport);
-    this.map.on('move', () => this.spaceCityLabels());
+    this.map.on('move', () => {
+      this.spaceCityLabels();
+      placeOpenStopCards(container, this.insets);
+    });
+    this.unwatchStopCards = watchStopCards(container, () => this.insets);
     // How far past the region the map may go depends on the zoom; it is set again once a zoom settles.
     this.map.on('zoomend', () => this.allowBeyondPanels(this.map.getZoom()));
 
@@ -287,25 +297,23 @@ export class MapLibreMapView implements MapView {
     this.map.setMaxBounds(boundsBeyondPanels(MAP_REGION, alwaysCovered(this.insets), zoom));
   }
 
-  frame(points: LonLat[]): void {
-    const [first, ...rest] = points;
-    if (!first) return;
-    const bounds = rest.reduce(
-      (box, point) => box.extend(point as LngLatLike),
-      new LngLatBounds(first as LngLatLike, first as LngLatLike),
-    );
-    const options = {
-      padding: {
-        top: this.insets.top + FRAME_MARGIN_PX,
-        right: this.insets.right + FRAME_MARGIN_PX,
-        bottom: this.insets.bottom + FRAME_MARGIN_PX,
-        left: this.insets.left + FRAME_MARGIN_PX,
-      },
-      maxZoom: MAX_FRAME_ZOOM,
-    };
-    const target = this.map.cameraForBounds(bounds, options);
-    this.allowBeyondPanels(Math.min(this.map.getZoom(), target?.zoom ?? this.map.getZoom()));
-    this.map.fitBounds(bounds, { ...options, duration: CAMERA_DURATION_MS });
+  frame(points: LonLat[], focus: LonLat | null): void {
+    const toWorld = (point: LonLat): MercatorCoordinate => MercatorCoordinate.fromLngLat(point);
+    const { clientWidth: width, clientHeight: height } = this.map.getContainer();
+    const northWest = toWorld([MAP_REGION.west, MAP_REGION.north]);
+    const southEast = toWorld([MAP_REGION.east, MAP_REGION.south]);
+    const target = framePoints(points.map(toWorld), focus && toWorld(focus), {
+      width,
+      height,
+      insets: this.insets,
+      // The map does not zoom out further than this: it keeps the view covered by the region.
+      minScale: Math.max(scaleOfZoom(MIN_ZOOM), width / (southEast.x - northWest.x), height / (southEast.y - northWest.y)),
+      maxScale: scaleOfZoom(MAX_FRAME_ZOOM),
+    });
+    if (!target) return;
+    const zoom = zoomOfScale(target.scale);
+    this.allowBeyondPanels(Math.min(this.map.getZoom(), zoom));
+    this.map.flyTo({ center: new MercatorCoordinate(target.x, target.y).toLngLat(), zoom, duration: CAMERA_DURATION_MS });
   }
 
   panTo(point: LonLat): void {
@@ -317,6 +325,7 @@ export class MapLibreMapView implements MapView {
   destroy(): void {
     // Nothing settles `ready` once the map is removed, so a map that never loaded says so itself.
     if (!this.loaded) this.abandon(new Error('The map was destroyed before it had loaded'));
+    this.unwatchStopCards();
     this.cities.clear();
     this.stops.clear();
     this.figures.clear();

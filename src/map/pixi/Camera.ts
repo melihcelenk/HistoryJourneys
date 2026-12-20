@@ -1,4 +1,5 @@
 import { alwaysCovered } from '../boundsBeyondPanels';
+import { framePoints } from '../framing';
 import type { Insets } from '../MapView';
 import type { WorldPoint } from './projection';
 
@@ -12,8 +13,7 @@ export interface CameraState {
 
 const MAX_SCALE = 3.2;
 /** The camera does not zoom in further than this when framing a journey. */
-const MAX_FRAME_SCALE = 1.5;
-const FRAME_MARGIN_PX = 70;
+const MAX_FRAME_SCALE = 2.6;
 
 /** Starts fast and settles gently; used for camera flights and gliding markers. */
 export function easeOutCubic(progress: number): number {
@@ -141,26 +141,14 @@ export class Camera {
     };
   }
 
-  /** The camera state that shows all points inside the part of the view not covered by panels. */
-  framing(points: WorldPoint[], insets: Insets): CameraState | null {
-    if (points.length === 0) return null;
-    const xs = points.map((point) => point.x);
-    const ys = points.map((point) => point.y);
-    const left = Math.min(...xs);
-    const top = Math.min(...ys);
-    const boxWidth = Math.max(...xs) - left;
-    const boxHeight = Math.max(...ys) - top;
-    const freeWidth = Math.max(this.viewWidth - insets.left - insets.right - 2 * FRAME_MARGIN_PX, 1);
-    const freeHeight = Math.max(this.viewHeight - insets.top - insets.bottom - 2 * FRAME_MARGIN_PX, 1);
-    const fit = Math.min(freeWidth / Math.max(boxWidth, 1), freeHeight / Math.max(boxHeight, 1));
-    const scale = Math.min(Math.max(fit, this.minScale), MAX_FRAME_SCALE);
-    // Centre of the free area, measured from the centre of the view.
-    const offsetX = (insets.left - insets.right) / 2;
-    const offsetY = (insets.top - insets.bottom) / 2;
-    return {
-      scale,
-      x: left + boxWidth / 2 - offsetX / scale,
-      y: top + boxHeight / 2 - offsetY / scale,
-    };
+  /** The camera state that shows all points beside the panels; when they do not fit, the focus stays in sight. */
+  framing(points: WorldPoint[], insets: Insets, focus: WorldPoint | null = null): CameraState | null {
+    return framePoints(points, focus, {
+      width: this.viewWidth,
+      height: this.viewHeight,
+      insets,
+      minScale: this.minScale,
+      maxScale: MAX_FRAME_SCALE,
+    });
   }
 }

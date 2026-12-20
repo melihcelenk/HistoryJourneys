@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { RegionProjection } from '../../src/map/pixi/projection';
 import { isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, shownStopCount, snap, startMainJourney, waitUntilStill } from './helpers';
 
 /** Longer than one rest of playback at normal speed: if time were still playing, the caption would have changed. */
@@ -137,6 +138,27 @@ test.describe('map and timeline', () => {
     await openApp(page);
     if (isDesktop(testInfo)) await expect(page.getByTestId('minimap')).toBeVisible();
     else await expect(page.getByTestId('minimap')).toBeHidden();
+  });
+
+  test('draws the minimap in the proportions of the map', async ({ page }, testInfo) => {
+    test.skip(!isDesktop(testInfo), 'the minimap is shown on wide screens only');
+    await openApp(page);
+    const box = (await page.getByTestId('minimap').boundingBox())!;
+    const map = new RegionProjection(1000);
+    expect(box.width / box.height).toBeCloseTo(map.width / map.height, 1);
+  });
+
+  test('keeps the stop groups clear of the minimap and the card', async ({ page }, testInfo) => {
+    test.skip(!isDesktop(testInfo), 'the minimap is shown on wide screens only');
+    await openApp(page, MAIN_JOURNEY_HASH);
+    for (const width of [1600, 1330, 1272, 1060]) {
+      await page.setViewportSize({ width, height: 700 });
+      const groups = (await page.locator('.journey-groups').boundingBox())!;
+      const minimap = (await page.locator('.minimap').boundingBox())!;
+      const panel = (await page.locator('.panel__scroll').boundingBox())!;
+      expect(groups.x + groups.width, `right edge at ${width}`).toBeLessThanOrEqual(minimap.x);
+      expect(groups.x, `left edge at ${width}`).toBeGreaterThanOrEqual(panel.x + panel.width);
+    }
   });
 });
 

@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { MAP_KINDS } from '../../src/app/urlState';
-import { isDesktop, JOURNEY_STOP, openApp, snap, waitUntilStill } from './helpers';
+import { CURRENT_JOURNEY_PIN, isDesktop, JOURNEY_STOP, openApp, showMap, snap, waitUntilStill } from './helpers';
 
 /**
  * A rule every map renderer keeps, checked on each of them: the camera never leaves a place it shows under the card.
@@ -24,6 +24,63 @@ test.describe('the map beside the card', () => {
       }
       await snap(page, testInfo, `seneca-beside-card-${kind}`);
     });
+  }
+});
+
+/** The card of a stop opens around its pin, which may stand right beside a panel (reported 2026-12-20). */
+test.describe('the card of a stop', () => {
+  for (const kind of MAP_KINDS) {
+    test(`${kind}: opens clear of the panel on the left and the bar at the top`, async ({ page }, testInfo) => {
+      test.skip(!isDesktop(testInfo), 'hovering needs a mouse');
+      // Seneca's first stop is at the left of the free area; Stravinsky's at the northern edge of the map.
+      for (const slug of ['seneca', 'stravinski']) {
+        await openApp(page, `#/yol/${slug}?map=${kind}`);
+        const pin = page.locator(CURRENT_JOURNEY_PIN);
+        await waitUntilStill(pin);
+        await pin.hover();
+        const card = page.locator('.map-stop:hover .map-stop__card');
+        await expect(card).toBeVisible();
+        const box = (await card.boundingBox())!;
+        const panel = (await page.locator('.panel').boundingBox())!;
+        const bar = (await page.locator('.topbar').boundingBox())!;
+        expect(box.x, slug).toBeGreaterThanOrEqual(panel.x + panel.width);
+        expect(box.y, slug).toBeGreaterThanOrEqual(bar.y + bar.height);
+        await snap(page, testInfo, `stop-card-${slug}-${kind}`);
+      }
+    });
+  }
+});
+
+/** Figures whose journeys span the Atlantic: too wide to fit beside the card even when the map is zoomed out. */
+const WIDE_JOURNEYS = ['stravinski', 'prokofyev', 'caykovski'];
+
+/** A journey that does not fit still shows where the figure is (reported 2026-12-20: the map opened on another continent). */
+test.describe('a journey wider than the map', () => {
+  for (const kind of MAP_KINDS) {
+    for (const slug of WIDE_JOURNEYS) {
+      test(`${kind}: ${slug} stands in the visible part of the map`, async ({ page }, testInfo) => {
+        await openApp(page, `#/yol/${slug}?map=${kind}`);
+        await expect(page.getByTestId('map-stage')).toHaveAttribute('data-map-kind', kind);
+        await showMap(page);
+        const pin = page.locator(CURRENT_JOURNEY_PIN);
+        await expect(pin).toHaveCount(1);
+        await waitUntilStill(pin);
+        const box = (await pin.boundingBox())!;
+        const stage = (await page.getByTestId('map-stage').boundingBox())!;
+        const card = isDesktop(testInfo) ? await page.locator('.panel').boundingBox() : null;
+        expect(box.x).toBeGreaterThanOrEqual(card ? card.x + card.width : stage.x);
+        expect(box.x + box.width).toBeLessThanOrEqual(stage.x + stage.width);
+        expect(box.y).toBeGreaterThanOrEqual(stage.y);
+        expect(box.y + box.height).toBeLessThanOrEqual(stage.y + stage.height);
+        if (isDesktop(testInfo)) {
+          // The mini map must not cover the figure either.
+          const figure = (await page.locator(`.map-figure[data-slug="${slug}"]`).boundingBox())!;
+          const miniMap = (await page.locator('.minimap').boundingBox())!;
+          expect(figure.x + figure.width <= miniMap.x || figure.y >= miniMap.y + miniMap.height).toBe(true);
+        }
+        await snap(page, testInfo, `wide-${slug}-${kind}`);
+      });
+    }
   }
 });
 

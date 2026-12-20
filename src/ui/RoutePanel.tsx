@@ -9,17 +9,18 @@ import { FigureCard } from './FigureCard';
 import { Icon } from './Icon';
 import { Medallion } from './Medallion';
 import { RouteKindChooser } from './RouteKindChooser';
+import { NO_ROUTE_HINT, useRoutableFigures } from './useRoutableFigures';
 
 function findFigure(world: World, slug: string | null | undefined): FigureSummary | undefined {
   return world.figures.find((figure) => figure.slug === slug);
 }
 
-/** One end of the journey on the start screen; shows the chosen figure or asks for one. */
-function EndpointSlotButton({ slot, world }: { slot: EndpointSlot; world: World }) {
+/** One end of the journey on the start screen; shows the chosen figure or asks for one. The one to choose next stands out. */
+function EndpointSlotButton({ slot, world, next }: { slot: EndpointSlot; world: World; next: boolean }) {
   const figure = useAppStore((state) => findFigure(world, state[slot]));
   const openDialog = useAppStore((state) => state.openDialog);
   return (
-    <button type="button" className="slot" data-testid={`slot-${slot}`} onClick={() => openDialog({ kind: 'picker', slot })}>
+    <button type="button" className="slot" data-testid={`slot-${slot}`} data-next={next} onClick={() => openDialog({ kind: 'picker', slot })}>
       <Medallion figure={figure} />
       <span className="slot__label">{SLOT_LABELS[slot]}</span>
       <span className="slot__name">{figure?.nameTr ?? EMPTY_SLOT_LABEL}</span>
@@ -52,33 +53,45 @@ function LoadedCard({ slug, footer, onClose }: { slug: string; footer?: ReactNod
 /** Start screen: choose two figures or take a suggested journey. */
 function Welcome({ world }: { world: World }) {
   const startJourney = useAppStore((state) => state.startJourney);
+  const openFigure = useAppStore((state) => state.openFigure);
+  const start = useAppStore((state) => findFigure(world, state.from));
+  const destination = useAppStore((state) => findFigure(world, state.to));
   const suggestions = SUGGESTED_JOURNEYS.flatMap((journey) => {
-    const start = findFigure(world, journey.from);
-    const end = findFigure(world, journey.to);
-    return start && end ? [{ journey, start, end }] : [];
+    const first = findFigure(world, journey.from);
+    const last = findFigure(world, journey.to);
+    return first && last ? [{ journey, first, last }] : [];
   });
 
   return (
     <section className="welcome parchment parchment--framed" data-testid="welcome">
       <h2 className="display welcome__title">Yolculuğunu seç</h2>
       <p className="welcome__lead">
-        İki figür seç; aralarındaki insanlar, olaylar ve fikirler üzerinden bir rota çizelim.
+        {start
+          ? 'Şimdi varış figürünü seç; aradaki rotayı çizelim.'
+          : 'İki figür seç; aralarındaki insanlar, olaylar ve fikirler üzerinden bir rota çizelim.'}
       </p>
       <div className="welcome__slots">
-        <EndpointSlotButton slot="from" world={world} />
+        <EndpointSlotButton slot="from" world={world} next={!start && destination !== undefined} />
         <Icon name="forward" className="welcome__arrow" />
-        <EndpointSlotButton slot="to" world={world} />
+        <EndpointSlotButton slot="to" world={world} next={start !== undefined} />
       </div>
+      {start && (
+        <p className="welcome__read">
+          <button type="button" className="ink-btn" data-testid="read-start" onClick={() => openFigure(start.slug)}>
+            {start.nameTr} kartını oku
+          </button>
+        </p>
+      )}
       <h3 className="display card__section-title">Rota türü</h3>
       <RouteKindChooser />
       <hr className="rule" />
       <h3 className="display card__section-title">Hazır yolculuklar</h3>
       <ul className="suggestions">
-        {suggestions.map(({ journey, start, end }) => (
+        {suggestions.map(({ journey, first, last }) => (
           <li key={`${journey.from}-${journey.to}`}>
             <button type="button" className="suggestion" onClick={() => startJourney(journey.from, journey.to)}>
               <span className="suggestion__names">
-                {start.nameTr} → {end.nameTr}
+                {first.nameTr} → {last.nameTr}
                 <span className="suggestion__hint">{journey.hint}</span>
               </span>
               <Icon name="compass" />
@@ -206,6 +219,7 @@ function RouteChain({ route, world }: { route: Route; world: World }) {
 function Detour({ slug, hasRoute }: { slug: string; hasRoute: boolean }) {
   const closeDetour = useAppStore((state) => state.closeDetour);
   const setEndpoint = useAppStore((state) => state.setEndpoint);
+  const canGo = useRoutableFigures('to')?.has(slug) ?? true;
   const topRef = useRef<HTMLDivElement>(null);
   // The panel keeps the scroll position of the route; a detour starts at its own top.
   useEffect(() => {
@@ -225,7 +239,7 @@ function Detour({ slug, hasRoute }: { slug: string; hasRoute: boolean }) {
         footer={
           <nav className="card__nav">
             <span />
-            <button type="button" className="ink-btn" onClick={() => setEndpoint('to', slug)}>
+            <button type="button" className="ink-btn" disabled={!canGo} title={canGo ? undefined : NO_ROUTE_HINT} onClick={() => setEndpoint('to', slug)}>
               <Icon name="compass" />
               Yolculuğu buraya çevir
             </button>
@@ -236,11 +250,16 @@ function Detour({ slug, hasRoute }: { slug: string; hasRoute: boolean }) {
   );
 }
 
+/** Only a link can lead here: where figures are chosen, the ones without a route cannot be picked. */
 function NoRoute() {
+  const openDialog = useAppStore((state) => state.openDialog);
   return (
     <section className="notice parchment parchment--framed" data-testid="no-route">
       <h2 className="display notice__title">Rota bulunamadı</h2>
-      <p>Bu iki figür arasında anlamlı bir rota bulunamadı. Başka bir figür seçmeyi dene.</p>
+      <p>Bu iki figür arasında anlamlı bir rota bulunamadı.</p>
+      <button type="button" className="ink-btn" onClick={() => openDialog({ kind: 'picker', slot: 'to' })}>
+        Başka bir varış seç
+      </button>
     </section>
   );
 }
@@ -265,7 +284,7 @@ function StartingPoint({ slug }: { slug: string }) {
 function selectView(state: AppState): 'welcome' | 'start' | 'none' | 'detour' | 'route' {
   if (!state.from) return 'welcome';
   if (state.detour.length > 0) return 'detour';
-  if (!state.to) return 'start';
+  if (!state.to) return state.choosing ? 'welcome' : 'start';
   return currentRoute(state) ? 'route' : 'none';
 }
 

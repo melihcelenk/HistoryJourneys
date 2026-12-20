@@ -301,6 +301,20 @@
   color: var(--gold-bright);
 }
 
+/* On a narrower screen the strip would reach under the mini map: it is centred between the card and the mini map. */
+@media (min-width: 900px) and (max-width: 1340px) {
+  .journey-groups {
+    left: calc(var(--panel-width) + (100% - var(--panel-width) - 246px) / 2);
+  }
+}
+
+/* Narrower still, the buttons alone fit between the two. */
+@media (min-width: 900px) and (max-width: 1100px) {
+  .journey-groups__label {
+    display: none;
+  }
+}
+
 .journey-groups__btn {
   min-width: 58px;
   min-height: 30px;
@@ -464,8 +478,8 @@
 
 .minimap canvas {
   display: block;
-  width: 190px;
-  height: 118px;
+  width: 220px;
+  height: auto;
   cursor: pointer;
 }
 
@@ -623,6 +637,8 @@
   /* Room at the bottom so that the last lines of a card can be scrolled above the switch to the map. */
   .panel__scroll {
     padding: 10px 10px 84px;
+    /* What is scrolled into sight stops above the switch too, not behind it. */
+    scroll-padding-bottom: 60px;
   }
 
   .route-header {

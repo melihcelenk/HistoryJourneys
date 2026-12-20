@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { fetchCoordinates, type Ring, tracePolygons } from '../map/geoShapes';
-import { MAP_REGION } from '../map/mapRegion';
 import type { LonLat, Viewport } from '../map/MapView';
+import { RegionProjection } from '../map/pixi/projection';
 
-const WIDTH = 190;
-const HEIGHT = 118;
+const WIDTH = 220;
+/** The height follows from the region, so that the lands keep the shape they have on the map. */
+const projection = new RegionProjection(WIDTH);
+const HEIGHT = projection.height;
 const LAND_URL = 'geo/land-mini.json';
 
 /** Colors and line widths of the minimap, in one place. */
@@ -24,38 +26,18 @@ const STYLE = {
 
 type Rings = Ring[][];
 
-function project([lon, lat]: LonLat | number[]): [number, number] {
-  const x = (((lon ?? 0) - MAP_REGION.west) / (MAP_REGION.east - MAP_REGION.west)) * WIDTH;
-  const y = ((MAP_REGION.north - (lat ?? 0)) / (MAP_REGION.north - MAP_REGION.south)) * HEIGHT;
-  return [x, y];
-}
-
-function unproject(x: number, y: number): LonLat {
-  return [
-    MAP_REGION.west + (x / WIDTH) * (MAP_REGION.east - MAP_REGION.west),
-    MAP_REGION.north - (y / HEIGHT) * (MAP_REGION.north - MAP_REGION.south),
-  ];
-}
-
 function drawLand(context: CanvasRenderingContext2D, land: Rings): void {
   context.fillStyle = STYLE.land;
   context.strokeStyle = STYLE.coast;
   context.lineWidth = STYLE.coastWidth;
-  tracePolygons(
-    context,
-    (point) => {
-      const [x, y] = project(point);
-      return { x, y };
-    },
-    land,
-  );
+  tracePolygons(context, (point) => projection.project(point), land);
   context.fill('evenodd');
   context.stroke();
 }
 
 function drawViewport(context: CanvasRenderingContext2D, viewport: Viewport): void {
-  const [left, top] = project([viewport.west, viewport.north]);
-  const [right, bottom] = project([viewport.east, viewport.south]);
+  const { x: left, y: top } = projection.project([viewport.west, viewport.north]);
+  const { x: right, y: bottom } = projection.project([viewport.east, viewport.south]);
   context.fillStyle = STYLE.viewportFill;
   context.strokeStyle = STYLE.viewportStroke;
   context.lineWidth = STYLE.viewportWidth;
@@ -68,7 +50,7 @@ function drawPoints(context: CanvasRenderingContext2D, points: LonLat[]): void {
   context.strokeStyle = STYLE.pointRim;
   context.lineWidth = STYLE.pointRimWidth;
   for (const point of points) {
-    const [x, y] = project(point);
+    const { x, y } = projection.project(point);
     context.beginPath();
     context.arc(x, y, STYLE.pointRadius, 0, Math.PI * 2);
     context.fill();
@@ -127,7 +109,7 @@ export function MiniMap({ viewport, points, onJump }: MiniMapProps) {
           // The canvas may be shown at another size than it is drawn; scale the click back.
           const x = ((event.clientX - box.left) * WIDTH) / box.width;
           const y = ((event.clientY - box.top) * HEIGHT) / box.height;
-          onJump(unproject(x, y));
+          onJump(projection.unproject({ x, y }));
         }}
       />
     </div>

@@ -228,6 +228,7 @@ export function buildScene(input: SceneInput): MapScene {
     // The path ahead starts at the last reached stop so that the two lines join.
     journeyAhead: journeyPath.slice(Math.max(reachedCount - 1, 0)),
     focusPoints: focusPointsOf(activeCard, journeyStops, figures),
+    focus: figures.find((figure) => figure.focused)?.position ?? null,
   };
 }
 

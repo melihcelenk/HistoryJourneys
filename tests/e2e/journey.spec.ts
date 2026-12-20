@@ -36,10 +36,12 @@ test.describe('choosing two figures', () => {
     await expect(page.getByTestId('figure-picker')).toBeVisible();
     await snap(page, testInfo, '02-picker');
     await page.getByTestId('pick-ataturk').click();
-    await expect(page.getByTestId('starting-point')).toBeVisible();
-    await expect(page.getByTestId('card-ataturk')).toBeVisible();
+    // The reader stays where the journey is chosen until both ends are (reported 2026-12-20).
+    await expect(page.getByTestId('welcome')).toBeVisible();
+    await expect(page.getByTestId('slot-from')).toContainText('Atatürk');
+    await expect(page.getByTestId('card-ataturk')).toHaveCount(0);
 
-    await page.getByTestId('endpoint-to').click();
+    await page.getByTestId('slot-to').click();
     await page.getByPlaceholder('Figür ara…').fill('fatih');
     await page.getByTestId('pick-mehmed-ii').click();
 
@@ -47,6 +49,37 @@ test.describe('choosing two figures', () => {
     await expect(page.getByTestId('card-ataturk')).toBeVisible();
     await expect(page.getByTestId('strip-mehmed-ii')).toBeVisible();
     await expect(page).toHaveURL(/#\/yol\/ataturk\/mehmed-ii/);
+  });
+
+  test('opens the card of the chosen start for a reader who wants only that', async ({ page }) => {
+    await openApp(page);
+    await page.getByTestId('slot-from').click();
+    await page.getByTestId('pick-ataturk').click();
+    await page.getByTestId('read-start').click();
+    await expect(page.getByTestId('starting-point')).toBeVisible();
+    await expect(page.getByTestId('card-ataturk')).toBeVisible();
+  });
+
+  test('offers only destinations a route leads to; the others are grey (reported 2026-12-20)', async ({ page }, testInfo) => {
+    await openApp(page, '#/yol/bach');
+    await page.getByTestId('endpoint-to').click();
+    await expect(page.getByTestId('pick-mozart')).toBeEnabled();
+    const unreachable = page.locator('.picker__figure:disabled');
+    expect(await unreachable.count()).toBeGreaterThan(0);
+    // The lines with somewhere to go come first; nobody has to look for them among the grey ones.
+    const open = await page.locator('.picker__grid').evaluateAll((lines) => lines.map((line) => line.querySelector('button:enabled') !== null));
+    expect(open).toEqual([...open].sort((a, b) => Number(b) - Number(a)));
+    expect(open[0]).toBe(true);
+    await expect(page.getByTestId('picker-note')).toContainText('Johann Sebastian Bach');
+    await snap(page, testInfo, 'picker-unreachable');
+    await page.getByTestId('pick-mozart').click();
+    await expect(page.getByTestId('route-chain')).toBeVisible();
+  });
+
+  test('shows the arrow, not the text cursor, over text that cannot be edited (reported 2026-12-20)', async ({ page }) => {
+    await openApp(page, '#/yol/bach');
+    const cursor = await page.locator('.card__summary').first().evaluate((element) => getComputedStyle(element).cursor);
+    expect(cursor).toBe('default');
   });
 
   test('names the relation between consecutive cards', async ({ page }) => {

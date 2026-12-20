@@ -46,6 +46,7 @@
 | 18 | Besteciler: dönemlerine göre 22 besteci | 🟢 Tamamlandı | 100% | `PHASE18.md` |
 | 19 | İslam düşünürleri, Rönesans ve Bilim Devrimi | 🟢 Tamamlandı | 100% | `PHASE19.md` |
 | 20 | Ressamlar: Botticelli'den Kahlo'ya 13 ressam | 🟢 Tamamlandı | 100% | `PHASE20.md` |
+| 21 | Yedinci geri bildirim: geniş yolculuklar, batı kıyısı ve yolculuk seçimi | 🟢 Tamamlandı | 100% | `PHASE21.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -329,3 +330,10 @@ Pisagor, Fatih ve İbrahim Müteferrika'ya bağlanırlar.
 
 Botticelli, Leonardo, Michelangelo, Rembrandt, Monet, Van Gogh, Munch, Osman Hamdi Bey, Abdülmecid Efendi, Picasso,
 Magritte, Dalí ve Kahlo beş yeni hatta eklenir.
+
+### 🟢 Faz 21 — Yedinci geri bildirim: geniş yolculuklar, batı kıyısı ve yolculuk seçimi
+
+**Durum:** 🟢 Tamamlandı · **Tamamlanma:** 100% · **Ayrıntı:** [`PHASE21.md`](PHASE21.md)
+
+Amerika'ya uzanan yolculuklarda figür her zaman görünür; Kuzey Amerika'nın batısı tamamdır. Başlangıç ve varış aynı
+ekranda seçilir, rotası olmayan figürler gridir.

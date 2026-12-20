@@ -17,6 +17,11 @@ const TOP = mercatorY(MAP_REGION.north);
 const BOTTOM = mercatorY(MAP_REGION.south);
 const LONGITUDE_SPAN = MAP_REGION.east - MAP_REGION.west;
 
+/** Detail of the painted map. The camera's zoom limits and the line widths of the terrain are tuned for it. */
+const PIXELS_PER_DEGREE = 27;
+/** Width of the painted map in pixels: it grows with the region, so that every part of it keeps its detail. */
+export const PAINTED_MAP_WIDTH = Math.round(LONGITUDE_SPAN * PIXELS_PER_DEGREE);
+
 /**
  * Mercator projection of the game region onto a rectangle of the given width.
  * The relief image (scripts/build-relief.py) uses the same projection, so it

@@ -267,7 +267,14 @@ button.graph__figure:focus-visible {
     transform 160ms var(--ease-out);
 }
 
-.picker__figure:hover {
+.picker__note {
+  margin: 0 0 4px;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+.picker__figure:hover:enabled {
   background: rgba(255, 250, 228, 0.95);
   transform: translateY(-2px);
 }
@@ -275,6 +282,13 @@ button.graph__figure:focus-visible {
 .picker__figure[aria-current='true'] {
   border-color: var(--wax);
   box-shadow: inset 0 0 0 1px var(--wax);
+}
+
+/* No route leads to this figure from the other end of the journey. */
+.picker__figure:disabled {
+  filter: grayscale(1);
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 
 .picker__figure .medallion {

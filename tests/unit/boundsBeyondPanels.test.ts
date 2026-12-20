@@ -16,6 +16,15 @@ function pixelY(lat: number, zoom: number): number {
   return ((1 - Math.log(Math.tan(rad) + 1 / Math.cos(rad)) / Math.PI) / 2) * MAPLIBRE_TILE_SIZE * 2 ** zoom;
 }
 
+describe('a region near the date line', () => {
+  it('never reaches past the end of the world, where the map has nothing to draw (reported 2026-12-20)', () => {
+    const [[west]] = boundsBeyondPanels({ west: -168.5, south: 3, east: 125, north: 67 }, { top: 0, right: 0, bottom: 0, left: 470 }, 3);
+    expect(west).toBeCloseTo(-180, 3);
+    // MapLibre takes exactly -180 for the other end of the world (+180) and throws the camera to the far west.
+    expect(west).toBeGreaterThan(-180);
+  });
+});
+
 describe('the plain map may move its edge under the panels', () => {
   it.each([3, 4.5, 6])('reaches past each edge by exactly the panel covering that side, at zoom %s', (zoom) => {
     const [[west, south], [east, north]] = boundsBeyondPanels(REGION, INSETS, zoom);

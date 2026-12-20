@@ -19,6 +19,12 @@ export function alwaysCovered(insets: Insets): Insets {
   return { top: 0, right: 0, bottom: 0, left: insets.left };
 }
 
+/**
+ * The western end of the world; past it the plain map draws nothing, not even the sea. It stays just inside -180:
+ * MapLibre wraps a bound of exactly -180 to +180 and would then move the camera to the far west.
+ */
+const WORLD_WEST = -180 + 1e-6;
+
 /** [[west, south], [east, north]] in degrees, as MapLibre's maxBounds takes them. */
 export type LonLatBounds = [[number, number], [number, number]];
 
@@ -39,7 +45,7 @@ export function boundsBeyondPanels(region: Region, insets: Insets, zoom: number)
   const worldPixels = MAPLIBRE_TILE_SIZE * 2 ** zoom;
   return [
     [
-      fromMercatorX(toMercatorX(region.west) - insets.left / worldPixels),
+      Math.max(fromMercatorX(toMercatorX(region.west) - insets.left / worldPixels), WORLD_WEST),
       fromMercatorY(toMercatorY(region.south) + insets.bottom / worldPixels),
     ],
     [
