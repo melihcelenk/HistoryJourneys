@@ -1,6 +1,7 @@
 import { Application, Container, Graphics, Sprite, Texture, TilingSprite } from 'pixi.js';
 import { alwaysCovered } from './boundsBeyondPanels';
 import { applySpacing, spacedCities } from './cityLabels';
+import { curvedTrail, type JourneyLeg, journeyLegs } from './journeyCurves';
 import { MAP_HOME } from './mapRegion';
 import { CAMERA_DURATION_MS, FIGURE_MOVE_DURATION_MS } from './mapTimings';
 import {
@@ -23,6 +24,7 @@ import {
   type MapViewEvents,
 } from './MapView';
 import { placeOpenStopCards, watchStopCards } from './stopCards';
+import { applyStopSpacing } from './stopSpacing';
 import { Camera, easeOutCubic } from './pixi/Camera';
 import { PAINTED_MAP_WIDTH, RegionProjection, type WorldPoint } from './pixi/projection';
 import { createCloudShadowTexture, loadTerrainData, paintTerrain, type TerrainData } from './pixi/terrainPainter';
@@ -62,25 +64,45 @@ interface Pin {
   movedAt: number;
 }
 
-function drawSegment(graphics: Graphics, a: WorldPoint, b: WorldPoint, style: PathStyle): void {
-  if (!style.dash) {
-    graphics.moveTo(a.x, a.y).lineTo(b.x, b.y);
-    return;
-  }
-  const [dash, gap] = style.dash;
+/** Draws the dashes that fall on one piece of a line. `travelled` is the length of the line before it; returns the length after it. */
+function dashPiece(graphics: Graphics, a: WorldPoint, b: WorldPoint, [dash, gap]: [number, number], travelled: number): number {
   const length = Math.hypot(b.x - a.x, b.y - a.y);
-  const stepX = (b.x - a.x) / length;
-  const stepY = (b.y - a.y) / length;
-  for (let offset = 0; offset < length; offset += dash + gap) {
-    const end = Math.min(offset + dash, length);
-    graphics.moveTo(a.x + stepX * offset, a.y + stepY * offset).lineTo(a.x + stepX * end, a.y + stepY * end);
+  if (length === 0) return travelled;
+  const at = (offset: number): [number, number] => [a.x + ((b.x - a.x) * offset) / length, a.y + ((b.y - a.y) * offset) / length];
+  // A dash begun on the piece before goes on over the corner.
+  for (let start = -(travelled % (dash + gap)); start < length; start += dash + gap) {
+    const end = Math.min(start + dash, length);
+    if (end > 0) graphics.moveTo(...at(Math.max(start, 0))).lineTo(...at(end));
   }
+  return travelled + length;
 }
 
 function drawPath(graphics: Graphics, points: WorldPoint[], style: PathStyle): void {
-  if (points.length < 2) return;
-  points.slice(1).forEach((point, index) => drawSegment(graphics, points[index] as WorldPoint, point, style));
+  const [first, ...rest] = points;
+  if (!first || rest.length === 0) return;
+  let travelled = 0;
+  let previous = first;
+  graphics.moveTo(first.x, first.y);
+  for (const point of rest) {
+    if (style.dash) travelled = dashPiece(graphics, previous, point, style.dash, travelled);
+    else graphics.lineTo(point.x, point.y);
+    previous = point;
+  }
   graphics.stroke({ width: style.width, color: style.color, alpha: style.alpha, cap: 'round', join: 'round' });
+}
+
+/** Half the length of an arrow in pixels. */
+const ARROW_SIZE_PX = 6;
+const AHEAD_ARROW_ALPHA = 0.6;
+
+/** The arrow in the middle of a leg, in the shape of createArrow (textures.ts). */
+function drawArrow(graphics: Graphics, { x, y }: WorldPoint, angle: number, alpha: number): void {
+  const turn = (angle * Math.PI) / 180;
+  const corner = (along: number, across: number): number[] => [
+    x + (along * Math.cos(turn) - across * Math.sin(turn)) * ARROW_SIZE_PX,
+    y + (along * Math.sin(turn) + across * Math.cos(turn)) * ARROW_SIZE_PX,
+  ];
+  graphics.poly([...corner(1, 0), ...corner(-1, -0.85), ...corner(-0.5, 0), ...corner(-1, 0.85)]).fill({ color: REACHED_STYLE.color, alpha });
 }
 
 /**
@@ -103,6 +125,9 @@ export class PixiMapView implements MapView {
   private terrain: Container | null = null;
   private clouds: TilingSprite | null = null;
   private scene: MapScene = EMPTY_SCENE;
+  /** The lines of the scene as curves, worked out once for each scene and not in every frame. */
+  private legs: JourneyLeg[] = [];
+  private trails: LonLat[][] = [];
   private insets: Insets = { top: 0, right: 0, bottom: 0, left: 0 };
   private dirty = true;
   private destroyed = false;
@@ -173,6 +198,8 @@ export class PixiMapView implements MapView {
 
   setScene(scene: MapScene): void {
     this.scene = scene;
+    this.legs = journeyLegs(scene.journeyReached, scene.journeyAhead);
+    this.trails = scene.trails.map(curvedTrail);
     this.syncPins();
     this.dirty = true;
   }
@@ -245,11 +272,16 @@ export class PixiMapView implements MapView {
     const toScreen = (points: LonLat[]): WorldPoint[] =>
       points.map((point) => this.camera.toScreen(this.projection.project(point)));
     this.paths.clear();
-    for (const trail of this.scene.trails) drawPath(this.paths, toScreen(trail), TRAIL_STYLE);
-    drawPath(this.paths, toScreen(this.scene.journeyAhead), AHEAD_STYLE);
-    const reached = toScreen(this.scene.journeyReached);
-    drawPath(this.paths, reached, REACHED_GLOW_STYLE);
-    drawPath(this.paths, reached, REACHED_STYLE);
+    for (const trail of this.trails) drawPath(this.paths, toScreen(trail), TRAIL_STYLE);
+    const drawLegs = (reached: boolean, style: PathStyle): void => {
+      for (const leg of this.legs) if (leg.reached === reached) drawPath(this.paths, toScreen(leg.points), style);
+    };
+    drawLegs(false, AHEAD_STYLE);
+    drawLegs(true, REACHED_GLOW_STYLE);
+    drawLegs(true, REACHED_STYLE);
+    for (const { arrow, reached } of this.legs) {
+      if (arrow) drawArrow(this.paths, this.camera.toScreen(this.projection.project(arrow.position)), arrow.angle, reached ? 1 : AHEAD_ARROW_ALPHA);
+    }
   }
 
   private reportViewport(width: number, height: number): void {
@@ -338,19 +370,26 @@ export class PixiMapView implements MapView {
       const { x, y } = this.camera.toScreen(pin.position);
       pin.anchor.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
     }
-    this.spaceCityLabels();
+    this.spaceMarkers();
     placeOpenStopCards(this.container, this.insets);
   }
 
-  /** Leaves out the city labels that would crowd a more important one at this zoom (shared rule, cityLabels.ts). */
-  private spaceCityLabels(): void {
+  /** Makes room between the stops and leaves out the city labels in their way (shared rules, stopSpacing.ts and cityLabels.ts). */
+  private spaceMarkers(): void {
+    const covered = applyStopSpacing(
+      this.scene.stops.flatMap((stop) => {
+        const pin = this.pins.get(`stop:${stop.id}`);
+        const marker = pin && markerOf(pin.anchor);
+        return marker ? [{ stop, marker, screen: this.camera.toScreen(pin.position) }] : [];
+      }),
+    );
     const placed = this.scene.cities.flatMap((city) => {
       const pin = this.pins.get(`${CITY_KEY_PREFIX}${city.id}`);
       return pin ? [{ id: city.id, rank: city.rank, screen: this.camera.toScreen(pin.position), anchor: pin.anchor }] : [];
     });
     applySpacing(
       placed.map((city) => [city.id, city.anchor] as [string, HTMLElement]),
-      spacedCities(placed, alwaysCovered(this.insets).left),
+      spacedCities(placed, alwaysCovered(this.insets).left, covered),
     );
   }
 

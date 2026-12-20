@@ -114,13 +114,34 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  /* The pin sits on the place; the label hangs below it, clear of the figure banners above. */
-  transform: translateY(calc(100% - 13px));
+  /*
+   * The pin sits on the place; the label hangs below it, clear of the figure banners above. --shift-x and --shift-y
+   * put it beside a pin it would cover (src/map/stopSpacing.ts).
+   */
+  transform: translate(var(--shift-x, 0), calc(100% - 13px + var(--shift-y, 0px)));
   transition: opacity 300ms;
+}
+
+/* The box of a stop is as wide as its label, even a hidden one: only what is seen takes the pointer, not the box. */
+.map-anchor > .map-stop {
+  pointer-events: none;
+}
+
+/* On the painted map only the buttons take the pointer (.map-overlay above), so that the map can be dragged by a label. */
+.maplibregl-marker .map-stop__pins,
+.maplibregl-marker .map-stop__label {
+  pointer-events: auto;
+}
+
+/* The numbers of the visits to one place, side by side. */
+.map-stop__pins {
+  display: flex;
+  gap: 1px;
 }
 
 .map-stop__pin {
   display: grid;
+  flex: none;
   place-items: center;
   width: 26px;
   height: 26px;
@@ -199,6 +220,12 @@ button.map-stop__pin:focus-visible {
   font-size: 0.95rem;
 }
 
+.map-stop__card-text + .map-stop__card-title {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(122, 84, 30, 0.35);
+}
+
 .map-stop__label {
   display: grid;
   justify-items: center;
@@ -213,6 +240,11 @@ button.map-stop__pin:focus-visible {
   border-radius: 2px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
   white-space: nowrap;
+}
+
+/* No room for this label at the current zoom; the card of the stop still tells its name. */
+.map-stop[data-label='hidden'] .map-stop__label {
+  visibility: hidden;
 }
 
 .map-stop__name {
@@ -234,17 +266,17 @@ button.map-stop__pin:focus-visible {
 }
 
 /* A stop that is not reached yet is faint; its card is not, so that it can be read. */
-.map-stop[data-reached='false'] .map-stop__pin,
+.map-stop__pin[data-reached='false'],
 .map-stop[data-reached='false'] .map-stop__label {
   opacity: 0.6;
 }
 
-.map-stop[data-reached='false']:hover .map-stop__pin,
-.map-stop[data-reached='false']:focus-within .map-stop__pin {
+.map-stop:hover .map-stop__pin,
+.map-stop:focus-within .map-stop__pin {
   opacity: 1;
 }
 
-.map-stop[data-reached='false'] .map-stop__pin {
+.map-stop__pin[data-reached='false'] {
   background: radial-gradient(circle at 36% 30%, #8a8172, #5c5446 55%, #3a342a);
 }
 
@@ -261,12 +293,7 @@ button.map-stop__pin:focus-visible {
   border-color: var(--stone-900);
 }
 
-/* A stop right next to the current one would sit on top of it; it stays hidden until the figure gets there. */
-.map-stop[data-crowded='true'] {
-  visibility: hidden;
-}
-
-.map-stop[data-current='true'] .map-stop__pin {
+.map-stop__pin[data-current='true'] {
   box-shadow:
     0 0 0 4px rgba(240, 213, 134, 0.75),
     0 0 14px 6px rgba(240, 213, 134, 0.55);

@@ -4,7 +4,8 @@ import { lifespan, rolesLine } from '../ui/figureLabels';
 import { scenePageOf } from '../ui/scenes';
 import { currentStopIndex, groupIndexOf, type JourneyGroup, journeyGroups, shownGroup, spotName } from '../domain/journey';
 import type { FigureCard, JourneyStop, VisitedPlace } from '../domain/types';
-import type { CityMarker, FigureMarker, LonLat, MapScene, StopMarker } from './MapView';
+import type { CityMarker, FigureMarker, LonLat, MapScene, StopMarker, StopVisit } from './MapView';
+import { isSamePlace } from './samePlace';
 
 export interface SceneInput {
   places: VisitedPlace[];
@@ -35,7 +36,7 @@ function isNear(a: LonLat, b: LonLat): boolean {
 }
 
 /** Short city name of a place such as "Topkapı Sarayı, İstanbul". */
-function cityName(place: VisitedPlace): string {
+function cityName(place: { nameTr: string }): string {
   return place.nameTr.split(',').at(-1)?.trim() ?? place.nameTr;
 }
 
@@ -76,14 +77,14 @@ function findPresent(cards: FigureCard[], input: SceneInput): Presence[] {
   });
 }
 
-function stopMarker(
-  id: string,
-  stop: JourneyStop,
-  flags: Pick<StopMarker, 'order' | 'target' | 'reached' | 'current' | 'crowded'>,
-): StopMarker {
+/** A stop of a journey and what the map says of it. */
+interface PlacedVisit {
+  stop: JourneyStop;
+  visit: StopVisit;
+}
+
+function visitOf(stop: JourneyStop, flags: Pick<StopVisit, 'order' | 'target' | 'reached' | 'current'>): StopVisit {
   return {
-    id,
-    position: positionOf(stop.place),
     name: spotName(stop.place.nameTr),
     historicName: stop.place.historicName,
     // Several figures may stand at one place, each with its own years; only a journey stop has years of its own.
@@ -94,10 +95,42 @@ function stopMarker(
   };
 }
 
+/** What the label of a place says: the visit the year is in; otherwise the place, or its city, with the years of all visits. */
+function labelOf([first, ...again]: [PlacedVisit, ...PlacedVisit[]]): Pick<StopMarker, 'name' | 'years'> {
+  const visits = [first, ...again];
+  const sameName = again.every(({ visit }) => visit.name === first.visit.name);
+  const present = visits.find(({ visit }) => visit.current);
+  if (present && !sameName) return { name: present.visit.name, years: present.visit.years };
+  const city = cityName(first.stop.place);
+  const sameCity = again.every(({ stop }) => cityName(stop.place) === city);
+  return {
+    name: sameName || !sameCity ? first.visit.name : city,
+    years: visits.map(({ visit }) => visit.years).join(' · '),
+  };
+}
+
+/** The marker of a place and the visits to it, in the order of the journey. */
+function stopMarker(id: string, placed: [PlacedVisit, ...PlacedVisit[]]): StopMarker {
+  const [first] = placed;
+  const visits = placed.map(({ visit }) => visit);
+  const present = placed.find(({ visit }) => visit.current) ?? first;
+  return {
+    id,
+    position: positionOf(present.stop.place),
+    ...labelOf(placed),
+    order: first.visit.order,
+    target: first.visit.target,
+    reached: visits.some((visit) => visit.reached),
+    current: visits.some((visit) => visit.current),
+    visits,
+  };
+}
+
 /**
  * The stops of the open journey that are shown: the group the reader is at,
  * each with its number in the whole journey. A long journey drawn at once
- * covers the map, so it is shown one group at a time.
+ * covers the map, so it is shown one group at a time. Stops at the same place
+ * share one marker, so that none of them covers another.
  */
 function buildJourneyStops(
   card: FigureCard,
@@ -106,27 +139,33 @@ function buildJourneyStops(
   current: JourneyStop | undefined,
   toldIndex: number | undefined,
 ): StopMarker[] {
-  return card.journey.slice(group.first, group.last + 1).map((stop, offset) => {
-    const stopIndex = group.first + offset;
-    return stopMarker(`${card.slug}:${stopIndex}`, stop, {
+  const places: [PlacedVisit, ...PlacedVisit[]][] = [];
+  for (let stopIndex = group.first; stopIndex <= group.last; stopIndex++) {
+    const stop = card.journey[stopIndex];
+    if (!stop) continue;
+    const visit = visitOf(stop, {
       order: stopIndex + 1,
       target: { figure: card.slug, stopIndex },
       // While a stop is told the figure stands there: a later stop is not reached yet, even one of the same year.
       reached: toldIndex === undefined ? stop.from <= year : stopIndex <= toldIndex,
       current: stop === current,
-      crowded: current !== undefined && stop !== current && isNear(positionOf(stop.place), positionOf(current.place)),
     });
-  });
+    const known = places.find(([first]) => isSamePlace(positionOf(first.stop.place), positionOf(stop.place)));
+    if (known) known.push({ stop, visit });
+    else places.push([{ stop, visit }]);
+  }
+  return places.map((visits) => stopMarker(`${card.slug}:${(visits[0].visit.order ?? 1) - 1}`, visits));
 }
 
-/** One label per place where a figure stands this year; places labelled by the shown stops of an open journey are skipped. */
-function buildPlaceLabels(present: Presence[], alreadyLabelled: Iterable<string>): StopMarker[] {
-  const labelled = new Set(alreadyLabelled);
+/** One label per place where a figure stands this year; places that a shown stop of an open journey marks are skipped. */
+function buildPlaceLabels(present: Presence[], marked: LonLat[]): StopMarker[] {
+  const labelled = new Set<string>();
   const labels: StopMarker[] = [];
   for (const { stop } of present) {
-    if (labelled.has(stop.place.slug)) continue;
+    if (labelled.has(stop.place.slug) || marked.some((place) => isSamePlace(place, positionOf(stop.place)))) continue;
     labelled.add(stop.place.slug);
-    labels.push(stopMarker(`place:${stop.place.slug}`, stop, { order: null, target: null, reached: true, current: true, crowded: false }));
+    const visit = visitOf(stop, { order: null, target: null, reached: true, current: true });
+    labels.push(stopMarker(`place:${stop.place.slug}`, [{ stop, visit }]));
   }
   return labels;
 }
@@ -168,14 +207,14 @@ function trailOf({ card, stopIndex }: Presence): LonLat[] {
   return trail;
 }
 
-/** The journey that is open on the map: whose it is, its stops that are shown and the places they label. */
+/** The journey that is open on the map: whose it is, the markers of its stops that are shown, and the way through those stops. */
 interface OpenJourney {
   slug: string | null;
   stops: StopMarker[];
-  places: string[];
+  path: LonLat[];
 }
 
-const NO_JOURNEY: OpenJourney = { slug: null, stops: [], places: [] };
+const NO_JOURNEY: OpenJourney = { slug: null, stops: [], path: [] };
 
 /** The shown group of the journey of the figure in focus, unless the journey is switched off. */
 function openJourney(input: SceneInput, present: Presence[]): OpenJourney {
@@ -188,8 +227,7 @@ function openJourney(input: SceneInput, present: Presence[]): OpenJourney {
   return {
     slug: card.slug,
     stops: buildJourneyStops(card, group, input.year, current, told),
-    // Only the stops that are shown carry a label; a place of the journey outside the shown group still needs one.
-    places: card.journey.slice(group.first, group.last + 1).map((stop) => stop.place.slug),
+    path: card.journey.slice(group.first, group.last + 1).map((stop) => positionOf(stop.place)),
   };
 }
 
@@ -207,12 +245,13 @@ export function buildScene(input: SceneInput): MapScene {
   const journey = openJourney(input, present);
   const journeyStops = journey.stops;
   const others = present.filter((presence) => presence.card.slug !== journey.slug);
-  const stops = [...journeyStops, ...buildPlaceLabels(others, journey.places)];
+  // Only the stops that are shown mark their place; a place of the journey outside the shown group still needs a label.
+  const stops = [...journeyStops, ...buildPlaceLabels(others, journey.path)];
   // Journeys are in chronological order (content validation), so the reached stops are the first ones.
-  const reachedCount = journeyStops.filter((stop) => stop.reached).length;
+  const reachedCount = journeyStops.flatMap((stop) => stop.visits).filter((visit) => visit.reached).length;
   const figures = buildFigures(present, activeCard?.slug);
   const showLines = input.showLines ?? true;
-  const journeyPath = showLines ? journeyStops.map((stop) => stop.position) : [];
+  const journeyPath = showLines ? journey.path : [];
 
   return {
     cities: buildCities(
@@ -227,14 +266,14 @@ export function buildScene(input: SceneInput): MapScene {
     journeyReached: journeyPath.slice(0, reachedCount),
     // The path ahead starts at the last reached stop so that the two lines join.
     journeyAhead: journeyPath.slice(Math.max(reachedCount - 1, 0)),
-    focusPoints: focusPointsOf(activeCard, journeyStops, figures),
+    focusPoints: focusPointsOf(activeCard, journey.path, figures),
     focus: figures.find((figure) => figure.focused)?.position ?? null,
   };
 }
 
 /** What the camera frames: the stops that are shown, the whole journey while it is hidden, or the figures of the overview. */
-function focusPointsOf(activeCard: FigureCard | null, journeyStops: StopMarker[], figures: FigureMarker[]): LonLat[] {
-  if (journeyStops.length > 0) return journeyStops.map((stop) => stop.position);
+function focusPointsOf(activeCard: FigureCard | null, shownPath: LonLat[], figures: FigureMarker[]): LonLat[] {
+  if (shownPath.length > 0) return shownPath;
   if (activeCard) return activeCard.journey.map((stop) => positionOf(stop.place));
   return figures.map((figure) => figure.position);
 }

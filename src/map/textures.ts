@@ -103,6 +103,28 @@ export function createSeaTexture(): HTMLCanvasElement {
   return canvas;
 }
 
+/** Size of the arrow on a line of a journey, in pixels. */
+const ARROW_SIZE = 14;
+
+/** An arrow pointing east, in a colour, drawn `density` times larger than it is shown. */
+export function createArrow(color: string, density: number): HTMLCanvasElement {
+  const canvas = document.createElement('canvas');
+  canvas.width = ARROW_SIZE * density;
+  canvas.height = ARROW_SIZE * density;
+  const context = canvas.getContext('2d');
+  if (!context) throw new Error('Canvas 2D is not available');
+  context.scale(density, density);
+  context.translate(ARROW_SIZE / 2, ARROW_SIZE / 2);
+  context.fillStyle = color;
+  context.beginPath();
+  context.moveTo(6, 0);
+  context.lineTo(-6, -5.1);
+  context.lineTo(-3, 0);
+  context.lineTo(-6, 5.1);
+  context.fill();
+  return canvas;
+}
+
 /** Reads a canvas as the pixel data MapLibre expects for a pattern image. */
 export function toImageData(canvas: HTMLCanvasElement): ImageData {
   const context = canvas.getContext('2d');

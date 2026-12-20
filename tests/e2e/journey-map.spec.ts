@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { JOURNEY_GROUP_SIZE as GROUP_SIZE } from '../../src/domain/journey';
-import { figureContent, isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, snap, startMainJourney, waitUntilStill } from './helpers';
+import { CURRENT_JOURNEY_PIN, figureContent, isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, snap, startMainJourney, waitUntilStill } from './helpers';
 
 const ATATURK = figureContent('ataturk');
 const FATIH = figureContent('mehmed-ii');
@@ -38,7 +38,7 @@ test.describe('the journey of the open card', () => {
     await page.locator(`${JOURNEY_STOP} .map-stop__pin`, { hasText: /^4$/ }).click();
     await expect(page.getByTestId('year')).toContainText(String(fourth.from));
     await expect(page.getByTestId('chronicle')).toContainText(fourth.event);
-    await expect(page.locator(`${JOURNEY_STOP}[data-current="true"] .map-stop__pin`)).toHaveText('4');
+    await expect(page.locator(CURRENT_JOURNEY_PIN)).toHaveText('4');
   });
 
   test('opens the card of a stop when the pointer is over its number', async ({ page }, testInfo) => {
@@ -66,7 +66,7 @@ test.describe('the journey of the open card', () => {
     await lines.click();
     await expect(lines).toHaveAttribute('aria-pressed', 'false');
     await expect(page).toHaveURL(/l=0/);
-    // The stops stay; a stop right next to the current one is hidden by design, so the current one is checked.
+    // The stops stay without the lines.
     await expect(page.locator(`${JOURNEY_STOP}[data-current="true"]`)).toBeVisible();
 
     await journey.click();

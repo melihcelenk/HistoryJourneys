@@ -1,6 +1,6 @@
 import { emblemSvg } from '../ui/emblems';
 import { portraitSrc } from '../ui/portraits';
-import type { CityMarker, FigureMarker, StopMarker } from './MapView';
+import type { CityMarker, FigureMarker, StopMarker, StopVisit } from './MapView';
 
 /**
  * Plain DOM elements for map markers. They are created outside React because
@@ -49,18 +49,31 @@ export function updateCityElement(root: HTMLElement, city: CityMarker): void {
   root.dataset.rank = String(Math.min(city.rank, MAX_STYLED_RANK));
 }
 
+/** Writes a text that may have changed, for example with the year. */
+function rewrite(root: HTMLElement, selector: string, text: string): void {
+  const node = root.querySelector(selector);
+  if (node && node.textContent !== text) node.textContent = text;
+}
+
 export function updateStopElement(root: HTMLElement, stop: StopMarker): void {
   root.dataset.kind = stop.order === null ? 'place' : 'journey';
   root.dataset.reached = String(stop.reached);
   root.dataset.current = String(stop.current);
-  root.dataset.crowded = String(stop.crowded);
+  rewrite(root, '.map-stop__name', stop.name);
+  rewrite(root, '.map-stop__years', stop.years);
+  root.querySelectorAll<HTMLElement>('.map-stop__pin').forEach((pin, index) => {
+    const visit = stop.visits[index];
+    if (!visit) return;
+    pin.dataset.reached = String(visit.reached);
+    pin.dataset.current = String(visit.current);
+  });
 }
 
 /** The numbered pin of a journey stop: a button that goes to the stop. */
-function createStopPin(stop: StopMarker, target: NonNullable<StopMarker['target']>, onClick: StopClickHandler): HTMLElement {
-  const pin = element('button', 'map-stop__pin', String(stop.order));
+function createStopPin(visit: StopVisit, target: NonNullable<StopVisit['target']>, onClick: StopClickHandler): HTMLElement {
+  const pin = element('button', 'map-stop__pin', String(visit.order));
   pin.setAttribute('type', 'button');
-  pin.setAttribute('aria-label', `${stop.order}. durak: ${stop.name}, ${stop.years}. ${stop.event}`);
+  pin.setAttribute('aria-label', `${visit.order}. durak: ${visit.name}, ${visit.years}. ${visit.event}`);
   pin.addEventListener('click', (event) => {
     event.stopPropagation();
     onClick(target.figure, target.stopIndex);
@@ -68,15 +81,17 @@ function createStopPin(stop: StopMarker, target: NonNullable<StopMarker['target'
   return pin;
 }
 
-/** The small card of a journey stop, shown while the pointer or the keyboard focus is on its pin. */
+/** The small card of a place of the journey, shown while the pointer or the keyboard focus is on it: what happened on each visit. */
 function createStopCard(stop: StopMarker): HTMLElement {
   const card = element('span', 'map-stop__card');
-  const place = stop.historicName && stop.historicName !== stop.name ? `${stop.name} (${stop.historicName})` : stop.name;
-  card.append(
-    element('span', 'map-stop__card-title', `${stop.order}. ${place}`),
-    element('span', 'map-stop__card-years', stop.years),
-    element('span', 'map-stop__card-text', stop.event),
-  );
+  for (const visit of stop.visits) {
+    const place = visit.historicName && visit.historicName !== visit.name ? `${visit.name} (${visit.historicName})` : visit.name;
+    card.append(
+      element('span', 'map-stop__card-title', `${visit.order}. ${place}`),
+      element('span', 'map-stop__card-years', visit.years),
+      element('span', 'map-stop__card-text', visit.event),
+    );
+  }
   return card;
 }
 
@@ -86,8 +101,11 @@ export function createStopElement(stop: StopMarker, onClick: StopClickHandler): 
   const root = element('div', 'map-stop');
   const label = element('span', 'map-stop__label');
   label.append(element('span', 'map-stop__name', stop.name), element('span', 'map-stop__years', stop.years));
-  if (stop.target) root.append(createStopCard(stop), createStopPin(stop, stop.target, onClick), label);
-  else root.append(element('span', 'map-stop__pin'), label);
+  // A place the journey comes back to has the numbers of its visits side by side.
+  const pins = element('span', 'map-stop__pins');
+  pins.append(...stop.visits.map((visit) => (visit.target ? createStopPin(visit, visit.target, onClick) : element('span', 'map-stop__pin'))));
+  if (stop.target) root.append(createStopCard(stop));
+  root.append(pins, label);
   updateStopElement(root, stop);
   return root;
 }

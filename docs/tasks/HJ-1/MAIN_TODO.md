@@ -47,6 +47,7 @@
 | 19 | İslam düşünürleri, Rönesans ve Bilim Devrimi | 🟢 Tamamlandı | 100% | `PHASE19.md` |
 | 20 | Ressamlar: Botticelli'den Kahlo'ya 13 ressam | 🟢 Tamamlandı | 100% | `PHASE20.md` |
 | 21 | Yedinci geri bildirim: geniş yolculuklar, batı kıyısı ve yolculuk seçimi | 🟢 Tamamlandı | 100% | `PHASE21.md` |
+| 22 | Haritada üst üste binen duraklar ve çizgiler | 🟢 Tamamlandı | 100% | `PHASE22.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -337,3 +338,10 @@ Magritte, Dalí ve Kahlo beş yeni hatta eklenir.
 
 Amerika'ya uzanan yolculuklarda figür her zaman görünür; Kuzey Amerika'nın batısı tamamdır. Başlangıç ve varış aynı
 ekranda seçilir, rotası olmayan figürler gridir.
+
+### 🟢 Faz 22 — Haritada üst üste binen duraklar ve çizgiler
+
+**Durum:** 🟢 Tamamlandı · **Tamamlanma:** 100% · **Ayrıntı:** [`PHASE22.md`](PHASE22.md)
+
+Aynı yerdeki duraklar tek işarettir, numaraları yan yana durur. Gidiş ve dönüş çizgileri ayrı yanlara kavislenir ve
+yön oku taşır; sığmayan etiket harita yakınlaşınca açılır.

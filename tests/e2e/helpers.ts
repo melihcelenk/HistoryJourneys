@@ -17,7 +17,7 @@ export function figureContent(slug: string): FigureContent {
 /** A numbered stop of a journey that is on the map (as opposed to the place of a figure). */
 export const JOURNEY_STOP = '.map-stop[data-kind="journey"]';
 /** The pin of the journey stop the figure is at. */
-export const CURRENT_JOURNEY_PIN = `${JOURNEY_STOP}[data-current="true"] .map-stop__pin`;
+export const CURRENT_JOURNEY_PIN = `${JOURNEY_STOP} .map-stop__pin[data-current="true"]`;
 
 /** How many stops of a journey are on the map: one group at a time. */
 export function shownStopCount(slug: string): number {

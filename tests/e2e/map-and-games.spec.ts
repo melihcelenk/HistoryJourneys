@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { RegionProjection } from '../../src/map/pixi/projection';
-import { isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, shownStopCount, snap, startMainJourney, waitUntilStill } from './helpers';
+import { CURRENT_JOURNEY_PIN, isDesktop, JOURNEY_STOP, MAIN_JOURNEY_HASH, openApp, showMap, shownStopCount, snap, startMainJourney, waitUntilStill } from './helpers';
 
 /** Longer than one rest of playback at normal speed: if time were still playing, the caption would have changed. */
 const LONGER_THAN_ONE_REST_MS = 3200;
@@ -11,8 +11,8 @@ test.describe('map and timeline', () => {
     const figure = page.locator('.map-figure[data-slug="ahmed-i"]');
     await expect(figure).toHaveAttribute('data-focused', 'true');
     // The map shows one group of stops at a time.
-    await expect(page.locator(JOURNEY_STOP)).toHaveCount(shownStopCount('ahmed-i'));
-    await expect(page.locator(`${JOURNEY_STOP}[data-current="true"]`)).toHaveCount(1);
+    await expect(page.locator(`${JOURNEY_STOP} .map-stop__pin`)).toHaveCount(shownStopCount('ahmed-i'));
+    await expect(page.locator(CURRENT_JOURNEY_PIN)).toHaveCount(1);
   });
 
   test('moves time with the slider and shows both calendars', async ({ page }, testInfo) => {
@@ -23,11 +23,11 @@ test.describe('map and timeline', () => {
       await expect(page.getByTestId('year')).toContainText('H. 1018');
     }
     await expect(page).toHaveURL(/y=1609/);
-    await expect(page.locator(`${JOURNEY_STOP}[data-reached="true"]`)).toHaveCount(2);
+    await expect(page.locator(`${JOURNEY_STOP} .map-stop__pin[data-reached="true"]`)).toHaveCount(2);
     await snap(page, testInfo, '09-timeline-1609');
 
     await page.getByTestId('year-slider').fill('1612');
-    await expect(page.locator(`${JOURNEY_STOP}[data-reached="true"]`)).toHaveCount(3);
+    await expect(page.locator(`${JOURNEY_STOP} .map-stop__pin[data-reached="true"]`)).toHaveCount(3);
   });
 
   test('hides figures outside their lifetime', async ({ page }) => {
@@ -93,7 +93,7 @@ test.describe('map and timeline', () => {
     await expect(page.getByTestId('map-stage')).toHaveAttribute('data-ready', 'true');
     await expect(page).toHaveURL(/map=pixi/);
     await expect(page.locator('.map-figure[data-slug="ahmed-i"]')).toHaveAttribute('data-focused', 'true');
-    await expect(page.locator(JOURNEY_STOP)).toHaveCount(shownStopCount('ahmed-i'));
+    await expect(page.locator(`${JOURNEY_STOP} .map-stop__pin`)).toHaveCount(shownStopCount('ahmed-i'));
     await snap(page, testInfo, '13-painted-map');
   });
 

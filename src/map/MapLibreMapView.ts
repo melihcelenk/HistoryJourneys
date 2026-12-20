@@ -13,6 +13,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import { alwaysCovered, boundsBeyondPanels, MAPLIBRE_TILE_SIZE } from './boundsBeyondPanels';
 import { applySpacing, spacedCities } from './cityLabels';
 import { framePoints } from './framing';
+import { curvedTrail, type JourneyLeg, journeyLegs } from './journeyCurves';
 import { MAP_HOME, MAP_REGION } from './mapRegion';
 import { CAMERA_DURATION_MS, FIGURE_MOVE_DURATION_MS } from './mapTimings';
 import {
@@ -28,7 +29,8 @@ import {
 } from './markerElements';
 import { EMPTY_SCENE, type Insets, type LonLat, type MapScene, type MapView, type MapViewEvents } from './MapView';
 import { placeOpenStopCards, watchStopCards } from './stopCards';
-import { createLandTexture, createSeaTexture, toImageData } from './textures';
+import { applyStopSpacing } from './stopSpacing';
+import { createArrow, createLandTexture, createSeaTexture, toImageData } from './textures';
 
 // MapLibre runs its data processing in a worker that the bundler has to emit as a separate file.
 setWorkerUrl(workerUrl);
@@ -42,15 +44,21 @@ const MAX_FRAME_ZOOM = 6.2;
 const scaleOfZoom = (zoom: number): number => MAPLIBRE_TILE_SIZE * 2 ** zoom;
 const zoomOfScale = (scale: number): number => Math.log2(scale / MAPLIBRE_TILE_SIZE);
 
-const PATH_SOURCES = ['trails', 'journey-ahead', 'journey-reached'] as const;
-type PathSource = (typeof PATH_SOURCES)[number];
+const PATH_SOURCES = ['trails', 'journey-ahead', 'journey-reached', 'journey-arrows'] as const;
+/** The arrows are drawn larger than they are shown, so that they are sharp on dense screens. */
+const ARROW_PIXEL_RATIO = 3;
 
 function linesFeature(lines: LonLat[][]): GeoJSON.Feature<GeoJSON.MultiLineString> {
   return { type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: lines } };
 }
 
-function lineFeature(coordinates: LonLat[]): GeoJSON.Feature<GeoJSON.LineString> {
-  return { type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates } };
+function arrowFeatures(legs: JourneyLeg[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
+  return {
+    type: 'FeatureCollection',
+    features: legs.flatMap(({ arrow, reached }) =>
+      arrow ? [{ type: 'Feature', properties: { angle: arrow.angle, reached }, geometry: { type: 'Point', coordinates: arrow.position } }] : [],
+    ),
+  };
 }
 
 function createStyle(): StyleSpecification {
@@ -60,7 +68,7 @@ function createStyle(): StyleSpecification {
       land: { type: 'geojson', data: 'geo/land.json' },
       lakes: { type: 'geojson', data: 'geo/lakes.json' },
       rivers: { type: 'geojson', data: 'geo/rivers.json' },
-      ...Object.fromEntries(PATH_SOURCES.map((name) => [name, { type: 'geojson', data: lineFeature([]) }])),
+      ...Object.fromEntries(PATH_SOURCES.map((name) => [name, { type: 'geojson', data: linesFeature([]) }])),
     },
     layers: [{ id: 'sea', type: 'background', paint: { 'background-color': '#587a82' } }],
   };
@@ -94,6 +102,14 @@ function addPathLayers(map: MapLibreMap): void {
   map.addLayer({ id: 'journey-ahead', type: 'line', source: 'journey-ahead', layout: round, paint: { 'line-color': '#5a1a14', 'line-width': 2.5, 'line-opacity': 0.4, 'line-dasharray': [1, 2] } });
   map.addLayer({ id: 'journey-reached-glow', type: 'line', source: 'journey-reached', layout: round, paint: { 'line-color': '#f4e2a8', 'line-width': 8, 'line-blur': 6, 'line-opacity': 0.55 } });
   map.addLayer({ id: 'journey-reached', type: 'line', source: 'journey-reached', layout: round, paint: { 'line-color': '#8a1f17', 'line-width': 3.5 } });
+  map.addImage('arrow', toImageData(createArrow('#8a1f17', ARROW_PIXEL_RATIO)), { pixelRatio: ARROW_PIXEL_RATIO });
+  map.addLayer({
+    id: 'journey-arrows',
+    type: 'symbol',
+    source: 'journey-arrows',
+    layout: { 'icon-image': 'arrow', 'icon-rotate': ['get', 'angle'], 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+    paint: { 'icon-opacity': ['case', ['get', 'reached'], 1, 0.6] },
+  });
 }
 
 /** Keeps a set of DOM markers in sync with the items of a scene, keyed by id. */
@@ -248,7 +264,7 @@ export class MapLibreMapView implements MapView {
     };
     this.map.on('move', reportViewport);
     this.map.on('move', () => {
-      this.spaceCityLabels();
+      this.spaceMarkers();
       placeOpenStopCards(container, this.insets);
     });
     this.unwatchStopCards = watchStopCards(container, () => this.insets);
@@ -333,22 +349,29 @@ export class MapLibreMapView implements MapView {
   }
 
   /** Leaves out the city labels that would crowd a more important one at this zoom (shared rule, cityLabels.ts). */
-  private spaceCityLabels(): void {
+  private spaceMarkers(): void {
+    const markers = new Map(this.stops.anchors());
+    const covered = applyStopSpacing(
+      this.scene.stops.flatMap((stop) => {
+        const anchor = markers.get(stop.id);
+        const marker = anchor && markerOf(anchor);
+        return marker ? [{ stop, marker, screen: this.map.project(stop.position as LngLatLike) }] : [];
+      }),
+    );
     const placed = this.scene.cities.map((city) => ({ id: city.id, rank: city.rank, screen: this.map.project(city.position as LngLatLike) }));
-    applySpacing(this.cities.anchors(), spacedCities(placed, alwaysCovered(this.insets).left));
+    applySpacing(this.cities.anchors(), spacedCities(placed, alwaysCovered(this.insets).left, covered));
   }
 
   private render(): void {
-    this.map.getSource<GeoJSONSource>('trails')?.setData(linesFeature(this.scene.trails));
-    this.setPath('journey-ahead', this.scene.journeyAhead);
-    this.setPath('journey-reached', this.scene.journeyReached);
+    this.map.getSource<GeoJSONSource>('trails')?.setData(linesFeature(this.scene.trails.map(curvedTrail)));
+    const legs = journeyLegs(this.scene.journeyReached, this.scene.journeyAhead);
+    const linesOf = (reached: boolean): LonLat[][] => legs.filter((leg) => leg.reached === reached).map((leg) => leg.points);
+    this.map.getSource<GeoJSONSource>('journey-ahead')?.setData(linesFeature(linesOf(false)));
+    this.map.getSource<GeoJSONSource>('journey-reached')?.setData(linesFeature(linesOf(true)));
+    this.map.getSource<GeoJSONSource>('journey-arrows')?.setData(arrowFeatures(legs));
     this.cities.sync(this.scene.cities);
-    this.spaceCityLabels();
     this.stops.sync(this.scene.stops);
+    this.spaceMarkers();
     this.figures.sync(this.scene.figures);
-  }
-
-  private setPath(source: Exclude<PathSource, 'trails'>, coordinates: LonLat[]): void {
-    this.map.getSource<GeoJSONSource>(source)?.setData(lineFeature(coordinates.length > 1 ? coordinates : []));
   }
 }

@@ -82,14 +82,36 @@ describe('buildScene', () => {
 
   it('marks reached and current stops of an open journey for the selected year', () => {
     const scene = open(1609);
-    expect(scene.stops.map((item) => item.reached)).toEqual([true, true, false, false]);
-    expect(scene.stops.map((item) => item.current)).toEqual([false, true, false, false]);
+    expect(scene.stops.map((item) => item.reached)).toEqual([true, true, false]);
+    expect(scene.stops.map((item) => item.current)).toEqual([false, true, false]);
     expect(scene.stops[1]!.name).toBe('Topkapı Sarayı');
     expect(scene.stops[1]!.years).toBe('1595–1611');
   });
 
-  it('does not draw a stop that would cover the current one', () => {
-    expect(open(1609).stops.map((item) => item.crowded)).toEqual([false, false, false, true]);
+  it('draws the stops of one city as one marker that keeps every visit (decided 2026-12-20)', () => {
+    const scene = open(1609);
+    expect(scene.stops.map((item) => item.visits.map((visit) => visit.order))).toEqual([[1], [2, 4], [3]]);
+    const [palace, mosque] = scene.stops[1]!.visits;
+    expect(palace).toMatchObject({ name: 'Topkapı Sarayı', years: '1595–1611', reached: true, current: true, target: { figure: 'ahmed', stopIndex: 1 } });
+    expect(mosque).toMatchObject({ name: 'cami', years: '1617', reached: false, current: false, target: { figure: 'ahmed', stopIndex: 3 } });
+  });
+
+  it('names such a marker after the visit the year is in, otherwise after the city with the years of all visits', () => {
+    const inCity = (year: number) => {
+      const traveller = card('gezen', 1500, 1600, 1520, [
+        { ...stop('a', 28.98, 41.01, 1500, 1510), place: { slug: 'a', nameTr: 'Topkapı Sarayı, İstanbul', lat: 41.01, lon: 28.98 } },
+        stop('sofya', 23.3, 42.7, 1520, 1530),
+        { ...stop('b', 28.96, 41.02, 1540, 1550), place: { slug: 'b', nameTr: 'Süleymaniye Camii, İstanbul', lat: 41.02, lon: 28.96 } },
+      ]);
+      return open(year, [traveller], traveller).stops[0]!;
+    };
+    expect(inCity(1525)).toMatchObject({ name: 'İstanbul', years: '1500–1510 · 1540–1550', current: false, reached: true });
+    expect(inCity(1545)).toMatchObject({ name: 'Süleymaniye Camii', years: '1540–1550', current: true, position: [28.96, 41.02] });
+  });
+
+  it('does not mark the place of another figure apart from a shown stop of the same city', () => {
+    const guest = card('konuk', 1590, 1650, 1600, [stop('cami', 28.97, 41.0, 1590, 1650)]);
+    expect(open(1609, [ahmed, guest]).stops.filter((item) => item.order === null)).toEqual([]);
   });
 
   it('splits the open journey at the selected year and joins the two parts', () => {

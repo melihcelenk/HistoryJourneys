@@ -12,10 +12,8 @@ export interface CityMarker {
   rank: number;
 }
 
-/** A place on the map: a numbered stop of an open journey, or the place where a figure stands this year. */
-export interface StopMarker {
-  id: string;
-  position: LonLat;
+/** One stay of a figure at a place: a stop of its journey. */
+export interface StopVisit {
   name: string;
   historicName?: string;
   years: string;
@@ -23,14 +21,24 @@ export interface StopMarker {
   precision: Precision;
   /** 1-based order of the stop in an open journey; null for the place of a figure whose journey is not open. */
   order: number | null;
-  /** The journey stop the marker stands for, which clicking it goes to; null for the place of a figure. */
+  /** The journey stop the visit is, which clicking its number goes to; null for the place of a figure. */
   target: { figure: string; stopIndex: number } | null;
   /** Whether the figure has reached this stop by the selected year. */
   reached: boolean;
   /** Whether the figure is at this stop in the selected year. */
   current: boolean;
-  /** Whether the stop is so close to the current one that it would cover it; such a stop is not drawn. */
-  crowded: boolean;
+}
+
+/**
+ * A place on the map: where a figure stands this year, or a place of an open journey. A journey may come back to a
+ * place; the marker then has one number for each visit. Its own fields sum up the visits: it is reached or current
+ * when one of them is, and its name and years are those its label shows.
+ */
+export interface StopMarker extends Pick<StopVisit, 'name' | 'years' | 'order' | 'target' | 'reached' | 'current'> {
+  id: string;
+  position: LonLat;
+  /** In the order of the journey; at least one. */
+  visits: StopVisit[];
 }
 
 /** A figure standing at the place where it was in the selected year. */
