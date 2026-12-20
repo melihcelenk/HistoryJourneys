@@ -15,7 +15,7 @@ giderilir.
 | 21.4 | Kuzey Amerika batıda kesilmez; kıyı ve Alaska bütündür. |
 | 21.5 | Durak kartı soldaki panelin ya da üst çubuğun altında kalmaz. |
 | 21.6 | "Neden", "Sonuç" ve "Derinlik" açıklaması ekranın altında açılırsa kart kendiliğinden kayar. |
-| 21.7 | Düzenlenemeyen yazıların üstünde metin imleci çıkmaz. |
+| 21.7 | Düzenlenemeyen yazıların üstünde metin imleci, yazıya tıklanınca da yanıp sönen yazı imleci çıkmaz. |
 | 21.8 | Rotası olmayan figür varış olarak seçilemez ve gri görünür; gidilebilenler etkindir. |
 | 21.9 | Başlangıç seçilince seçim ekranı açık kalır; varış da aynı ekranda seçilir. |
 
@@ -33,6 +33,9 @@ giderilir.
   kaynaklarından yeniden üretildi. Kabartma da SR_50M.tif'ten yeniden üretildi; Amerika'nın dağları artık görünür.
   Kabartmanın ayrıntısı derece başına 20 pikseldir.
 - **21.5 Durak kartı:** Kart açılırken ve harita kayarken yeri ölçülür (`src/map/stopCards.ts`).
+- **21.7 İmleç:** Fare oku `cursor: default` ile korunur. Yanıp sönen çizgi, tarayıcının tarama imleci (F7) açıkken
+  tıklanan her yazıda çıkar; `caret-color: transparent` ile gizlenir (`src/ui/theme/base.css`). Arama alanlarının imleci
+  görünür, yazılar seçilip kopyalanabilir.
 - **21.8 Gidilebilen figürler:** `routableFigures` (`src/domain/routeEngine.ts`), `findRoutes`'un rota bulacağı figürleri
   tek taramada verir. Gidilebilen figürü olan hatlar seçicide üstte durur. Başlangıç değişince yeni başlangıçtan
   ulaşılamayan varış boşalır. "Rota bulunamadı" ekranı yalnız eski bir bağlantıyla açılabilir ve yeni varış seçtirir.

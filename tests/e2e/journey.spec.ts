@@ -82,6 +82,19 @@ test.describe('choosing two figures', () => {
     expect(cursor).toBe('default');
   });
 
+  test('shows no blinking caret in text, even with the caret browsing of the browser (F7) on (reported 2026-12-20)', async ({ page }) => {
+    await openApp(page, '#/yol/ataturk/mehmed-ii');
+    const caretOf = (selector: string) => page.locator(selector).first().evaluate((element) => getComputedStyle(element).caretColor);
+    const invisible = 'rgba(0, 0, 0, 0)';
+    expect(await caretOf('.route-header__text span')).toBe(invisible);
+    expect(await caretOf('.card__summary')).toBe(invisible);
+    // Who writes in the search field still sees where.
+    await page.getByTestId('endpoint-to').click();
+    await expect(page.getByPlaceholder('Figür ara…')).toBeVisible();
+    expect(await caretOf('.picker__note, [data-testid="picker-note"]')).toBe(invisible);
+    expect(await page.getByPlaceholder('Figür ara…').evaluate((element) => getComputedStyle(element).caretColor)).not.toBe(invisible);
+  });
+
   test('names the relation between consecutive cards', async ({ page }) => {
     await startMainJourney(page);
     await expect(page.locator('.chain-link__tag').first()).not.toBeEmpty();

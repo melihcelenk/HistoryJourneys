@@ -59,8 +59,15 @@ body {
   -webkit-font-smoothing: antialiased;
   /* Nothing on the page is edited: text keeps the arrow. Search fields have the text cursor of their own. */
   cursor: default;
+  /* With caret browsing (F7) on, the browser blinks a caret in any text that is clicked. */
+  caret-color: transparent;
   overflow: hidden;
   overscroll-behavior: none;
+}
+
+input,
+textarea {
+  caret-color: auto;
 }
 
 button {
