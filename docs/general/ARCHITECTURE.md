@@ -104,6 +104,11 @@ reloads the page when it does, so a visitor sees the new version a few seconds a
 than on the next visit. An installed application brought back from the background also checks for a new version, and
 every 30 minutes while open. Offline, these checks fail quietly and the cached version keeps running.
 
+The 3D scene is loaded again by the service worker itself (`public/sw-scene-reload.js`), so that also a page of an
+older version, which knows nothing of this, is replaced. Before it starts, the scene asks whether a newer version
+exists and stays on its loading screen until that is there (`src/app/newerVersion.ts`), for 30 seconds at most.
+`tests/e2e/new-version.spec.ts` plays a deployment between two visits. Nobody should ever need a forced reload.
+
 ### Visual assets
 
 The look (parchment, stone, brass, wax) is built from CSS and inline SVG; map

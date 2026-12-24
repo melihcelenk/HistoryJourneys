@@ -24,7 +24,8 @@ Going live is a merge of `release/test` into `main` and a push.
 - Caching (`deploy/nginx.conf`):
   - `assets/` holds files named by their content hash. They are immutable for a year, and a missing one is a plain
     404.
-  - The page, the service worker and the manifest are `no-cache`, so a new version reaches visitors at once.
+  - The page and the manifest are `no-cache` and the service worker is `no-store`, so a new version reaches visitors at
+    once. How an open page changes to it: `ARCHITECTURE.md`, "New versions and offline use".
   - The content database, map data and portraits keep their names between versions. They are revalidated by ETag.
 - Coolify application settings:
   - Source: this GitHub repository, branch `main`, build pack *Dockerfile*, port 80.

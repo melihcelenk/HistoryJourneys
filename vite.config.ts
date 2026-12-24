@@ -26,10 +26,14 @@ export default defineConfig({
       workbox: {
         // Everything the application needs offline, including the map data and the content database.
         globPatterns: ['**/*.{js,css,html,woff2,wasm,json,sqlite,png,svg,webp,glb,jpg}'],
+        // A part of the service worker itself, not of the application.
+        globIgnores: ['**/node_modules/**/*', 'sw-*.js'],
         // The 3D scene is a page of its own; without this the service worker answers it with the game's page.
         navigateFallbackDenylist: [SCENE_PAGE],
         maximumFileSizeToCacheInBytes: PRECACHE_MAX_FILE_BYTES,
-        // A new version takes over the open pages at once; src/app/serviceWorker.ts then reloads them into it.
+        // A new version takes over the open pages at once; src/app/serviceWorker.ts then reloads the map into it, and
+        // this part of the service worker the 3D scene.
+        importScripts: ['sw-scene-reload.js'],
         skipWaiting: true,
         clientsClaim: true,
       },

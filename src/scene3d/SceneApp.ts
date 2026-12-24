@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { waitForNewerVersion } from '../app/newerVersion';
 import { measureUiSound } from '../audio/uiSounds';
 import { measureAmbience } from './audio/ambience';
 import { createSoundStage, type SoundStage } from './audio/soundStage';
@@ -320,6 +321,7 @@ export async function startScene(root: HTMLElement, options: SceneOptions): Prom
     for (const cleanup of cleanups.splice(0).reverse()) cleanup();
   };
   try {
+    await waitForNewerVersion();
     await run(root, options, () => veil.remove(), cleanups);
   } catch (error) {
     veil.remove();
