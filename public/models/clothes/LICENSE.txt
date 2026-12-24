@@ -1,0 +1,3 @@
+The clothes of Mehmed II: made for this project by scripts/blender/dress_figure.py and scripts/build-figure.py, under the
+licence of the project (MIT). Cut and colours follow two portraits in the public domain: the one attributed to Gentile
+Bellini (1480) and the miniature attributed to Sinan Bey (about 1480).

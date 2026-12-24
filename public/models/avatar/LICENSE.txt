@@ -1,0 +1,5 @@
+Avatar made with Avaturn (https://avaturn.me), used under the Avaturn Terms of Use.
+Changed for this project by scripts/build-figure.py: only the head, the neck and the hands are kept, the hands are
+posed, refined and given a skin painted for this project, and the unused parts of the pictures are blanked.
+The avatar belongs to Avaturn (Goodsize Inc.) and is NOT covered by the MIT license of this repository. It is included
+with attribution for non-commercial use; commercial use requires notifying Avaturn first.

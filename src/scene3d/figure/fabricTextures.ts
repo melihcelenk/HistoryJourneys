@@ -121,3 +121,29 @@ export function createFurTexture(seed: number): THREE.Texture {
   }
   return toTexture(canvas, true);
 }
+
+/** Velvet: its pile lies a little differently from place to place, and takes the light lighter or darker there. Grey, near white. */
+export function createPileTexture(seed: number): THREE.Texture {
+  const { canvas, context } = createCanvas(TILE);
+  const next = random(seed);
+  context.fillStyle = '#d2d2d2';
+  context.fillRect(0, 0, TILE, TILE);
+  const PATCHES = 420;
+  for (let i = 0; i < PATCHES; i += 1) {
+    const x = next() * TILE;
+    const y = next() * TILE;
+    const radius = 14 + next() * 60;
+    const light = next() < 0.5;
+    // Drawn again beyond the edges, so that the texture repeats without a seam.
+    for (const wrapX of [-TILE, 0, TILE]) {
+      for (const wrapY of [-TILE, 0, TILE]) {
+        const patch = context.createRadialGradient(x + wrapX, y + wrapY, 0, x + wrapX, y + wrapY, radius);
+        patch.addColorStop(0, light ? 'rgba(255,255,255,0.14)' : 'rgba(110,110,110,0.14)');
+        patch.addColorStop(1, light ? 'rgba(255,255,255,0)' : 'rgba(110,110,110,0)');
+        context.fillStyle = patch;
+        context.fillRect(x + wrapX - radius, y + wrapY - radius, radius * 2, radius * 2);
+      }
+    }
+  }
+  return toTexture(canvas, true);
+}

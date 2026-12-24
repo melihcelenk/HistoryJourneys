@@ -410,6 +410,7 @@ test.describe('3D scene', () => {
     await openScene(page, GAME_URL);
     await page.getByTestId('scene-credits-summary').click();
     const credits = page.getByTestId('scene-credits-list');
+    await expect(credits).toContainText('Avaturn');
     await expect(credits).toContainText('Lee Perry-Smith');
     await expect(credits).toContainText('CC BY 3.0');
     await expect(credits).toContainText('MIT');

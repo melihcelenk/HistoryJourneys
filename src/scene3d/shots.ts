@@ -28,6 +28,7 @@ export const SHOTS = {
   'figure-back': { position: [FIGURE_SPOT.x + 0.9, 1.4, FIGURE_SPOT.z - 2.6], target: [FIGURE_SPOT.x, 1.0, FIGURE_SPOT.z], fov: 38 },
   bust: { position: [FIGURE_SPOT.x - 0.45, 1.5, FIGURE_SPOT.z + 1.35], target: [FIGURE_SPOT.x, 1.42, FIGURE_SPOT.z], fov: 36 },
   portrait: { position: [FIGURE_SPOT.x + 0.2, 1.66, FIGURE_SPOT.z + 1.15], target: [EYE[0], EYE[1] - 0.04, EYE[2]], fov: 30 },
+  hand: { position: [FIGURE_SPOT.x + 0.92, 0.98, FIGURE_SPOT.z + 0.34], target: [FIGURE_SPOT.x + 0.31, 0.84, FIGURE_SPOT.z - 0.01], fov: 26 },
   // Across the map table from the figure: where the camera stands while he tells his plan.
   // It stands a little to the side, so that the table lies left of the middle and the panel with his words fits beside it.
   briefing: { position: [FIGURE_SPOT.x + 0.42, 2.12, FIGURE_SPOT.z + 2.5], target: [FIGURE_SPOT.x + 0.42, 0.8, FIGURE_SPOT.z + 0.52], fov: 56 },

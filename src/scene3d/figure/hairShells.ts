@@ -7,7 +7,8 @@ import { JAW_ATTRIBUTE, JAW_GLSL, mouthOpen } from './jaw';
  * and each copy shows only small dots where a strand passes through it. Seen together the dots are strands.
  */
 export interface HairOptions {
-  shape: HairShape;
+  /** Where hair grows and how; `vertex` is the number of the point, for growth that is stored with the geometry. */
+  shape: (point: Vec3, normal: Vec3, vertex: number) => HairGrowth;
   /** Number of copies of the skin; more copies give smoother strands. */
   layers: number;
   /** Strands per unit of the scan, along each axis. */
@@ -28,6 +29,8 @@ export interface HairOptions {
   taper?: number;
   /** How uneven the lengths of the strands are (0 to 1); a low value gives hair that ends together, as if trimmed. */
   ragged?: number;
+  /** How little the hair shines (0 to 1); fur scatters the light, a groomed beard shines. */
+  roughness?: number;
 }
 
 /** Hair below this weight is not grown. */
@@ -39,6 +42,7 @@ const MIN_STRAND_PIXELS = 2.2;
 const DEFAULT_FULLNESS = 0.5;
 const DEFAULT_TAPER = 0.75;
 const DEFAULT_RAGGED = 0.45;
+const DEFAULT_ROUGHNESS = 0.5;
 
 /**
  * Name of the attribute that holds the positions of the skin before it was reshaped. Where hair grows is decided
@@ -73,7 +77,7 @@ function readVec3(attribute: THREE.BufferAttribute | THREE.InterleavedBufferAttr
 }
 
 /** Finds the triangles of the skin on which hair grows and how it grows at each of their corners. */
-function findGrowing(skin: THREE.BufferGeometry, shape: HairShape): Growing {
+function findGrowing(skin: THREE.BufferGeometry, shape: HairOptions['shape']): Growing {
   const position = growthPositions(skin);
   const normal = skin.getAttribute('normal');
   const index = skin.getIndex();
@@ -82,7 +86,7 @@ function findGrowing(skin: THREE.BufferGeometry, shape: HairShape): Growing {
   const grow = (vertex: number): HairGrowth => {
     let found = growth.get(vertex);
     if (!found) {
-      found = shape(readVec3(position, vertex), readVec3(normal, vertex));
+      found = shape(readVec3(position, vertex), readVec3(normal, vertex), vertex);
       growth.set(vertex, found);
     }
     return found;
@@ -208,7 +212,7 @@ const STRAND_FRAGMENT = /* glsl */ `
 
 /** Builds the hair that grows on `skin` where `options.shape` says so; add the result next to the skin. */
 export function createHairShells(skin: THREE.BufferGeometry, options: HairOptions): THREE.Mesh {
-  const material = new THREE.MeshStandardMaterial({ roughness: 0.5, metalness: 0, side: THREE.DoubleSide });
+  const material = new THREE.MeshStandardMaterial({ roughness: options.roughness ?? DEFAULT_ROUGHNESS, metalness: 0, side: THREE.DoubleSide });
   material.onBeforeCompile = (shader) => {
     shader.uniforms.uCells = { value: options.cells };
     shader.uniforms.uMouthOpen = mouthOpen;

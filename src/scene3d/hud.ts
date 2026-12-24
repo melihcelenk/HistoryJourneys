@@ -29,6 +29,7 @@ const LEAVE_LABEL = 'Haritaya dön';
 
 /** The models that were not made for this project, with their makers and licences. */
 const CREDITS: readonly { what: string; who: string; licence: string; url: string }[] = [
+  { what: 'Yüz ve eller (değiştirildi)', who: 'Avaturn', licence: 'Avaturn kullanım koşulları', url: 'https://avaturn.me' },
   { what: 'Baş taraması', who: 'Lee Perry-Smith (Infinite-Realities)', licence: 'CC BY 3.0', url: 'https://ir-ltd.net' },
   { what: 'El modelleri', who: 'WebXR Input Profiles (Amazon)', licence: 'MIT', url: 'https://github.com/immersive-web/webxr-input-profiles' },
   { what: 'Üç boyutlu çizim', who: 'three.js', licence: 'MIT', url: 'https://threejs.org' },

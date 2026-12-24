@@ -19,7 +19,7 @@ browser: sql.js ──► ContentRepository ──► store (Zustand) ──► 
 | Directory | Contents |
 |-----------|----------|
 | `content/` | The content as reviewable files: one JSON file per figure, the lines, the relation types and the generation rule set (`content/rules/RULESET.md`). |
-| `scripts/` | Build scripts: `build-db.ts` (content → SQLite), `build-geo.ts` (Natural Earth → map data), `verify-wikidata.ts` (checks years against Wikidata), `build-icons.py`. |
+| `scripts/` | Build scripts: `build-db.ts` (content → SQLite), `build-geo.ts` (Natural Earth → map data), `verify-wikidata.ts` (checks years against Wikidata), `build-icons.py`, `blender/dress_figure.py` and `build-figure.py` (downloaded avatar → clothes, face and hands of the 3D figure). |
 | `src/domain/` | Pure logic with no browser or framework dependency: content schema, route engine, journeys, calendar, link markup, quiz rounds. |
 | `src/data/` | The database schema, the database builder, content validation and the repository that reads the database. |
 | `src/app/` | Application state (`store.ts`), the URL mapping (`urlState.ts`) and the database loader. |
@@ -179,6 +179,24 @@ measuring it (HJ-2, phase 6: 12–24 frames a second before, 56–60 after, on I
   picture step by step when frames are slow.
 - **The drawing budget is tested.** `tests/e2e/scene.spec.ts` fails when a frame needs more draw calls or
   triangles than the budget allows.
+
+## 3D scene: the figure
+
+- **Two models make the figure.** `public/models/avatar/figure.glb` holds what the clothes leave bare (head, neck,
+  hands) and comes from an Avaturn avatar; `public/models/clothes/mehmed-ii.glb` holds the clothes, which are ours. Both
+  are in the frame of the avatar; `avatarFigure.ts` puts them together and scales them to the height of the eyes.
+- **The clothes are tailored, not modelled.** Their flat pieces are written in `scripts/blender/patterns.py`; Blender sews
+  them around the avatar and lets them fall. To change a garment, change its piece and run both steps:
+  1. `blender -b --factory-startup --python scripts/blender/dress_figure.py -- <avatar.glb> <avatar-body.glb> <work folder>`
+     (Blender 5.3, about four minutes; `<avatar.glb>` is the download with an animation, `<avatar-body.glb>` the one that is a whole body).
+  2. `python scripts/build-figure.py <avatar-body.glb> <work folder>/dressed.npz` (about one minute; numpy and Pillow).
+- **`scripts/figure/` adds what is not simulated:** fur, crimson edges, buttons, sash, turban and boots, the nails and
+  creases of the hands, and the shade that every part throws on the others. The cloths themselves (colour, weave, shine)
+  are chosen in `src/scene3d/figure/clothes.ts`; their picture coordinates are metres of cloth.
+- **Everything on the head is placed in the frame of the earlier head scan.** `avatarMetrics.ts` brings the avatar
+  there; another face needs its own landmarks in that file. The neck twists: its foot stays in the collar (`turnWeight`).
+- **The eyes and the beard of the avatar are painted on its skin.** Looking aside, blinking and speaking are done in the
+  shader of the skin (`avatarSkin.ts`). `?face=scan` shows the whole earlier figure for comparison.
 
 ## 3D scene: sound
 

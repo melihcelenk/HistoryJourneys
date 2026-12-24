@@ -35,6 +35,8 @@ Başlamadan önceki durum `release/test` dalına kaydedildi (commit `6910be8`).
 | 6 | İkinci geri bildirim: dönem masası, dönemin haritası, Osmanlıca yazılar ve başarım | 🟡 Kısmi | 90% | `PHASE6.md` |
 | 7 | Ses: anlatıcının sesi, ortam sesi ve ses denetimi | 🟡 Kısmi | 80% | `PHASE7.md` |
 | 8 | Harita ile sahne arasında geçiş ve arayüz sesleri | 🟡 Kısmi | 90% | `PHASE8.md` |
+| 9 | Fatih'in yüzü ve elleri Avaturn modelinden gelir | 🟢 Tamamlandı | 100% | `PHASE9.md` |
+| 10 | Fatih'in kıyafeti ve elleri gerçekçi olur | 🟢 Tamamlandı | 100% | `PHASE10.md` |
 
 <!-- Durum ikonları: 🟢 Tamamlandı | 🟡 Kısmi | ⏳ Bekliyor | 🔴 Bloke -->
 
@@ -233,3 +235,17 @@ S1'de karar bekliyor.
 
 Figürün haritadaki işaretinde unvanı, yılları ve "Ziyaret et" düğmesi; sahnede kapıdan haritaya dönüş; iki tarafta
 tıklama ve parşömen sesi, harita tarafında ses düğmesi.
+
+### 🟢 Faz 9 — Fatih'in yüzü ve elleri Avaturn modelinden gelir
+
+**Durum:** 🟢 Tamamlandı · **Ayrıntı:** [`PHASE9.md`](PHASE9.md)
+
+İndirilen figürün yüzü, sakalı ve elleri kavuk ve kaftanın içine yerleştirilir; yüz bakar, göz kırpar ve konuşur.
+Model, Avaturn'e atıfla ve ticari olmayan kullanım için yayımlanır.
+
+### 🟢 Faz 10 — Fatih'in kıyafeti ve elleri gerçekçi olur
+
+**Durum:** 🟢 Tamamlandı · **Ayrıntı:** [`PHASE10.md`](PHASE10.md)
+
+Entari ve kaftan kalıptan biçilip kumaş simülasyonuyla giydirilir; kürk, kuşak ve kavuk portrelere göre yapılır. Eller
+tırnaklı, kırışıklı ve damarlı yeni bir deri alır.
